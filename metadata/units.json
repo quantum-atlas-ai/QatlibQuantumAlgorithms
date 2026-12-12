@@ -1,0 +1,10 @@
+{
+  "StateReflection": {
+    "domains": [
+      "search-query"
+    ],
+    "file": "metadata/units/Concepts/StateReflection.json",
+    "level": "Concepts",
+    "title": "StateReflection"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "QatlibQuantumAlgorithms.Concepts.StateReflection.rank_one_reflection_square_eq_one": {
+    "file": "QatlibQuantumAlgorithms/Concepts/StateReflection/RankOne.lean",
+    "module": "QatlibQuantumAlgorithms.Concepts.StateReflection.RankOne",
+    "note": "The rank-one reflection about a normalized state cancels under two applications.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem rank_one_reflection_square_eq_one : ∀ {I : Type u_1} [inst : Fintype I] [inst_1 : DecidableEq I] {ψ : Qatlib.Foundations.PureStateMath.QState I},\n  Qatlib.Foundations.PureStateMath.Normalized ψ →\n    Qatlib.Foundations.PureStateMath.Reflection.ReflectionAbout\n          (Qatlib.Foundations.PureStateMath.Reflection.outerProduct ψ) *\n        Qatlib.Foundations.PureStateMath.Reflection.ReflectionAbout\n          (Qatlib.Foundations.PureStateMath.Reflection.outerProduct ψ) =\n      1",
+    "statement_sha256": "a194b57ed14e420d14632813e9b29dbfe6af92fa61c67985492e6239a0be7d46"
+  }
+}
