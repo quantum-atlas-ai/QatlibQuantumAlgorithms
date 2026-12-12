@@ -1,0 +1,10 @@
+{
+  "domains": [
+    {
+      "id": "search-query",
+      "summary": "Grover、振幅放大/估计、游走、元素互异、多项式与对手方法。",
+      "title": "Quantum search, walks and query complexity"
+    }
+  ],
+  "schema_version": 1
+}

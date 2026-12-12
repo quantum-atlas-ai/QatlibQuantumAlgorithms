@@ -1,0 +1,4 @@
+/.lake/
+/.venv/
+/paper-cache/
+__pycache__/

@@ -1,0 +1,15 @@
+{
+  "id": "StateReflection",
+  "level": "Concepts",
+  "title": "StateReflection",
+  "summary": "Starter interface for amplitude methods, quantum query algorithms, and access models.",
+  "domains": [
+    "search-query"
+  ],
+  "modules": [
+    {
+      "module": "QatlibQuantumAlgorithms.Concepts.StateReflection.RankOne",
+      "file": "QatlibQuantumAlgorithms/Concepts/StateReflection/RankOne.lean"
+    }
+  ]
+}
