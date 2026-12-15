@@ -513,5 +513,501 @@
     ],
     "statement": "theorem uniform_pos : ∀ (n : ℕ), 0 < QatlibQuantumAlgorithms.Papers.AmpOps21.uniformAmplitude n",
     "statement_sha256": "fc4e5e50ad95c13cc2bdf47371562a1e33c091645725c04243fc242c5bb96b98"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.denominator_bound": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Search.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Search",
+    "note": "The length condition in Theorem 1 controls the entire denominator in equation (23).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem denominator_bound : ∀ {l : ℕ} {w δ : ℝ},\n  0 < w →\n    w < 1 →\n      0 < δ →\n        δ < 1 →\n          Real.log (2 / δ) / (2 * w) ≤ ↑l →\n            1 / δ ≤ Qatlib.Papers.FixedPtSearch14.FixedPoint.cheb (2 * l + 1) (1 / √(1 - w ^ 2))",
+    "statement_sha256": "8005e4fec316e52972abce5bd39c39228ca4a05a847ac8c6b24e5c7d0b4b5855"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.failure_eq_sequence": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Transport.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Transport",
+    "note": "Lemma 2 for an arbitrary finite phase list, including saturated input states.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem failure_eq_sequence : ∀ {p : ℝ},\n  0 ≤ p →\n    p ≤ 1 →\n      ∀ {φ α β : ℕ → ℝ} {l : ℕ},\n        QatlibQuantumAlgorithms.Papers.QuasiCheb24.paired φ α β l →\n          ‖QatlibQuantumAlgorithms.Papers.QuasiCheb24.run p α β l 0‖ =\n            ‖QatlibQuantumAlgorithms.Papers.QuasiCheb24.sequence φ (√(1 - p)) (2 * l + 1)‖",
+    "statement_sha256": "7a35352793d7f9398eb5a52f3b2196ead3e48152e2d188f23a8f868fd5d76334"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.failure_formula": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Search.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Search",
+    "note": "The magnitude of the failure amplitude at the specified phase schedule.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem failure_formula : ∀ (l : ℕ) {w p : ℝ},\n  0 < w →\n    w < 1 →\n      0 ≤ p →\n        p ≤ 1 →\n          ‖QatlibQuantumAlgorithms.Papers.QuasiCheb24.run p (QatlibQuantumAlgorithms.Papers.QuasiCheb24.oracle l w)\n                (QatlibQuantumAlgorithms.Papers.QuasiCheb24.source l w) l 0‖ =\n            |QatlibQuantumAlgorithms.Papers.QuasiCheb24.quotient l w p|",
+    "statement_sha256": "99fe02c3deb26fb684fe21ad7dac82134309c128a2c7dfb97aa0a85138272be5"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.figure_two_rounds": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Queries.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Queries",
+    "note": "Figure 2 uses twelve phase pairs. Both inequalities for the ceiling use exact real bounds.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c011"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem figure_two_rounds : QatlibQuantumAlgorithms.Papers.QuasiCheb24.rounds 8e-2 0.3 = 12",
+    "statement_sha256": "9fc705d1b6a3df0d171685523efe2e46ba4b0da2f0d6af88704967e210e0b189"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.fixed_point_success": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Search.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Search",
+    "note": "Theorem 1 on the target plane, with the exact stated lower bound on the iteration count.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c010"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem fixed_point_success : ∀ {l : ℕ} {w p δ : ℝ},\n  0 < w →\n    w < 1 →\n      0 < δ →\n        δ < 1 →\n          Real.log (2 / δ) / (2 * w) ≤ ↑l →\n            w ^ 2 ≤ p →\n              p ≤ 1 →\n                √(1 - δ ^ 2) ≤\n                  ‖QatlibQuantumAlgorithms.Papers.QuasiCheb24.run p\n                      (QatlibQuantumAlgorithms.Papers.QuasiCheb24.oracle l w)\n                      (QatlibQuantumAlgorithms.Papers.QuasiCheb24.source l w) l 1‖",
+    "statement_sha256": "8beb0f3078f4fcd654033400d7907a13062ae5d294c33b3ba9cdc2e5d0a75dad"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_failure": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Marked.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Marked",
+    "note": "Lemma 2 on any finite marked subspace and any phase schedule meeting its pairing rule.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem marked_failure : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] {P : Matrix I I ℂ}\n  {s : Qatlib.Foundations.PureStateMath.QState I},\n  Qatlib.Foundations.InstrumentCore.ProjectiveMeasurement.IsOrthogonalProjector P →\n    Qatlib.Foundations.PureStateMath.Normalized s →\n      ∀ {α β φ : ℕ → ℝ} {l : ℕ},\n        QatlibQuantumAlgorithms.Papers.QuasiCheb24.paired φ α β l →\n          √(Qatlib.Foundations.InstrumentCore.ProjectiveMeasurement.ProjectiveBranchMass P false\n                (QatlibQuantumAlgorithms.Papers.QuasiCheb24.markedRun P s α β l)) =\n            ‖QatlibQuantumAlgorithms.Papers.QuasiCheb24.sequence φ\n                (√(1 - Qatlib.Papers.FixedPtSearch14.FixedPoint.MarkedSearch.goodMass P s)) (2 * l + 1)‖",
+    "statement_sha256": "764153da019f984cc7b389d82d91a581e850fb8849211782ee55316772b366a3"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_mass_eq_plane": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Marked.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Marked",
+    "note": "No division by the initial marked or unmarked amplitude is needed in this reduction.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem marked_mass_eq_plane : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] {P : Matrix I I ℂ}\n  {s : Qatlib.Foundations.PureStateMath.QState I},\n  Qatlib.Foundations.InstrumentCore.ProjectiveMeasurement.IsOrthogonalProjector P →\n    Qatlib.Foundations.PureStateMath.Normalized s →\n      ∀ (α β : ℕ → ℝ) (l : ℕ),\n        Qatlib.Papers.FixedPtSearch14.FixedPoint.MarkedSearch.goodMass P\n            (QatlibQuantumAlgorithms.Papers.QuasiCheb24.markedRun P s α β l) =\n          ‖QatlibQuantumAlgorithms.Papers.QuasiCheb24.run\n                (Qatlib.Papers.FixedPtSearch14.FixedPoint.MarkedSearch.goodMass P s) α β l 1‖ ^\n            2",
+    "statement_sha256": "37c4eeceaee3c47f278cefd5610f642109279881f89535adf16f7b9248d8ef66"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_normalized": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Marked.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Marked",
+    "note": "The actual marked word remains normalized after every prefix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem marked_normalized : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] {P : Matrix I I ℂ}\n  {s : Qatlib.Foundations.PureStateMath.QState I},\n  Qatlib.Foundations.InstrumentCore.ProjectiveMeasurement.IsOrthogonalProjector P →\n    Qatlib.Foundations.PureStateMath.Normalized s →\n      ∀ (α β : ℕ → ℝ) (l : ℕ),\n        Qatlib.Foundations.PureStateMath.Normalized (QatlibQuantumAlgorithms.Papers.QuasiCheb24.markedRun P s α β l)",
+    "statement_sha256": "4893007e6ac92c1127cc499b230d7b36c12bd08d8e97ce2b99ecba39aaa787b4"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_response": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Marked.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Marked",
+    "note": "Equation (23) as the probability of the marked projective measurement outcome.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem marked_response : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] {P : Matrix I I ℂ}\n  {s : Qatlib.Foundations.PureStateMath.QState I},\n  Qatlib.Foundations.InstrumentCore.ProjectiveMeasurement.IsOrthogonalProjector P →\n    Qatlib.Foundations.PureStateMath.Normalized s →\n      ∀ (l : ℕ) {w : ℝ},\n        0 < w →\n          w < 1 →\n            Qatlib.Papers.FixedPtSearch14.FixedPoint.MarkedSearch.goodMass P\n                (QatlibQuantumAlgorithms.Papers.QuasiCheb24.markedRun P s\n                  (QatlibQuantumAlgorithms.Papers.QuasiCheb24.oracle l w)\n                  (QatlibQuantumAlgorithms.Papers.QuasiCheb24.source l w) l) =\n              1 -\n                QatlibQuantumAlgorithms.Papers.QuasiCheb24.quotient l w\n                    (Qatlib.Papers.FixedPtSearch14.FixedPoint.MarkedSearch.goodMass P s) ^\n                  2",
+    "statement_sha256": "d4c22ee94f3c4d1ad7cccf658df56b6a134b0df4bfcb78e9d581e660bb60d635"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_success": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Marked.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Marked",
+    "note": "Theorem 1 for the executed word on an arbitrary finite marked subspace.\nBoth input and output assumptions use the paper's projection lengths.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c010"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem marked_success : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] {P : Matrix I I ℂ}\n  {s : Qatlib.Foundations.PureStateMath.QState I},\n  Qatlib.Foundations.InstrumentCore.ProjectiveMeasurement.IsOrthogonalProjector P →\n    Qatlib.Foundations.PureStateMath.Normalized s →\n      ∀ {l : ℕ} {w δ : ℝ},\n        0 < w →\n          w < 1 →\n            0 < δ →\n              δ < 1 →\n                Real.log (2 / δ) / (2 * w) ≤ ↑l →\n                  w ≤ √(Qatlib.Papers.FixedPtSearch14.FixedPoint.MarkedSearch.goodMass P s) →\n                    √(1 - δ ^ 2) ≤\n                      √(Qatlib.Papers.FixedPtSearch14.FixedPoint.MarkedSearch.goodMass P\n                          (QatlibQuantumAlgorithms.Papers.QuasiCheb24.markedRun P s\n                            (QatlibQuantumAlgorithms.Papers.QuasiCheb24.oracle l w)\n                            (QatlibQuantumAlgorithms.Papers.QuasiCheb24.source l w) l))",
+    "statement_sha256": "720178a65814518d0f30fc912dd6008f5f2d869d5b90893c529673e3304694aa"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.phaseCircuit_run": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Queries.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Queries",
+    "note": "Compute, phase, uncompute acts coherently on every input and returns the bit to zero.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem phaseCircuit_run : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (S : Finset I) (a : ℝ)\n  (v : Qatlib.Foundations.PureStateMath.QState I),\n  Qatlib.Foundations.QueryWordCore.Circuit.Run (QatlibQuantumAlgorithms.Papers.QuasiCheb24.bitQuery S)\n      (QatlibQuantumAlgorithms.Papers.QuasiCheb24.phaseCircuit I a)\n      (Qatlib.Foundations.PureStateMath.TensorState v (Qatlib.Foundations.PureStateMath.Ket false)) =\n    Qatlib.Foundations.PureStateMath.TensorState\n      (Qatlib.Foundations.PureStateMath.ApplyGate\n        (Qatlib.Papers.FixedPtSearch14.FixedPoint.MarkedSearch.markedPhase\n          (Qatlib.Foundations.InstrumentCore.Measurement.Projector S) a)\n        v)\n      (Qatlib.Foundations.PureStateMath.Ket false)",
+    "statement_sha256": "1b85262f1999d3868e63e6b2c1cbba3069e5444b2199f679ee33fdc7c496b2f9"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.phase_weight": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Recurrence.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Recurrence",
+    "note": "The arctangent phase at n gives exactly Qatlib's weight at n+1.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem phase_weight : ∀ (l n : ℕ) (μ : ℝ),\n  QatlibQuantumAlgorithms.Papers.QuasiCheb24.factor (QatlibQuantumAlgorithms.Papers.QuasiCheb24.phases l μ) n =\n    Qatlib.Papers.FixedPtSearch14.FixedPoint.ylcRecW (2 * l + 1) μ (n + 1)",
+    "statement_sha256": "ee332dd83eeae736c843119630de14af5a0ec878271e26dddb5145a2c779243b"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.polynomial_degree": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Polynomial.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Polynomial",
+    "note": "The denominator and scale do not vanish, so the terminal degree is exactly 2l+1.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem polynomial_degree : ∀ (l : ℕ) {γ : ℝ},\n  0 < γ →\n    γ ≤ 1 →\n      (QatlibQuantumAlgorithms.Papers.QuasiCheb24.recPoly\n            (QatlibQuantumAlgorithms.Papers.QuasiCheb24.phases l √(1 - γ ^ 2)) (2 * l + 1)).natDegree =\n        2 * l + 1",
+    "statement_sha256": "c4122b966e71241ebc29e347bcdf94a3ffda5a113c1da5bd4fd327965ef72501"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.polynomial_identity": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Polynomial.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Polynomial",
+    "note": "Lemma 3 as an equality of complex polynomials, including γ = 1.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem polynomial_identity : ∀ (l : ℕ) {γ : ℝ},\n  0 < γ →\n    γ ≤ 1 →\n      QatlibQuantumAlgorithms.Papers.QuasiCheb24.recPoly\n          (QatlibQuantumAlgorithms.Papers.QuasiCheb24.phases l √(1 - γ ^ 2)) (2 * l + 1) =\n        (Polynomial.Chebyshev.T ℂ ↑(2 * l + 1)).comp (Polynomial.X * Polynomial.C (↑γ)⁻¹) *\n          Polynomial.C (↑(Qatlib.Papers.FixedPtSearch14.FixedPoint.cheb (2 * l + 1) (1 / γ)))⁻¹",
+    "statement_sha256": "fde64310ab7509df9a814be8a9aa3a118c993b2fe93b00f966bdd4af4a5ff700"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.polynomial_odd": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Polynomial.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Polynomial",
+    "note": "The polynomial is odd on the full complex plane.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem polynomial_odd : ∀ (l : ℕ) {γ : ℝ},\n  0 < γ →\n    γ ≤ 1 →\n      ∀ (z : ℂ),\n        Polynomial.eval (-z)\n            (QatlibQuantumAlgorithms.Papers.QuasiCheb24.recPoly\n              (QatlibQuantumAlgorithms.Papers.QuasiCheb24.phases l √(1 - γ ^ 2)) (2 * l + 1)) =\n          -Polynomial.eval z\n              (QatlibQuantumAlgorithms.Papers.QuasiCheb24.recPoly\n                (QatlibQuantumAlgorithms.Papers.QuasiCheb24.phases l √(1 - γ ^ 2)) (2 * l + 1))",
+    "statement_sha256": "a9933f41043effbcc2a3b4d34a659a679d958e25fead640d92aed21fe9a6acf8"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.quasi_chebyshev": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Recurrence.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Recurrence",
+    "note": "Lemma 1, equation (6), including the length-one and γ = 1 endpoints.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem quasi_chebyshev : ∀ (l : ℕ) (γ x : ℝ),\n  0 < γ →\n    γ ≤ 1 →\n      QatlibQuantumAlgorithms.Papers.QuasiCheb24.sequence\n          (QatlibQuantumAlgorithms.Papers.QuasiCheb24.phases l √(1 - γ ^ 2)) x (2 * l + 1) =\n        ↑(Qatlib.Papers.FixedPtSearch14.FixedPoint.cheb (2 * l + 1) (x / γ) /\n            Qatlib.Papers.FixedPtSearch14.FixedPoint.cheb (2 * l + 1) (1 / γ))",
+    "statement_sha256": "f4c1cf4ddb7af27527955c3c81cc181295d1171c699bd916d217a90b25b26929"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.query_budget": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Queries.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Queries",
+    "note": "Rounding the sufficient number of phase pairs adds less than two bit queries.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c012"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem query_budget : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (s : Qatlib.Foundations.PureStateMath.QState I) {w δ : ℝ},\n  0 < w →\n    0 < δ →\n      δ < 1 →\n        have l := QatlibQuantumAlgorithms.Papers.QuasiCheb24.rounds w δ;\n        ↑(Qatlib.Foundations.QueryWordCore.Circuit.QueryCount\n              (QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit s\n                (QatlibQuantumAlgorithms.Papers.QuasiCheb24.oracle l w)\n                (QatlibQuantumAlgorithms.Papers.QuasiCheb24.source l w) l)) <\n          Real.log (2 / δ) / w + 2",
+    "statement_sha256": "c780d475d5907a6b3ad5ed564d3e1b09b1179f60680d793411a68fec7e940346"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.quotient_bound": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Search.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Search",
+    "note": "At any mass above w², the absolute Chebyshev quotient is bounded by δ.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem quotient_bound : ∀ {l : ℕ} {w p δ : ℝ},\n  0 < w →\n    w < 1 →\n      0 < δ →\n        δ < 1 →\n          Real.log (2 / δ) / (2 * w) ≤ ↑l → w ^ 2 ≤ p → |QatlibQuantumAlgorithms.Papers.QuasiCheb24.quotient l w p| ≤ δ",
+    "statement_sha256": "b47ea6d6ddda404bd43101c3dfc5a3c883f1a0b2a7df3ab3eb70eca3d3edc488"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.recPoly_eval": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Polynomial.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Polynomial",
+    "note": "Evaluating the recursive polynomial at a real point produces the sequence of Lemma 1.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem recPoly_eval : ∀ (φ : ℕ → ℝ) (x : ℝ) (n : ℕ),\n  Polynomial.eval (↑x) (QatlibQuantumAlgorithms.Papers.QuasiCheb24.recPoly φ n) =\n    QatlibQuantumAlgorithms.Papers.QuasiCheb24.sequence φ x n",
+    "statement_sha256": "1efab193eccf62b21f1bf1df106d92b60854e3d86390d69639e7997a74d61d4e"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.run_normalized": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Transport.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Transport",
+    "note": "The actual state after any number of phase pairs remains a unit vector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem run_normalized : ∀ {p : ℝ},\n  0 ≤ p →\n    p ≤ 1 →\n      ∀ (α β : ℕ → ℝ) (l : ℕ),\n        Qatlib.Foundations.PureStateMath.Normalized (QatlibQuantumAlgorithms.Papers.QuasiCheb24.run p α β l)",
+    "statement_sha256": "0a254cb324701c3768537db201d7959975966be9c4ba9744b41dee9782ee6c64"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit_count": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Queries.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Queries",
+    "note": "Counts on the executed word. A source rotation and an answer-bit rotation are matrix gates.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c012"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem searchCircuit_count : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (s : Qatlib.Foundations.PureStateMath.QState I) (α β : ℕ → ℝ)\n  (l : ℕ),\n  Qatlib.Foundations.QueryWordCore.Circuit.QueryCount\n        (QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit s α β l) =\n      2 * l ∧\n    Qatlib.Foundations.QueryWordCore.Circuit.GateCount\n        (QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit s α β l) =\n      2 * l",
+    "statement_sha256": "c5b701ae6145a7fe657335c839148734f0a66190511816161a2aff885173303e"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit_run": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Queries.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Queries",
+    "note": "Every executed prefix agrees with the marked word and has a clean answer register.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem searchCircuit_run : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (S : Finset I) (s : Qatlib.Foundations.PureStateMath.QState I)\n  (α β : ℕ → ℝ) (l : ℕ),\n  Qatlib.Foundations.QueryWordCore.Circuit.Run (QatlibQuantumAlgorithms.Papers.QuasiCheb24.bitQuery S)\n      (QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit s α β l)\n      (Qatlib.Foundations.PureStateMath.TensorState s (Qatlib.Foundations.PureStateMath.Ket false)) =\n    Qatlib.Foundations.PureStateMath.TensorState\n      (QatlibQuantumAlgorithms.Papers.QuasiCheb24.markedRun (Qatlib.Foundations.InstrumentCore.Measurement.Projector S)\n        s α β l)\n      (Qatlib.Foundations.PureStateMath.Ket false)",
+    "statement_sha256": "6012b1a4c2e0f8f766cd9cd82204d09a9fa8678d25cf1f623460062408e62697"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit_success": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Queries.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Queries",
+    "note": "Theorem 1 for an actual bit-query circuit, measured on its address register.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c010"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem searchCircuit_success : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (S : Finset I) {s : Qatlib.Foundations.PureStateMath.QState I},\n  Qatlib.Foundations.PureStateMath.Normalized s →\n    ∀ {l : ℕ} {w δ : ℝ},\n      0 < w →\n        w < 1 →\n          0 < δ →\n            δ < 1 →\n              Real.log (2 / δ) / (2 * w) ≤ ↑l →\n                w ≤ √(Qatlib.Foundations.PureStateMath.MeasureProb s S) →\n                  √(1 - δ ^ 2) ≤\n                    √(Qatlib.Foundations.PureStateMath.MeasureProb\n                        (Qatlib.Foundations.QueryWordCore.Circuit.Run\n                          (QatlibQuantumAlgorithms.Papers.QuasiCheb24.bitQuery S)\n                          (QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit s\n                            (QatlibQuantumAlgorithms.Papers.QuasiCheb24.oracle l w)\n                            (QatlibQuantumAlgorithms.Papers.QuasiCheb24.source l w) l)\n                          (Qatlib.Foundations.PureStateMath.TensorState s (Qatlib.Foundations.PureStateMath.Ket false)))\n                        (S ×ˢ Finset.univ))",
+    "statement_sha256": "e64427687b360eb2d1cc1c8fae12388d1f0666d07b8005b0215d748a63712487"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit_unitary": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Queries.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Queries",
+    "note": "Both the supplied XOR oracle and every explicit gate in the program are unitary.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem searchCircuit_unitary : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (S : Finset I) {s : Qatlib.Foundations.PureStateMath.QState I},\n  Qatlib.Foundations.PureStateMath.Normalized s →\n    ∀ (α β : ℕ → ℝ) (l : ℕ),\n      QatlibQuantumAlgorithms.Papers.QuasiCheb24.bitQuery S ∈ Matrix.unitaryGroup (I × Bool) ℂ ∧\n        Qatlib.Foundations.QueryWordCore.Circuit.IsUnitaryCircuit\n          (QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit s α β l)",
+    "statement_sha256": "4b54ac9ea6dd5f23a7282dbb4cc6611909f8069242b337e5cab8d9a7431bbdcb"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.search_paired": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Search.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Search",
+    "note": "Equation (21) in one-based order for both kinds of phase update.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c007"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem search_paired : ∀ (l : ℕ) (w : ℝ),\n  QatlibQuantumAlgorithms.Papers.QuasiCheb24.paired (QatlibQuantumAlgorithms.Papers.QuasiCheb24.phases l w)\n    (QatlibQuantumAlgorithms.Papers.QuasiCheb24.oracle l w) (QatlibQuantumAlgorithms.Papers.QuasiCheb24.source l w) l",
+    "statement_sha256": "df79570918fb19df2287ee3cc4ba9f6a77168c679a740f7f80eebf5f5afef983"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.sequence_eq": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Recurrence.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Recurrence",
+    "note": "The two recurrences agree at every index and for every real argument.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem sequence_eq : ∀ (l : ℕ) (μ x : ℝ) (n : ℕ),\n  QatlibQuantumAlgorithms.Papers.QuasiCheb24.sequence (QatlibQuantumAlgorithms.Papers.QuasiCheb24.phases l μ) x n =\n    Qatlib.Papers.FixedPtSearch14.FixedPoint.ylcRecA (2 * l + 1) μ x n",
+    "statement_sha256": "6499db41f75c1535c0498e7816f41eac980cca734d340cbcf19d8d966269ad91"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.sequence_zero_width": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Recurrence.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Recurrence",
+    "note": "At γ = 1 all angles vanish. The recurrence is then the usual Chebyshev recurrence.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem sequence_zero_width : ∀ (l : ℕ) (x : ℝ) (n : ℕ),\n  QatlibQuantumAlgorithms.Papers.QuasiCheb24.sequence (QatlibQuantumAlgorithms.Papers.QuasiCheb24.phases l 0) x n =\n    ↑(Qatlib.Papers.FixedPtSearch14.FixedPoint.cheb n x)",
+    "statement_sha256": "e300b2675467d4a67b6bbe912c93b0c5b2994506cc33cf49b11a3e8a944091ea"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.success_formula": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Search.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Search",
+    "note": "Equation (23) in the paper's amplitude convention λ = √p.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem success_formula : ∀ (l : ℕ) {w lam : ℝ},\n  0 < w →\n    w < 1 →\n      0 ≤ lam →\n        lam ≤ 1 →\n          ‖QatlibQuantumAlgorithms.Papers.QuasiCheb24.run (lam ^ 2)\n                (QatlibQuantumAlgorithms.Papers.QuasiCheb24.oracle l w)\n                (QatlibQuantumAlgorithms.Papers.QuasiCheb24.source l w) l 1‖ =\n            √(1 - QatlibQuantumAlgorithms.Papers.QuasiCheb24.quotient l w (lam ^ 2) ^ 2)",
+    "statement_sha256": "132fc3a1068ad31a13a19aeb73457f21dfabe232dea2434aa8334a11704f28fa"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.success_mass": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Search.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Search",
+    "note": "Equation (23) in squared form, for every initial mass including zero and one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem success_mass : ∀ (l : ℕ) {w p : ℝ},\n  0 < w →\n    w < 1 →\n      0 ≤ p →\n        p ≤ 1 →\n          ‖QatlibQuantumAlgorithms.Papers.QuasiCheb24.run p (QatlibQuantumAlgorithms.Papers.QuasiCheb24.oracle l w)\n                  (QatlibQuantumAlgorithms.Papers.QuasiCheb24.source l w) l 1‖ ^\n              2 =\n            1 - QatlibQuantumAlgorithms.Papers.QuasiCheb24.quotient l w p ^ 2",
+    "statement_sha256": "b5f8b54b38f0e609367198681cb1f6d30a5254fa2e4ae204f2205e3a50a28bed"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.uniform_query_bound": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Queries.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Queries",
+    "note": "A uniform finite query upper bound with constant 1 + 2/log(2).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c012"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem uniform_query_bound : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (s : Qatlib.Foundations.PureStateMath.QState I) {w δ : ℝ},\n  0 < w →\n    w < 1 →\n      0 < δ →\n        δ < 1 →\n          have l := QatlibQuantumAlgorithms.Papers.QuasiCheb24.rounds w δ;\n          ↑(Qatlib.Foundations.QueryWordCore.Circuit.QueryCount\n                (QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit s\n                  (QatlibQuantumAlgorithms.Papers.QuasiCheb24.oracle l w)\n                  (QatlibQuantumAlgorithms.Papers.QuasiCheb24.source l w) l)) ≤\n            (1 + 2 / Real.log 2) * (Real.log (2 / δ) / w)",
+    "statement_sha256": "10828dfb5dc5fd8e3e138602d088d144b28122276ddf59c24801ebdb33a7aa98"
+  },
+  "QatlibQuantumAlgorithms.Papers.QuasiCheb24.uniform_search": {
+    "file": "QatlibQuantumAlgorithms/Papers/QuasiCheb24/Queries.lean",
+    "module": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Queries",
+    "note": "The full rounded program for a uniform register with a known lower bound on its marked fraction.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c012"
+        ],
+        "paper_id": "QuasiCheb24"
+      }
+    ],
+    "statement": "theorem uniform_search : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (S : Finset I),\n  0 < Fintype.card I →\n    ∀ {w δ : ℝ},\n      0 < w →\n        w < 1 →\n          0 < δ →\n            δ < 1 →\n              w ^ 2 ≤ ↑S.card / ↑(Fintype.card I) →\n                have l := QatlibQuantumAlgorithms.Papers.QuasiCheb24.rounds w δ;\n                have C :=\n                  QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit (Qatlib.Foundations.PureStateMath.Uniform I)\n                    (QatlibQuantumAlgorithms.Papers.QuasiCheb24.oracle l w)\n                    (QatlibQuantumAlgorithms.Papers.QuasiCheb24.source l w) l;\n                √(1 - δ ^ 2) ≤\n                    √(Qatlib.Foundations.PureStateMath.MeasureProb\n                        (Qatlib.Foundations.QueryWordCore.Circuit.Run\n                          (QatlibQuantumAlgorithms.Papers.QuasiCheb24.bitQuery S) C\n                          (Qatlib.Foundations.PureStateMath.TensorState (Qatlib.Foundations.PureStateMath.Uniform I)\n                            (Qatlib.Foundations.PureStateMath.Ket false)))\n                        (S ×ˢ Finset.univ)) ∧\n                  ↑(Qatlib.Foundations.QueryWordCore.Circuit.QueryCount C) < Real.log (2 / δ) / w + 2",
+    "statement_sha256": "7e10e18598b73ec59f067438bfc5324a05e7cc8d2a03899fbbc4cfcf4cbeb40f"
   }
 }

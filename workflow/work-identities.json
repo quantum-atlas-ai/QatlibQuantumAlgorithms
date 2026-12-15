@@ -15,6 +15,22 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:2403.02057",
+      "aliases": [
+        "doi:10.1007/s11704-025-50626-3"
+      ],
+      "source_version": "2403.02057v3",
+      "source_sha256": "4d1a6e43150e227f826de4aad20644e5ca179d0dac21084b0c9b21e1dacac3a7",
+      "implementations": [
+        {
+          "library": "QatlibQuantumAlgorithms",
+          "paper_path": "metadata/papers/QuasiCheb24.json",
+          "lean_commit": "69b495fd5ed2a37735378b0bc665b963a895b781",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }
