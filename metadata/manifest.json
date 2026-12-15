@@ -4,7 +4,7 @@
     {
       "repository": "Agony5757/QatlibQuantumAlgorithms",
       "namespace": "QatlibQuantumAlgorithms",
-      "commit": "2c5671ca894d8f54e40796f0ec01075b12a7103f",
+      "commit": "efa3f20fb2aa51bf8dd52e8cd9907ad1ec68cce1",
       "lean_toolchain": "leanprover/lean4:v4.35.0"
     }
   ]

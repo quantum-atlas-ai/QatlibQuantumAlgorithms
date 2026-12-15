@@ -1,0 +1,562 @@
+{
+  "id": "AmpOps21",
+  "cite_key": "AmpOps21",
+  "title": "Quantum Amplitude Amplification Operators",
+  "authors": [
+    "Hyeokjea Kwon",
+    "Joonwoo Bae"
+  ],
+  "year": "2021",
+  "doi": "10.1103/physreva.104.062438",
+  "arxiv_id": "2105.09559",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2105.09559v3",
+    "version": "v3",
+    "sha256": "473d68db3466fcda86474373b9fcfc4ea9f5aa3122ea9a2c004e31396c98420a"
+  },
+  "summary": "The two-dimensional selective phase product gives a finite amplification criterion. Its pointwise limiting region occupies half the angle square for a fixed interior state. A three-qubit calculation separates incoming from outgoing phase indexing. Multi-step optimality and hardware costs remain open.",
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, pp. 2–3, equations (1)–(3)",
+      "statement": "In the target plane the relative phase preserves normalization, the target mass is the squared sine of half the polar angle, and the uniform initial mass is 1/N.",
+      "aspects": [
+        "math"
+      ],
+      "kind": "lemma"
+    },
+    {
+      "id": "c002",
+      "locator": "§II.A, p. 2, equation (4)",
+      "statement": "The oracle phase on the target followed by the diffusion phase on the initial state acts unitarily on the two coordinates, with both projector exponents carrying a minus sign.",
+      "aspects": [
+        "math"
+      ],
+      "kind": "algorithm"
+    },
+    {
+      "id": "c003",
+      "locator": "§II.A, pp. 2–3, equations (5)–(9)",
+      "statement": "The one-step probability change splits into A times one minus twice the incoming probability and an interference term twice B times the geometric mean of the two incoming masses. Here B uses the relative phase at the oracle input.",
+      "aspects": [
+        "math"
+      ],
+      "kind": "lemma"
+    },
+    {
+      "id": "c004",
+      "locator": "§II.A, p. 3, phase line below equation (9)",
+      "statement": "The printed expression for the increment at step j+1 uses the outgoing state phase in the difference γⱼ₊₁ − φⱼ₊₁.",
+      "aspects": [
+        "math"
+      ],
+      "kind": "lemma"
+    },
+    {
+      "id": "c005",
+      "locator": "§II.B, p. 3, displayed first Grover increment",
+      "statement": "For a uniform single-target search the first Grover increment is 8(N−1)(N−2)/N³.",
+      "aspects": [
+        "math"
+      ],
+      "kind": "lemma"
+    },
+    {
+      "id": "c006",
+      "locator": "§II.B, pp. 3–4, equations (10)–(13)",
+      "statement": "The exact Grover trajectory and its accumulated increments lead to the stated square-root search scaling.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ],
+      "kind": "bound"
+    },
+    {
+      "id": "c007",
+      "locator": "§II.C, p. 4, QAAO definition and converging range in the proof of Proposition 1",
+      "statement": "The sign of the sine product in the converging angular region characterizes amplification with a positive inverse-square-root interference lower bound for fixed interior inputs.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ],
+      "kind": "proposition"
+    },
+    {
+      "id": "c008",
+      "locator": "§II.C, p. 4, Proposition 1 and equation (16)",
+      "statement": "For sufficiently large registers uniformly sampled phase pairs give an amplification operator with probability one half. The dependence of the state and the lower-bound constant on the parameters matters.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ],
+      "kind": "proposition"
+    },
+    {
+      "id": "c009",
+      "locator": "§II.C, p. 4, equations (14)–(15)",
+      "statement": "A sequence of qualifying operations has the stated accumulated progress and square-root iteration bound as it approaches a target.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ],
+      "kind": "bound"
+    },
+    {
+      "id": "c010",
+      "locator": "§II.D, pp. 4–7, Proposition 2, equations (17)–(18)",
+      "statement": "The piecewise maximizing phases give optimal exact search from the uniform state using Grover steps and a final adjusted operation.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ],
+      "kind": "proposition"
+    },
+    {
+      "id": "c011",
+      "locator": "§II.E, pp. 7–8, Algorithms 1–2",
+      "statement": "The parameter generator and the ordered sequence of its operations implement exact search under the stated acceptance criterion.",
+      "aspects": [
+        "math",
+        "resource"
+      ],
+      "kind": "algorithm"
+    },
+    {
+      "id": "c012",
+      "locator": "§II.F and Appendix, pp. 9, 11, fixed-point comparison",
+      "statement": "The fixed-point schedules use different query scaling and need not increase success at every intermediate iteration.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ],
+      "kind": "bound"
+    },
+    {
+      "id": "c013",
+      "locator": "Figure 2, p. 3 and §III, p. 9",
+      "statement": "A controlled-phase oracle and diffusion circuit realize the proposed iteration. The paper also reports three-qubit device experiments.",
+      "aspects": [
+        "circuit"
+      ],
+      "kind": "circuit"
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.target_mass",
+      "claims": [
+        "c001"
+      ],
+      "note": "The target Born mass equals the square of its real amplitude."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.state_normalized",
+      "claims": [
+        "c001"
+      ],
+      "note": "A real unit pair remains normalized after inserting its relative phase."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.uniform_eq_inv_sqrt",
+      "claims": [
+        "c001"
+      ],
+      "note": "The positive amplitude is exactly the inverse square root of the search space."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.uniform_pair",
+      "claims": [
+        "c001"
+      ],
+      "note": "Equation (3) gives a real unit pair at every register size."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.uniform_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "The target coordinate is positive at every finite size."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.iteration_unitary",
+      "claims": [
+        "c002"
+      ],
+      "note": "Uses Qatlib.Concepts.AmplitudeCore.FixedPointAA.selective_phase_unitary on the two normalized projectors."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.iteration_normalized",
+      "claims": [
+        "c002"
+      ],
+      "note": "The full update of a normalized input is normalized."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.iteration_exponential",
+      "claims": [
+        "c002"
+      ],
+      "note": "Uses Qatlib.Papers.QInspired25.exp_smul_idempotent to identify each matrix exponential with a selective phase in oracle-first order."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.selective_exponential",
+      "claims": [
+        "c002"
+      ],
+      "note": "A normalized ray realizes the negative-angle exponential of its projector."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.oracle_action",
+      "claims": [
+        "c002"
+      ],
+      "note": "The oracle changes only the relative phase."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.iteration_coordinates",
+      "claims": [
+        "c002"
+      ],
+      "note": "Uses Qatlib's outerProduct_mulVec and applyGate_mul to derive both output coordinates from the two matrices."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.increment_components",
+      "claims": [
+        "c003"
+      ],
+      "note": "Equations (5)–(9) for normalized real amplitude pairs, with signed product s c."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.coeffA_eq",
+      "claims": [
+        "c003"
+      ],
+      "note": "The first coefficient is exactly the squared transition amplitude."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.coeffB_eq",
+      "claims": [
+        "c003"
+      ],
+      "note": "The second coefficient equals the real part of the interference term."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.probability_increment",
+      "claims": [
+        "c003"
+      ],
+      "note": "Uses the incoming relative phase, with the polar angle between zero and π. The phase-index issue is recorded separately."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.amplifies_iff",
+      "claims": [
+        "c003"
+      ],
+      "note": "Strict amplification at finite size is exactly the positivity of the complete increment."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.first_grover_increment",
+      "claims": [
+        "c005"
+      ],
+      "note": "First Grover increment in §II.B, using a uniform search space of size 2^n."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.scaledB_identity",
+      "claims": [
+        "c007"
+      ],
+      "note": "Exact finite correction to the sign expression in the proof of Proposition 1."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.uniform_limit",
+      "claims": [
+        "c007"
+      ],
+      "note": "The scale against which the cross term is compared tends to zero."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.scaledB_limit",
+      "claims": [
+        "c007"
+      ],
+      "note": "At fixed angles the coefficient scaled by √N tends to twice the window value."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.interference_scaled",
+      "claims": [
+        "c007"
+      ],
+      "note": "Factoring the interference is valid even when the initial amplitude vanishes."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.scaledGain_limit",
+      "claims": [
+        "c007"
+      ],
+      "note": "Exact limiting gain for a fixed input state, after scaling by √N."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.increment_scaled",
+      "claims": [
+        "c007"
+      ],
+      "note": "Factor the exact increment of a uniform register before taking a limit."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.eventualQAAO_iff",
+      "claims": [
+        "c007"
+      ],
+      "note": "Fix the input amplitudes with positive product and unit squared norm and fix all angles before n tends to infinity. The positive lower-bound constant can depend on the angles."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.successful_slice",
+      "claims": [
+        "c008"
+      ],
+      "note": "For each diffusion angle except the sine-zero set, the successful oracle angles have length π."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.limiting_probability_half",
+      "claims": [
+        "c008"
+      ],
+      "note": "The indicator is for the pointwise eventual event. This does not establish an exact finite-size probability or a single threshold uniform over phase pairs."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.gain_neg_invariant",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Changing the common sign of the input does not change either Born mass."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.reachable_coordinates",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "The second three-qubit Grover step has relative phases 0 at input and π at output after fixing the global sign."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.second_phase_comparison",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "The actual second gain and the incoming-phase expression are 21/128. The outgoing-phase expression is −21/32."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.boundary_correction",
+      "claims": [],
+      "supplemental": "s004",
+      "note": "At β = π/2 and relative oracle angle π/4, a positive finite coefficient can have a zero limiting window."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.saturated_not_amplified",
+      "claims": [],
+      "supplemental": "s005",
+      "note": "At unit initial target probability no single iteration has positive gain."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.saturated_probability_zero",
+      "claims": [],
+      "supplemental": "s006",
+      "note": "At a saturated input the probability of the pointwise eventual event is zero."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Changing the common sign of the input does not change either Born mass.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s002",
+      "statement": "The second three-qubit Grover step has relative phases 0 at input and π at output after fixing the global sign.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s003",
+      "statement": "The actual second gain and the incoming-phase expression are 21/128. The outgoing-phase expression is −21/32.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s004",
+      "statement": "At β = π/2 and relative oracle angle π/4, a positive finite coefficient can have a zero limiting window.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "s005",
+      "statement": "At unit initial target probability no single iteration has positive gain.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s006",
+      "statement": "At a saturated input the probability of the pointwise eventual event is zero.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c003",
+        "c004"
+      ],
+      "classification": "counterexample",
+      "summary": "Equation (9) prints the outgoing relative phase. In the chart of equation (1) this changes the second Grover gain for N = 8.",
+      "source": {
+        "locator": "§II.A, pp. 2–3, equations (1), (4)–(9)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2105.09559v3#page=2",
+          "https://arxiv.org/pdf/2105.09559v3#page=3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For a² = 1/8, b² = 7/8 with a,b positive, the first step gives the ray (5a/2,b/2). The next output in the positive-complement chart is (−11a/4,b/4). The incoming phase gives 21/128 and the printed outgoing index gives −21/32. The phase-corrected result is limited to this one-step identity."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.gain_neg_invariant",
+          "file": "QatlibQuantumAlgorithms/Papers/AmpOps21/ReachablePhase.lean"
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.reachable_coordinates",
+          "file": "QatlibQuantumAlgorithms/Papers/AmpOps21/ReachablePhase.lean"
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.second_phase_comparison",
+          "file": "QatlibQuantumAlgorithms/Papers/AmpOps21/ReachablePhase.lean"
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.probability_increment",
+          "file": "QatlibQuantumAlgorithms/Papers/AmpOps21/ProbabilityIncrement.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c007",
+        "c008"
+      ],
+      "classification": "boundary",
+      "summary": "The limiting sine-product test can differ from the sign of finite B. A saturated state is also outside the interior probability theorem.",
+      "source": {
+        "locator": "§II.C, p. 4, QAAO definition and proof of Proposition 1",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2105.09559v3#page=4"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "At β = π/2 and δ = π/4 the finite correction is positive for 0 < a < 1 although the window vanishes. At target mass one strict amplification is impossible. The half-measure theorem uses a fixed interior input and a pointwise lower-bound constant."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.boundary_correction",
+          "file": "QatlibQuantumAlgorithms/Papers/AmpOps21/SourceChecks.lean"
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.saturated_not_amplified",
+          "file": "QatlibQuantumAlgorithms/Papers/AmpOps21/LimitingRegion.lean"
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.saturated_probability_zero",
+          "file": "QatlibQuantumAlgorithms/Papers/AmpOps21/SourceChecks.lean"
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.limiting_probability_half",
+          "file": "QatlibQuantumAlgorithms/Papers/AmpOps21/WindowMeasure.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Exact single-target amplification, optimal phases and exact search.",
+      "boundary": "The two-dimensional step, finite gain, first Grover step and a phase-index counterexample are checked. The optimality theorem, multi-step algorithms and fixed-point analysis remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.eventualQAAO_iff",
+          "coverage": "restricted",
+          "note": "Fix the input amplitudes with positive product and unit squared norm and fix all angles before n tends to infinity. The positive lower-bound constant can depend on the angles."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.first_grover_increment",
+          "coverage": "full",
+          "note": "First Grover increment in §II.B, using a uniform search space of size 2^n."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.iteration_exponential",
+          "coverage": "full",
+          "note": "Uses Qatlib.Papers.QInspired25.exp_smul_idempotent to identify each matrix exponential with a selective phase in oracle-first order."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.limiting_probability_half",
+          "coverage": "restricted",
+          "note": "The indicator is for the pointwise eventual event. This does not establish an exact finite-size probability or a single threshold uniform over phase pairs."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.probability_increment",
+          "coverage": "full",
+          "note": "Uses the incoming relative phase, with the polar angle between zero and π. The phase-index issue is recorded separately."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.target_mass",
+          "coverage": "full",
+          "note": "The target Born mass equals the square of its real amplitude."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Growth of the interference term, the limiting region and search iteration bounds as N = 2^n grows.",
+      "boundary": "The pointwise eventual criterion and its uniform-angle measure hold for a fixed interior state. No uniform finite threshold, evolving-state progress or total query rate follows.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.eventualQAAO_iff",
+          "coverage": "restricted",
+          "note": "Fix the input amplitudes with positive product and unit squared norm and fix all angles before n tends to infinity. The positive lower-bound constant can depend on the angles."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.AmpOps21.limiting_probability_half",
+          "coverage": "restricted",
+          "note": "The indicator is for the pointwise eventual event. This does not establish an exact finite-size probability or a single threshold uniform over phase pairs."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Implementation of the oracle and diffusion by the Figure 2 circuit.",
+      "boundary": "Matrix action in the target plane does not verify the controlled-gate decomposition or any hardware run."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Query and iteration counts for the optimization, generation and fixed-point algorithms.",
+      "boundary": "There is no certified end-to-end query schedule or operation budget. The first-step probability calculation is not a resource estimate."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "efa3f20fb2aa51bf8dd52e8cd9907ad1ec68cce1"
+  }
+}

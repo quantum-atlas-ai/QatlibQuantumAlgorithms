@@ -1,1 +1,25 @@
-{}
+{
+  "AmpOps21": {
+    "arxiv_id": "2105.09559",
+    "authors": [
+      "Hyeokjea Kwon",
+      "Joonwoo Bae"
+    ],
+    "cited_by": [],
+    "claims": 13,
+    "doi": "10.1103/physreva.104.062438",
+    "file": "metadata/papers/AmpOps21.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.AmpOps21.LimitingRegion",
+      "QatlibQuantumAlgorithms.Papers.AmpOps21.PhaseIteration",
+      "QatlibQuantumAlgorithms.Papers.AmpOps21.ProbabilityIncrement",
+      "QatlibQuantumAlgorithms.Papers.AmpOps21.ReachablePhase",
+      "QatlibQuantumAlgorithms.Papers.AmpOps21.SourceChecks",
+      "QatlibQuantumAlgorithms.Papers.AmpOps21.WindowMeasure"
+    ],
+    "supplemental_results": 6,
+    "theorems": 32,
+    "title": "Quantum Amplitude Amplification Operators",
+    "year": "2021"
+  }
+}
