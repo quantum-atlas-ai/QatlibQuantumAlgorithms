@@ -1,3 +1,9 @@
 module
 
 public import QatlibQuantumAlgorithms.Concepts.StateReflection.RankOne
+public import QatlibQuantumAlgorithms.Papers.AmpOps21.LimitingRegion
+public import QatlibQuantumAlgorithms.Papers.AmpOps21.PhaseIteration
+public import QatlibQuantumAlgorithms.Papers.AmpOps21.ProbabilityIncrement
+public import QatlibQuantumAlgorithms.Papers.AmpOps21.ReachablePhase
+public import QatlibQuantumAlgorithms.Papers.AmpOps21.SourceChecks
+public import QatlibQuantumAlgorithms.Papers.AmpOps21.WindowMeasure
