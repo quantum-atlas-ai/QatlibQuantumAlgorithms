@@ -1,6 +1,6 @@
 # Quantum algorithms and query complexity
 
-[简体中文](README.zh.md) · [Plan #1](../../issues/1) · [Ledger #3](../../issues/3) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+[简体中文](README.zh.md) · [Plan #1](https://github.com/quantum-atlas-ai/QatlibQuantumAlgorithms/issues/1) · [Ledger #3](https://github.com/quantum-atlas-ai/QatlibQuantumAlgorithms/issues/3) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
 This library covers amplitude amplification, quantum queries and access models. The [paper index](metadata/papers.json) contains 2 records. Check each record for proved scope and remaining obligations.
 

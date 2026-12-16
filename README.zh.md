@@ -1,6 +1,6 @@
 # 量子算法与查询复杂性
 
-[English](README.md) · [规划 #1](../../issues/1) · [台账 #3](../../issues/3) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+[English](README.md) · [规划 #1](https://github.com/quantum-atlas-ai/QatlibQuantumAlgorithms/issues/1) · [台账 #3](https://github.com/quantum-atlas-ai/QatlibQuantumAlgorithms/issues/3) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
 本仓面向振幅放大、量子查询与访问模型。 [论文索引](metadata/papers.json)有 2 条登记，具体证明范围与缺口见各篇记录。
 
