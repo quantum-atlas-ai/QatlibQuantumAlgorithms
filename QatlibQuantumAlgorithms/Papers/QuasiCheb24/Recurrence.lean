@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Papers.FixedPtSearch14.FixedPoint.OptimalFixedPoint
+public import QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.OptimalFixedPoint
 
 /-!
 # The quasi-Chebyshev recurrence

@@ -1,7 +1,7 @@
 module
 
 public import QatlibQuantumAlgorithms.Papers.AmpOps21.WindowMeasure
-public import Qatlib.Papers.QInspired25.MainResults.CommutingHadamards
+public import QatlibQuantumAlgorithms.Papers.QInspired25.MainResults.CommutingHadamards
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Linarith
