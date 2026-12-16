@@ -96473,8 +96473,8 @@
         "paper_id": "QMAvsQCMA25"
       }
     ],
-    "statement": "theorem hadamardFock_unitary : ∀ (n : ℕ),\n  Qatlib.Papers.QMAvsQCMA25.Forrelation.CompressedOracleBosonicDefs.hadamardFock n ∈ Matrix.unitaryGroup (Fin (2 ^ n)) ℂ",
-    "statement_sha256": "9b0d420bf67e54d6c972ca1c490c8423d1a859241fec94c7972ff73f2897aaaf"
+    "statement": "theorem hadamardFock_unitary : ∀ (n : ℕ), Qatlib.Papers.QMAvsQCMA25.Forrelation.CompressedOracleBosonicDefs.hadamardFock n ∈ 𝐔[Fin (2 ^ n)]",
+    "statement_sha256": "89f3209281ab8682e5c6af94eb1c0687cd188ebab4a5b0323c367113c6644e7d"
   },
   "Qatlib.Papers.QMAvsQCMA25.Forrelation.CompressedOracleBosonic.lambdaSuccFull_eq_diagonal": {
     "file": "QatlibQuantumAlgorithms/Papers/QMAvsQCMA25/Forrelation/CompressedOracleBosonic.lean",
@@ -97481,8 +97481,8 @@
         "supplemental": "s089"
       }
     ],
-    "statement": "theorem forrPhaseOracleS_unitary : ∀ (n : ℕ) (S : Qatlib.Foundations.PureStateMath.Reg n → Bool) (W : Type) [inst : Fintype W] [inst_1 : DecidableEq W],\n  Qatlib.Concepts.QmaCompleteness.WitnessSampler.forrPhaseOracleS n S W ∈\n    Matrix.unitaryGroup (Qatlib.Concepts.QmaCompleteness.WitnessSampler.ForrSpace n W) ℂ",
-    "statement_sha256": "60dd0d0df5a42941739278e975d4e652ceec58a4e464259dfc5ec3974012b6cb"
+    "statement": "theorem forrPhaseOracleS_unitary : ∀ (n : ℕ) (S : Qatlib.Foundations.PureStateMath.Reg n → Bool) (W : Type) [inst : Fintype W] [inst_1 : DecidableEq W],\n  Qatlib.Concepts.QmaCompleteness.WitnessSampler.forrPhaseOracleS n S W ∈\n    𝐔[Qatlib.Concepts.QmaCompleteness.WitnessSampler.ForrSpace n W]",
+    "statement_sha256": "3c9ca18cee04ac596f3fef8b8a95a74f49c729da125b15496afca3ed86a0e7c2"
   },
   "Qatlib.Papers.QMAvsQCMA25.Forrelation.CompressedQueryDynamics.forrPhaseOracleU_unitary": {
     "file": "QatlibQuantumAlgorithms/Papers/QMAvsQCMA25/Forrelation/CompressedQueryDynamics.lean",
@@ -97496,8 +97496,8 @@
         "supplemental": "s090"
       }
     ],
-    "statement": "theorem forrPhaseOracleU_unitary : ∀ (n : ℕ) (U : Qatlib.Foundations.PureStateMath.Reg n → Bool) (W : Type) [inst : Fintype W] [inst_1 : DecidableEq W],\n  Qatlib.Concepts.QmaCompleteness.WitnessSampler.forrPhaseOracleU n U W ∈\n    Matrix.unitaryGroup (Qatlib.Concepts.QmaCompleteness.WitnessSampler.ForrSpace n W) ℂ",
-    "statement_sha256": "800a0c4b3be277268ed0f3ccf271a918804f4359d4526c8b30efaa5ca229da89"
+    "statement": "theorem forrPhaseOracleU_unitary : ∀ (n : ℕ) (U : Qatlib.Foundations.PureStateMath.Reg n → Bool) (W : Type) [inst : Fintype W] [inst_1 : DecidableEq W],\n  Qatlib.Concepts.QmaCompleteness.WitnessSampler.forrPhaseOracleU n U W ∈\n    𝐔[Qatlib.Concepts.QmaCompleteness.WitnessSampler.ForrSpace n W]",
+    "statement_sha256": "7747155bba09814a928971765d32f0a05a0efc75123826653672700922dfc45d"
   },
   "Qatlib.Papers.QMAvsQCMA25.Forrelation.CompressedQueryDynamics.listCount_eq_zero_iff": {
     "file": "QatlibQuantumAlgorithms/Papers/QMAvsQCMA25/Forrelation/CompressedQueryDynamics.lean",
@@ -98294,8 +98294,8 @@
         "supplemental": "s140"
       }
     ],
-    "statement": "theorem applyGate_bornMass : ∀ {X : Type} [inst : Fintype X] [inst_1 : DecidableEq X] {U : Matrix X X ℂ},\n  U ∈ Matrix.unitaryGroup X ℂ →\n    ∀ (v : Qatlib.Foundations.PureStateMath.QState X),\n      ∑ z, Qatlib.Foundations.PureStateMath.BornProb (Qatlib.Foundations.PureStateMath.ApplyGate U v) z =\n        ∑ z, Qatlib.Foundations.PureStateMath.BornProb v z",
-    "statement_sha256": "935aaeffd977d3481a35fbda9529c001334a196a52060a0787e1814714f8b53c"
+    "statement": "theorem applyGate_bornMass : ∀ {X : Type} [inst : Fintype X] [inst_1 : DecidableEq X] {U : Matrix X X ℂ},\n  U ∈ 𝐔[X] →\n    ∀ (v : Qatlib.Foundations.PureStateMath.QState X),\n      ∑ z, Qatlib.Foundations.PureStateMath.BornProb (Qatlib.Foundations.PureStateMath.ApplyGate U v) z =\n        ∑ z, Qatlib.Foundations.PureStateMath.BornProb v z",
+    "statement_sha256": "b44791a706e36d764a7b960fc6456b5e8b3e8bb12aa821b7b0533927cdab81f4"
   },
   "Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.applyGate_eq_sum": {
     "file": "QatlibQuantumAlgorithms/Papers/QMAvsQCMA25/Forrelation/XorCompressedDatabaseIntertwining.lean",
@@ -98429,8 +98429,8 @@
         "supplemental": "s149"
       }
     ],
-    "statement": "theorem conjTranspose_mem_unitaryGroup' : ∀ {X : Type} [inst : Fintype X] [inst_1 : DecidableEq X] {A : Matrix X X ℂ},\n  A ∈ Matrix.unitaryGroup X ℂ → A.conjTranspose ∈ Matrix.unitaryGroup X ℂ",
-    "statement_sha256": "374cea6bca92446610713a2de12c1f78ef6a2e382a56391bda3a58204b5d7943"
+    "statement": "theorem conjTranspose_mem_unitaryGroup' : ∀ {X : Type} [inst : Fintype X] [inst_1 : DecidableEq X] {A : Matrix X X ℂ}, A ∈ 𝐔[X] → A.conjTranspose ∈ 𝐔[X]",
+    "statement_sha256": "8896ff908632fdcd2dacb191a5e4935ce269b4c3519cc27d27a6b1bbdc12ba3a"
   },
   "Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.controlHadamard_unitary'": {
     "file": "QatlibQuantumAlgorithms/Papers/QMAvsQCMA25/Forrelation/XorCompressedDatabaseIntertwining.lean",
@@ -98444,8 +98444,8 @@
         "supplemental": "s150"
       }
     ],
-    "statement": "theorem controlHadamard_unitary' : ∀ {I W : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype W] [inst_3 : DecidableEq W],\n  Qatlib.Concepts.CompressedQuery.CompressOracle.controlHadamard ∈ Matrix.unitaryGroup ((I × Bool) × W) ℂ",
-    "statement_sha256": "2631f5957216fb78b5ff0633e4a6f359b16920524bed3f11caa0a84638bed044"
+    "statement": "theorem controlHadamard_unitary' : ∀ {I W : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype W] [inst_3 : DecidableEq W],\n  Qatlib.Concepts.CompressedQuery.CompressOracle.controlHadamard ∈ 𝐔[(I × Bool) × W]",
+    "statement_sha256": "437a8ba6e9417068245ce0c402faf5d73401770d2bfbe776aa97256cd129c825"
   },
   "Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.databaseCard_xorWriteAt_le": {
     "file": "QatlibQuantumAlgorithms/Papers/QMAvsQCMA25/Forrelation/XorCompressedDatabaseIntertwining.lean",
@@ -98594,8 +98594,8 @@
         "supplemental": "s160"
       }
     ],
-    "statement": "theorem databaseTargetHadamard_unitary : ∀ {I W : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype W] [inst_3 : DecidableEq W],\n  Qatlib.Concepts.QueryComplexity.DegreeMethod.databaseTargetHadamard ∈\n    Matrix.unitaryGroup (((I × Bool) × W) × (I → Bool)) ℂ",
-    "statement_sha256": "73cfdc3e8c7a131df64eb98bdd45beee713332dda3d497c689d57e315d6f1ca4"
+    "statement": "theorem databaseTargetHadamard_unitary : ∀ {I W : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype W] [inst_3 : DecidableEq W],\n  Qatlib.Concepts.QueryComplexity.DegreeMethod.databaseTargetHadamard ∈ 𝐔[((I × Bool) × W) × (I → Bool)]",
+    "statement_sha256": "6427352c192ef2945613652a59f6f66c7b3609edc8ef0890018c172903a1903b"
   },
   "Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.databaseXorOracle_bornMass": {
     "file": "QatlibQuantumAlgorithms/Papers/QMAvsQCMA25/Forrelation/XorCompressedDatabaseIntertwining.lean",
@@ -98909,8 +98909,8 @@
         "supplemental": "s181"
       }
     ],
-    "statement": "theorem databaseXorOracle_unitary : ∀ {I W : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype W] [inst_3 : DecidableEq W] (p : ℝ),\n  0 ≤ p →\n    p ≤ 1 →\n      Qatlib.Concepts.QueryComplexity.DegreeMethod.databaseXorOracle p ∈\n        Matrix.unitaryGroup (((I × Bool) × W) × (I → Bool)) ℂ",
-    "statement_sha256": "20340e2de411f2ca1e07085efedafa58ca92532787668f09343d269deb1d5517"
+    "statement": "theorem databaseXorOracle_unitary : ∀ {I W : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype W] [inst_3 : DecidableEq W] (p : ℝ),\n  0 ≤ p → p ≤ 1 → Qatlib.Concepts.QueryComplexity.DegreeMethod.databaseXorOracle p ∈ 𝐔[((I × Bool) × W) × (I → Bool)]",
+    "statement_sha256": "68a4f595aca0a85bc59ea60816388a01c13a366e9409062e439bf5b6cafd29fe"
   },
   "Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.databaseXorOracle_write_entry": {
     "file": "QatlibQuantumAlgorithms/Papers/QMAvsQCMA25/Forrelation/XorCompressedDatabaseIntertwining.lean",
@@ -99089,8 +99089,8 @@
         "supplemental": "s193"
       }
     ],
-    "statement": "theorem jointPhaseOracle_unitary' : ∀ {I W : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype W] [inst_3 : DecidableEq W],\n  Qatlib.Concepts.CompressedQuery.CompressOracle.jointPhaseOracle ∈\n    Matrix.unitaryGroup (((I × Bool) × W) × (I → Bool)) ℂ",
-    "statement_sha256": "6306423534fa1396e684fce7533613cd189a7bb0036badc39824d37f0d997c6c"
+    "statement": "theorem jointPhaseOracle_unitary' : ∀ {I W : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype W] [inst_3 : DecidableEq W],\n  Qatlib.Concepts.CompressedQuery.CompressOracle.jointPhaseOracle ∈ 𝐔[((I × Bool) × W) × (I → Bool)]",
+    "statement_sha256": "4df1f7325df89b948b0a21ed541e1f49a9323e64e29abf6e8b0dcb06c667420f"
   },
   "Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.matrix_eq_of_applyGate_ket": {
     "file": "QatlibQuantumAlgorithms/Papers/QMAvsQCMA25/Forrelation/XorCompressedDatabaseIntertwining.lean",
@@ -99134,8 +99134,8 @@
         "supplemental": "s196"
       }
     ],
-    "statement": "theorem permGate_unitary : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (f : I ≃ I),\n  Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.permGate f ∈ Matrix.unitaryGroup I ℂ",
-    "statement_sha256": "8241ad692d13d15608301b851476fdcc6b1e9dfc241a10608624d693258e25d5"
+    "statement": "theorem permGate_unitary : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (f : I ≃ I),\n  Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.permGate f ∈ 𝐔[I]",
+    "statement_sha256": "2785acdad97669250f7ca85c4e2dd8a24d68fb71e447150bc7511a6b46aefed3"
   },
   "Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.run_bornMass": {
     "file": "QatlibQuantumAlgorithms/Papers/QMAvsQCMA25/Forrelation/XorCompressedDatabaseIntertwining.lean",
@@ -99149,8 +99149,8 @@
         "supplemental": "s197"
       }
     ],
-    "statement": "theorem run_bornMass : ∀ {X : Type} [inst : Fintype X] [inst_1 : DecidableEq X] {O : Matrix X X ℂ},\n  O ∈ Matrix.unitaryGroup X ℂ →\n    ∀ (D : Qatlib.Foundations.QueryWordCore.Circuit.Circuit X),\n      Qatlib.Foundations.QueryWordCore.Circuit.IsUnitaryCircuit D →\n        ∀ (v : Qatlib.Foundations.PureStateMath.QState X),\n          ∑ z, Qatlib.Foundations.PureStateMath.BornProb (Qatlib.Foundations.QueryWordCore.Circuit.Run O D v) z =\n            ∑ z, Qatlib.Foundations.PureStateMath.BornProb v z",
-    "statement_sha256": "252e7dcd2a5e90412bd8be28c3e9a7a16e3c9bc14200840b1631a3958bc2470c"
+    "statement": "theorem run_bornMass : ∀ {X : Type} [inst : Fintype X] [inst_1 : DecidableEq X] {O : Matrix X X ℂ},\n  O ∈ 𝐔[X] →\n    ∀ (D : Qatlib.Foundations.QueryWordCore.Circuit.Circuit X),\n      Qatlib.Foundations.QueryWordCore.Circuit.IsUnitaryCircuit D →\n        ∀ (v : Qatlib.Foundations.PureStateMath.QState X),\n          ∑ z, Qatlib.Foundations.PureStateMath.BornProb (Qatlib.Foundations.QueryWordCore.Circuit.Run O D v) z =\n            ∑ z, Qatlib.Foundations.PureStateMath.BornProb v z",
+    "statement_sha256": "d6e6af44b4a5a757e4aad2c34465d16b01db6bfe9779d442003e6d3941f75746"
   },
   "Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.run_preserves_normalized": {
     "file": "QatlibQuantumAlgorithms/Papers/QMAvsQCMA25/Forrelation/XorCompressedDatabaseIntertwining.lean",
@@ -99164,8 +99164,8 @@
         "supplemental": "s198"
       }
     ],
-    "statement": "theorem run_preserves_normalized : ∀ {X : Type} [inst : Fintype X] [inst_1 : DecidableEq X] {O : Matrix X X ℂ},\n  O ∈ Matrix.unitaryGroup X ℂ →\n    ∀ (D : Qatlib.Foundations.QueryWordCore.Circuit.Circuit X),\n      Qatlib.Foundations.QueryWordCore.Circuit.IsUnitaryCircuit D →\n        ∀ (v : Qatlib.Foundations.PureStateMath.QState X),\n          Qatlib.Foundations.PureStateMath.Normalized v →\n            Qatlib.Foundations.PureStateMath.Normalized (Qatlib.Foundations.QueryWordCore.Circuit.Run O D v)",
-    "statement_sha256": "785220ca575c623cc48317193d7f6d0e9532cd0a8afa61e6a6672b13bf8356ac"
+    "statement": "theorem run_preserves_normalized : ∀ {X : Type} [inst : Fintype X] [inst_1 : DecidableEq X] {O : Matrix X X ℂ},\n  O ∈ 𝐔[X] →\n    ∀ (D : Qatlib.Foundations.QueryWordCore.Circuit.Circuit X),\n      Qatlib.Foundations.QueryWordCore.Circuit.IsUnitaryCircuit D →\n        ∀ (v : Qatlib.Foundations.PureStateMath.QState X),\n          Qatlib.Foundations.PureStateMath.Normalized v →\n            Qatlib.Foundations.PureStateMath.Normalized (Qatlib.Foundations.QueryWordCore.Circuit.Run O D v)",
+    "statement_sha256": "3d6eaae4ef7248b76d04f25ee94df077c2747902c645d2c960036a871ad1ba0a"
   },
   "Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.sum_ite_univ": {
     "file": "QatlibQuantumAlgorithms/Papers/QMAvsQCMA25/Forrelation/XorCompressedDatabaseIntertwining.lean",
@@ -99254,8 +99254,8 @@
         "supplemental": "s204"
       }
     ],
-    "statement": "theorem xorAddressGate_unitary : ∀ {I W : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype W] [inst_3 : DecidableEq W] (f : I ≃ I),\n  Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.xorAddressGate f ∈\n    Matrix.unitaryGroup (((I × Bool) × W) × (I → Bool)) ℂ",
-    "statement_sha256": "40e7b4182a4fa3459129fb5d3a4eb1ba235b8a803787bea40521f4640b401ee2"
+    "statement": "theorem xorAddressGate_unitary : ∀ {I W : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype W] [inst_3 : DecidableEq W] (f : I ≃ I),\n  Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.xorAddressGate f ∈\n    𝐔[((I × Bool) × W) × (I → Bool)]",
+    "statement_sha256": "f604f4e4e25e90945de731ecb64289e13d950d8f769c79391931cf5c7e4efe58"
   },
   "Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.xorDecode_apply": {
     "file": "QatlibQuantumAlgorithms/Papers/QMAvsQCMA25/Forrelation/XorCompressedDatabaseIntertwining.lean",
@@ -99464,8 +99464,8 @@
         "supplemental": "s218"
       }
     ],
-    "statement": "theorem xorDecode_unitary : ∀ {I W : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype W] [inst_3 : DecidableEq W] (p : ℝ),\n  0 ≤ p →\n    p ≤ 1 →\n      Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.xorDecode p ∈\n        Matrix.unitaryGroup (((I × Bool) × W) × (I → Bool)) ℂ",
-    "statement_sha256": "b16312b2db6052e58f90d288231b44db20afc78f110f63309476f7bf607868a3"
+    "statement": "theorem xorDecode_unitary : ∀ {I W : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype W] [inst_3 : DecidableEq W] (p : ℝ),\n  0 ≤ p →\n    p ≤ 1 →\n      Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.xorDecode p ∈\n        𝐔[((I × Bool) × W) × (I → Bool)]",
+    "statement_sha256": "9c2c5c3bcb6de8b50981ebec4c202c030295752a526f77b533b61a32ffb44ff3"
   },
   "Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.xorEncode_conjTranspose": {
     "file": "QatlibQuantumAlgorithms/Papers/QMAvsQCMA25/Forrelation/XorCompressedDatabaseIntertwining.lean",
@@ -99524,8 +99524,8 @@
         "supplemental": "s222"
       }
     ],
-    "statement": "theorem xorEncode_unitary : ∀ {I W : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype W] [inst_3 : DecidableEq W] (p : ℝ),\n  0 ≤ p →\n    p ≤ 1 →\n      Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.xorEncode p ∈\n        Matrix.unitaryGroup (((I × Bool) × W) × (I → Bool)) ℂ",
-    "statement_sha256": "a10faeb4dcbdc2bb3e276b69d1e474fe1a563e9248136d516d8d420a6d1738de"
+    "statement": "theorem xorEncode_unitary : ∀ {I W : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype W] [inst_3 : DecidableEq W] (p : ℝ),\n  0 ≤ p →\n    p ≤ 1 →\n      Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.xorEncode p ∈\n        𝐔[((I × Bool) × W) × (I → Bool)]",
+    "statement_sha256": "9844774244446452b65923273153f863165403ceffd60a2bacbe59c8e457378f"
   },
   "Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.xorJointPhase_conj": {
     "file": "QatlibQuantumAlgorithms/Papers/QMAvsQCMA25/Forrelation/XorCompressedDatabaseIntertwining.lean",
@@ -99704,8 +99704,8 @@
         "supplemental": "s234"
       }
     ],
-    "statement": "theorem xorPurifiedQuery_unitary : ∀ {I W : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype W] [inst_3 : DecidableEq W],\n  Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.xorPurifiedQuery ∈\n    Matrix.unitaryGroup (((I × Bool) × W) × (I → Bool)) ℂ",
-    "statement_sha256": "a1fd4f45d8abf36a732f29fc3599a0b7a5de6825c2e2520ffd8a50f79c391c70"
+    "statement": "theorem xorPurifiedQuery_unitary : ∀ {I W : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype W] [inst_3 : DecidableEq W],\n  Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.xorPurifiedQuery ∈\n    𝐔[((I × Bool) × W) × (I → Bool)]",
+    "statement_sha256": "2daeea4a75e4fa998765be8c4b09d03b56babe9d78cace3e2db049872cb13171"
   },
   "Qatlib.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining.xorReachable_card": {
     "file": "QatlibQuantumAlgorithms/Papers/QMAvsQCMA25/Forrelation/XorCompressedDatabaseIntertwining.lean",
