@@ -1,7 +1,8 @@
 {
-  "base_metadata_commit": "bf63e41188602b1b60daca92cca1bf63b67ade74",
-  "candidate_library_commit": "69b495fd5ed2a37735378b0bc665b963a895b781",
+  "base_metadata_commit": "a8fdc4167e0d1f28d15a346c4ece814cf553775d",
+  "candidate_library_commit": "33e6db71572c80fbefd0b3d95cf93939f82f6b69",
   "retained_papers": {
-    "AmpOps21": "908c2bc61f69166edb2cc09a3a62fd85660b8cf7f48f91c0ec61764aa6a5db2c"
+    "AmpOps21": "908c2bc61f69166edb2cc09a3a62fd85660b8cf7f48f91c0ec61764aa6a5db2c",
+    "QuasiCheb24": "543da6627b0b13ada80d269002098cfd1b60052b7fe9f2a1994f93c7431890c0"
   }
 }
