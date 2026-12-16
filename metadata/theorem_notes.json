@@ -1,0 +1,846 @@
+{
+  "Qatlib.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseOutputLayout.separate": {
+    "note": "For every input index i and output index j of a phase-output layout, read i is distinct from out j.",
+    "statement_sha256": "c3d38a8ca662bc7e3a88dbf47dcfa55e719bbca5fd5ba61c9e82794a7632e860"
+  },
+  "Qatlib.Papers.AbelianStabil95.AbelianStabil.PrecisionBound.PartialOp.Represents.cod_le": {
+    "note": "If a partial operator U Represents another partial operator U' with error parameter δ, then U.cod ≤ U'.cod.",
+    "statement_sha256": "e594caf7271256aadd4461d26802e22b9742c0fdce414e769d100a65f2d6ead0"
+  },
+  "Qatlib.Papers.AbelianStabil95.AbelianStabil.PrecisionBound.PartialOp.Represents.dom_le": {
+    "note": "If a partial operator U Represents another partial operator U' with error parameter δ, then U.dom ≤ U'.dom.",
+    "statement_sha256": "f72cb52e58df94b3c4659136d8c5c9d0c2250e411fda33a6c4e2b0addfebe0e8"
+  },
+  "Qatlib.Papers.AbelianStabil95.AbelianStabil.PrecisionBound.PartialOp.Represents.error": {
+    "note": "If U Represents U' with error parameter δ, then for every ξ in U.dom, the norm of the difference between the corresponding images under U.iso and U'.iso is at most δ times the norm of ξ.",
+    "statement_sha256": "6c897b38693192c1836d633d8affade1351820df296bd78beddbb869b9820485"
+  },
+  "Qatlib.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicNativeLayout.disjoint": {
+    "note": "For every data index i and decoder index j in their respective declared finite ranges, the cyclic native layout satisfies data i ≠ decoder j.",
+    "statement_sha256": "709105f3942b7f9489fbf7d230bb01b35263be3a0cba348c6456fb4e3f8b6b84"
+  },
+  "Qatlib.Papers.AbelianStabil95.AbelianStabil.ReversibleModel.BGate.keepsIn": {
+    "note": "For every reversible memory state x, applying a BGate preserves the first component of x.",
+    "statement_sha256": "a31c7542aabd5f9a8ec5abc651ddfea615fcab17a24bb9e695a7dff57908747f"
+  },
+  "Qatlib.Papers.AbelianStabil95.AbelianStabil.ReversibleModel.RevBasis.inv_mem": {
+    "note": "For every permutation g of Γ, if g belongs to a reversible basis, then its inverse permutation g.symm also belongs to that basis.",
+    "statement_sha256": "87701783726df29f2201bcb1261d5056a788770627dee880b061850de26a09cb"
+  },
+  "Qatlib.Papers.AdaptiveTest26.MainResults.RandomizedNonAdaptiveStrategy.weight_nonneg": {
+    "note": "Every weight indexed by the support of a randomized nonadaptive strategy is nonnegative.",
+    "statement_sha256": "db34c4d3402784f51ab7e84b347c3c3540a45ff651ff6c4e6167902eb890fe2e"
+  },
+  "Qatlib.Papers.AdaptiveTest26.MainResults.RandomizedNonAdaptiveStrategy.weight_sum": {
+    "note": "The weights of a randomized nonadaptive strategy sum to one.",
+    "statement_sha256": "b568039c228f0eeaedd2b9c332beb542c5610cf37045310a162c9fb6e8dc2176"
+  },
+  "Qatlib.Papers.ArthurMerlin05.StaticGames.QipVerifier.maxAccept_nonneg": {
+    "note": "For every QipVerifier instance and every natural number n, the value maxAccept n is nonnegative.",
+    "statement_sha256": "11ca9c4994b2063f2235b1872ad83597bd33a0297dd1dfe4ee3575f6cced7d0e"
+  },
+  "Qatlib.Papers.ArthurMerlin05.StaticGames.QmamVerifier.accept_nonneg": {
+    "note": "For every QmamVerifier instance and all arguments n, y, l, ψ, and U of the stated types, the acceptance value is nonnegative.",
+    "statement_sha256": "2827e985a5c18d0c99e2bbd6f105993e9d107dfeb8e8bf403149795adadb393b"
+  },
+  "Qatlib.Papers.ArxivCs0506068.MainResults.QamProcedure.legal": {
+    "note": "For every QamProcedure and all Boolean lists x and y, the program on x and y is a legal finite gate word on witnessQubits(|x|) + auxQubits(|x|) + 1 qubits.",
+    "statement_sha256": "6afdc9fbd93e5530d821a65a56ef8eb322b6820e32473ff054bca654d6feed7b"
+  },
+  "Qatlib.Papers.ArxivCs0506068.MainResults.QamProcedure.sizeBound": {
+    "note": "For every QamProcedure, there exist constants c and k such that, whenever the coin-string length y equals coinBits(|x|), the program length is at most c·|x|^k + c.",
+    "statement_sha256": "7082c19b18f2f3cc95240d210ef0880aca57ead96ccb496900767ba75352be18"
+  },
+  "Qatlib.Papers.ArxivCs0506068.MainResults.QipProcedure.legalFirst": {
+    "note": "For every QipProcedure and Boolean list x, the first gate on x is a legal finite gate word on verifierQubits(|x|) + messageQubits(|x|) qubits.",
+    "statement_sha256": "29d61a21e786b971a8acf09a6f5f20bd1a98b4b3fdd10facf37ee7b0ef6fb363"
+  },
+  "Qatlib.Papers.ArxivCs0506068.MainResults.QipProcedure.legalSecond": {
+    "note": "For every QipProcedure and Boolean list x, the second gate on x is a legal finite gate word on verifierQubits(|x|) + messageQubits(|x|) qubits.",
+    "statement_sha256": "a6363d89e65e393bead6e081d45c01c1237d1acbe983ed08f51b60a62c0e78a8"
+  },
+  "Qatlib.Papers.ArxivCs0506068.MainResults.QipProcedure.outputWire": {
+    "note": "For every QipProcedure and natural number n, verifierQubits n is strictly positive.",
+    "statement_sha256": "1e4cf62a4993eabbb0c19e237ed6556db1ead2ed54e853b3e45c49dcd83b0483"
+  },
+  "Qatlib.Papers.ArxivCs0506068.MainResults.QipProcedure.sizeBound": {
+    "note": "For every QipProcedure, there exist constants c and k such that the lengths of both its first and second gates on x are at most c·|x|^k + c for every Boolean list x.",
+    "statement_sha256": "2d18e0761975b7b10470d83203c745437a1acd4e4338381874d1b3e51f10f98a"
+  },
+  "Qatlib.Papers.ArxivCs0506068.MainResults.QipStrategy.hnormalized": {
+    "note": "For every QipStrategy instance, its state ψ satisfies the Normalized predicate.",
+    "statement_sha256": "b32d10dc244f7387dc45adb663fd4fa46b36e456d687e00c52de8264a99d0798"
+  },
+  "Qatlib.Papers.ArxivCs0506068.MainResults.QipStrategy.hunitary": {
+    "note": "For every QipStrategy instance, its operator U belongs to the unitary group on the register of messageQubits(|x|) + l qubits.",
+    "statement_sha256": "e1a6fe3ad8b0b8f3f791969b44ef98ae2ebcc93165ffcc938f9809bf0b5911c8"
+  },
+  "Qatlib.Papers.ArxivCs0506068.MainResults.QmamProcedure.legal": {
+    "note": "For every QmamProcedure and all Boolean lists x and y, the program on x and y is a legal finite gate word on m1(|x|) + m2(|x|) + aux(|x|) + 1 qubits.",
+    "statement_sha256": "4a64aaf06dc65a530a525f8b1ff478dcf2d09373ba67b2be239c23333b583ebf"
+  },
+  "Qatlib.Papers.ArxivCs0506068.MainResults.QmamProcedure.sizeBound": {
+    "note": "For every QmamProcedure, there exist constants c and k such that, whenever the coin-string length y equals coinBits(|x|), the program length is at most c·|x|^k + c.",
+    "statement_sha256": "dc7e2f864066d653668ecd54b7531127d6cca88aa4bef1b02bacbdb5266f8746"
+  },
+  "Qatlib.Papers.ArxivCs0506068.MainResults.QmamStrategy.hnormalized": {
+    "note": "For every QmamStrategy instance, its state ψ satisfies the Normalized predicate.",
+    "statement_sha256": "60baf2db91ecfee94a1047d93f14a624c716757f185438394357b79d61e7e1e7"
+  },
+  "Qatlib.Papers.ArxivCs0506068.MainResults.QmamStrategy.hunitary": {
+    "note": "For every QmamStrategy instance and every register state y on coinBits(|x|) qubits, U y belongs to the unitary group on the product of the m2(|x|)-qubit register and the l-qubit register.",
+    "statement_sha256": "cec68c6ce09d69bd93d8b5791d0f1a48c6cc873fc5e803a0b8da8de7320d0064"
+  },
+  "Qatlib.Papers.BettiHardness26.MainResults.Model.Setup.mu0_nonneg": {
+    "note": "For every finite-type setup and every element g of the finite type Γ, the value mu0 g is nonnegative.",
+    "statement_sha256": "6cf29a881299ca5c52600a6d8d106ddbdf2fdc8519207748d3fec680b364582d"
+  },
+  "Qatlib.Papers.BettiHardness26.MainResults.Model.Setup.mu0_sum": {
+    "note": "For every finite-type setup, the sum of mu0 g over all g in Γ equals 1.",
+    "statement_sha256": "7e71ab911cd9d72deaadc8335eb7b9f34c415226fee75ad609300123fbf0cc41"
+  },
+  "Qatlib.Papers.BettiHardness26.MainResults.Model.Setup.mu1_nonneg": {
+    "note": "For every finite-type setup and every element g of the finite type Γ, the value mu1 g is nonnegative.",
+    "statement_sha256": "68cee60c73f4d9b62816c2431bf3942f49bf3caffb3dfbd48d655082a19fd774"
+  },
+  "Qatlib.Papers.BettiHardness26.MainResults.Model.Setup.mu1_sum": {
+    "note": "For every finite-type setup, the sum of mu1 g over all g in Γ equals 1.",
+    "statement_sha256": "c15381c0f069cb66539d55be81cdb4061775838f5c52ba1fb84b427efa0d678e"
+  },
+  "Qatlib.Papers.CarlemanSim26.MainResults.BQPSolver.gap": {
+    "note": "For every BQP solver and every yes-instance x of its promise problem, the solver’s acceptance probability on x is at least 2/3.",
+    "statement_sha256": "53afcd26ce67f6cf75ee69955f3b18a9eee027e8ac28876c0a9a1e9edca5c62e"
+  },
+  "Qatlib.Papers.CarlemanSim26.MainResults.BQPSolver.gap_no": {
+    "note": "For every BQP solver and every no-instance x of its promise problem, the solver’s acceptance probability on x is at most 1/3.",
+    "statement_sha256": "c93fbb8fb238f9781d63941155e050dbdc38ead6bfb80f731fc4724e7ee59e6e"
+  },
+  "Qatlib.Papers.CarlemanSim26.MainResults.BQPSolver.gatePoly": {
+    "note": "For every BQP solver, there exist constants c and d such that the gate count on every instance x is at most c times (the instance size plus one) raised to d.",
+    "statement_sha256": "6a4527a928f86c94d89c15a18ed655433d081d20fa59bf9c101c9ff047a1df47"
+  },
+  "Qatlib.Papers.CarlemanSim26.MainResults.BQPSolver.queryPoly": {
+    "note": "For every BQP solver, there exist constants c and d such that the query count on every instance x is at most c times (the instance size plus one) raised to d.",
+    "statement_sha256": "0391fc1b8a0d6d00fbe62abeaf274850ac5d55df43b3696c1b8d0053f5b57bc0"
+  },
+  "Qatlib.Papers.CarlemanSim26.MainResults.BlockEncodingData.alpha_pos": {
+    "note": "For every block-encoding data object, the parameter alpha is strictly positive.",
+    "statement_sha256": "eec7a698c34a2b37823b01372349db014b279361646cc90e9af3c6db8d2d5769"
+  },
+  "Qatlib.Papers.CarlemanSim26.MainResults.LinearOdeSolverGuarantee.gateCost_nonneg": {
+    "note": "For every linear ODE solver guarantee and all real parameters a, b, c, and d, the gate cost at those parameters is nonnegative.",
+    "statement_sha256": "c99dc1fbd23b97a2549f61dd016b27c19c7c5ea23e189b2230c7f847759a1228"
+  },
+  "Qatlib.Papers.CarlemanSim26.MainResults.LinearOdeSolverGuarantee.queryCost_nonneg": {
+    "note": "For every linear ODE solver guarantee and all real parameters a, b, c, and d, the query cost at those parameters is nonnegative.",
+    "statement_sha256": "d113b9256099eaa1485b6ab153ced372fa47be3a3eb113fa42e0f6434c44dcf8"
+  },
+  "Qatlib.Papers.CarlemanSim26.MainResults.PolyReduction.preserves_no": {
+    "note": "For every polynomial reduction and every no-instance x of P, the reduction’s image of x is a no-instance of Q.",
+    "statement_sha256": "44a6bc3f590b82fa9615282558aa4df43e33588757ddab39157f30564b1ff578"
+  },
+  "Qatlib.Papers.CarlemanSim26.MainResults.PolyReduction.preserves_yes": {
+    "note": "For any polynomial reduction from promise problem P to promise problem Q, every yes-instance of P is mapped to a yes-instance of Q.",
+    "statement_sha256": "25fa20505b695c59ed8469a8d516f82057dd4a095d5e5a1bcef7ece435e47f4a"
+  },
+  "Qatlib.Papers.CarlemanSim26.MainResults.PolyReduction.sizePoly": {
+    "note": "For any polynomial reduction from P to Q, there exist constants c and d such that the Q-size of the image of every P-instance x is at most c times (P.size x + 1) raised to d.",
+    "statement_sha256": "ee3f456cf28c9b44c93646ee27c2046589ecde7bcb0b67ce4be07abdf3d01763"
+  },
+  "Qatlib.Papers.CarlemanSim26.MainResults.PromiseProblem.disjoint": {
+    "note": "For every promise problem, no instance belongs simultaneously to its yes-set and its no-set.",
+    "statement_sha256": "f0c0d76e6a38685dfcb244dd80d594a28711123799677b2d4aedb1bc3cc24f66"
+  },
+  "Qatlib.Papers.CertQuery09.MainResults.Source.QueryCostModel.base0": {
+    "note": "For every query cost model with dimension parameter d, the value of E0 at 1 equals d.",
+    "statement_sha256": "ea35935ea77c63296197b68e8114cd9886b40df882ca3ea3a0d84616a2103c5e"
+  },
+  "Qatlib.Papers.CertQuery09.MainResults.Source.QueryCostModel.base1": {
+    "note": "For every query cost model with dimension parameter d, the value of E1 at 1 equals c₁ times the square root of d.",
+    "statement_sha256": "3a9e72688c7378c553c8f2e43ede7c08dc9d306e13bf7aac0c2df126d07e28de"
+  },
+  "Qatlib.Papers.CertQuery09.MainResults.Source.QueryCostModel.step0": {
+    "note": "For every query cost model and every natural number k at least 2, E0 k equals d times E1 (k − 1).",
+    "statement_sha256": "0f95209781ec3edaf8c2dd37c5a88b44682179f033616cbedb77f7f6979430e6"
+  },
+  "Qatlib.Papers.CertQuery09.MainResults.Source.QueryCostModel.step1": {
+    "note": "For every query cost model and every natural number k at least 2, E1 k is at most a√(d^k) + bk log(d)√(d^(k−1)) + E0(k−1).",
+    "statement_sha256": "27cfc4e6b13f453d721790854365c5966381d484041b253f0a2823402b74bf99"
+  },
+  "Qatlib.Papers.CertSepAmb26.MainResults.MainConstruction.good": {
+    "note": "For every main construction, the table at position self.pos n is a GoodTable for all sufficiently large natural numbers n.",
+    "statement_sha256": "b6d4ab08ba76941f91f93196ccb62933637253a6d243b24c6a2192d911ab1261"
+  },
+  "Qatlib.Papers.CertSepAmb26.MainResults.MainConstruction.spec": {
+    "note": "For every main construction and every natural number n, the verifier self.ver n satisfies VerifierSpec for the position table self.pos n.",
+    "statement_sha256": "e92dd43d9bf4c937fdf1838880300cedc6b2205cca1427519f6bfce7b3b7ca72"
+  },
+  "Qatlib.Papers.CertSepAmb26.MainResults.VerifierSpec.iff": {
+    "note": "If verifier V satisfies VerifierSpec for position table P, then for all inputs x and y, Boolean β, and candidate string z, V accepts them exactly when H P x y equals some β.",
+    "statement_sha256": "3fd3b8e35afbbe9994ca10d8a8b10ec35c1a1e82278834e03cf5dbdfac141c9b"
+  },
+  "Qatlib.Papers.CertSepAmb26.MainResults.VerifierSpec.m_bound": {
+    "note": "If a verifier satisfies VerifierSpec for a position table of size n, then its parameter m is at most c(n + 1) for some constant c.",
+    "statement_sha256": "531ce919a030b712e3954182a3332b0e919ccf8c58f2671cac128ecf121403e8"
+  },
+  "Qatlib.Papers.CertSepAmb26.MainResults.VerifierSpec.query_bound": {
+    "note": "If a verifier satisfies VerifierSpec for a position table of size n, then some constant c bounds every query tree's MaxQueries by c times ((n + 1).log2 + 1), uniformly over tree indices and Boolean labels.",
+    "statement_sha256": "2fb4323e5fc20bf5ebbc7e7c0c1a4d907d331f40c7f8550de8165058bdace4ba"
+  },
+  "Qatlib.Papers.DQIQuadOpt25.MainResults.Source.TwoLevelGate.distinct": {
+    "note": "For every two-level gate with parameters p and n, its left and right components are distinct.",
+    "statement_sha256": "e5c08ffffac9d740c8a121cb8694bf4e45d45c6c02784ce3beb4e2cbe73f41a2"
+  },
+  "Qatlib.Papers.DQIQuadOpt25.MainResults.Source.TwoLevelGate.unitary": {
+    "note": "For every two-level gate with parameters p and n, its matrix belongs to the unitary group indexed by Fin 2.",
+    "statement_sha256": "8e5d4e086abeb06ec3bf3e318e30bbd7e4273d18931c40369bdd96b059e734df"
+  },
+  "Qatlib.Papers.ExactSimon97.MainResults.Adaptive.instFiniteCompatibleOracle": {
+    "note": "For every Boolean vector s and indexed families x and y of Boolean vectors and adaptive answers, the corresponding set of compatible oracles is finite.",
+    "statement_sha256": "bcfb5f89ccecdc08995ba420229a905be9ef26857dee504c0bc71520eae45405"
+  },
+  "Qatlib.Papers.ExactSimon97.MainResults.Adaptive.instFiniteHiddenOracle": {
+    "note": "For every natural number n, the type of adaptive hidden oracles parameterized by n is finite.",
+    "statement_sha256": "4b52fbef7f4bc97eb21da53e4d6cb43d356e24a449679d2056389203611531c9"
+  },
+  "Qatlib.Papers.ExactSimon97.MainResults.Adaptive.instFiniteLabeling": {
+    "note": "For every Boolean vector s, the set of adaptive labelings associated with s is finite.",
+    "statement_sha256": "030340debfec20dd45c757cd9a32de29013a0d800130fea91a032d372c6fe338"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.ConditionalChannelProgram.pureCertificate": {
+    "note": "For every ConditionalChannelProgram over a finite type O, PureUniformBranchBound holds for its actual, ideal, selected, error, and gap fields.",
+    "statement_sha256": "b2e6132876fdb0320b9a29e6d57768dca5543ec86def8aefd96d51403a818543"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.DatabaseTable.entry_width": {
+    "note": "For every DatabaseTable and every row index i, the length of entry i equals the table's width field.",
+    "statement_sha256": "a7a781a40c6b774cd0d9a4e2750b0ed75d0ef64d261c0c0bc468e7d8838db1cb"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.RelativeAEPromise.a₀_le_one": {
+    "note": "For every RelativeAEPromise, the a₀ field is at most 1.",
+    "statement_sha256": "7ea32e2eb7a723b2a0e783a7a40b934d4ff6b6a4c53958975c2a499f6e9d5d21"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.RelativeAEPromise.a₀_pos": {
+    "note": "For every RelativeAEPromise, the a₀ field is strictly positive.",
+    "statement_sha256": "bb2b4aa02fa3e2d0305eb265b614888d9973b509d080c7b7e1888dbc6df1b5be"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.RelativeEndpointContract.a₀_le_one": {
+    "note": "For every RelativeEndpointContract, the a₀ field is at most 1.",
+    "statement_sha256": "2e006da60ee05b9a6a1a5af5b3e7b2477028e8557caf8e9fab2f3a36933b4fd2"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.RelativeEndpointContract.a₀_pos": {
+    "note": "For every RelativeEndpointContract, the a₀ field is strictly positive.",
+    "statement_sha256": "0368b22bbfe6761281c16dca88bf9d6d5a574b23a5cd9eb6af9bf4b3e9113a1d"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.RelativeEndpointContract.δ_lt_one": {
+    "note": "For every RelativeEndpointContract, the δ field is strictly less than 1.",
+    "statement_sha256": "448babfc0ff76a8764d5f4caa5cfc94df159909019f28c54ebdd52f7a4deb8fc"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.RelativeEndpointContract.δ_nonneg": {
+    "note": "For every RelativeEndpointContract, the δ field is nonnegative.",
+    "statement_sha256": "f9f44e1dfbcfbb3130e89479060f514c99bad2e7f07b7fef74bcbcb42e9826b2"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.RelativeEndpointContract.ε_pos": {
+    "note": "For every RelativeEndpointContract, the ε field is strictly positive.",
+    "statement_sha256": "9af83c674a9a8fc24209b2aaaa2f6520dc1d92203d3927c56e3f4d61799a78d2"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.SinEnvelopeFilterExecution.error_le": {
+    "note": "For every SinEnvelopeFilterExecution with real parameters d and θ, the norm of its rotation minus sinEnvelopeFlagRotation d θ is at most its error field.",
+    "statement_sha256": "2bdede0cf72a869e41822d6e5488611fe54b8cae3ca98f0f8220b48002b79c2d"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.SinEnvelopeFilterExecution.error_nonneg": {
+    "note": "For every SinEnvelopeFilterExecution with real parameters d and θ, its error field is nonnegative.",
+    "statement_sha256": "7d9f3e67e74013c5445a14ca1434b848ee354cf51259e015a106c7e5780b6a73"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.SinEnvelopeFilterExecution.threshold_pos": {
+    "note": "For every SinEnvelopeFilterExecution with real parameters d and θ, the parameter d is strictly positive.",
+    "statement_sha256": "548b8acea450043f1f9fb9d5b428e3a2cb935e627b23fe9118a07d8b146c4982"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.VarianceCertificate.V_nonneg": {
+    "note": "For every VarianceCertificate, the V field is nonnegative.",
+    "statement_sha256": "946e3accba8b6c4ce960dd12f4b72966e27373618d483cbecd46202d306a942d"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.VarianceCertificate.σ_pos": {
+    "note": "For every VarianceCertificate, the σ field is strictly positive.",
+    "statement_sha256": "f389e842453b4da6477342b8c06d241962afd5f09cb5e832b8bbfbc24d5daa78"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.VarianceOnlyEndpoint.V_nonneg": {
+    "note": "For every VarianceOnlyEndpoint, the V field is nonnegative.",
+    "statement_sha256": "10dba6cbc90d2e3003feea3202bb49612405ea96afb3a556b886e859e233b247"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.VarianceOnlyEndpoint.σ_pos": {
+    "note": "For every VarianceOnlyEndpoint, the σ field is strictly positive.",
+    "statement_sha256": "13931b0ef8f29dcf436cbf50a0bc18d19848124768d30e803ae8f2ad28204ef1"
+  },
+  "Qatlib.Papers.FixedPtSearch14.FixedPoint.VarianceOnlyEndpoint.τ_pos": {
+    "note": "For every VarianceOnlyEndpoint, the τ field is strictly positive.",
+    "statement_sha256": "f8d9b507cd2de070f5b867bb4321a6e201f93124d7391cc625ca5bbdd899984f"
+  },
+  "Qatlib.Papers.GateEffSim12.MainResults.SourceModel.ContinuousTimeQueryAlgorithm.p_nonneg": {
+    "note": "For every continuous-time query algorithm, every input x, and every output o, the value p x o is nonnegative.",
+    "statement_sha256": "65b3e181963724fbb93128fcd81996555d6ca3924a29475e8e7de220bc62e098"
+  },
+  "Qatlib.Papers.GateEffSim12.MainResults.SourceModel.ContinuousTimeQueryAlgorithm.p_sum": {
+    "note": "For every continuous-time query algorithm and every input x, the sum of p x o over all outputs o equals one.",
+    "statement_sha256": "716f98b4f75f1e2e7994d883c111f3816e04923df5a481a68c068cb99c7381e1"
+  },
+  "Qatlib.Papers.GateEffSim12.MainResults.SourceModel.ContinuousTimeQueryAlgorithm.time_pos": {
+    "note": "Every continuous-time query algorithm has strictly positive time.",
+    "statement_sha256": "e474fe8253a4a36d439255ceee09cd76f276eda9aeaf4951ca744f64470ff0b2"
+  },
+  "Qatlib.Papers.GateEffSim12.MainResults.SourceModel.DiscreteQueryAlgorithm.p_nonneg": {
+    "note": "For every discrete-query algorithm, every input x, and every output o, the value p x o is nonnegative.",
+    "statement_sha256": "8afc838eb8a00d9775950443a9d7d76ffd3d57a46215170f666661c81635a661"
+  },
+  "Qatlib.Papers.GateEffSim12.MainResults.SourceModel.DiscreteQueryAlgorithm.p_sum": {
+    "note": "For every discrete-query algorithm and every input x, the sum of p x o over all outputs o equals one.",
+    "statement_sha256": "903958ec9f0d065e273db34bb28dbd73a93d347d6aa6a375ef3df776e90637fc"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.HittingLaw.mass_nonneg": {
+    "note": "For every hitting law on a finite type J, the mass assigned to each state j is nonnegative.",
+    "statement_sha256": "882d7e498a2906a2163f5c31180e56ef9770e5a3f3af6482b27de728a90b9536"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.HittingLaw.val_pos": {
+    "note": "For every hitting law on a finite type J, the value assigned to each state j is strictly positive.",
+    "statement_sha256": "e3faf64146116996462ba01bc5669077a1021951774a87c4c58fd693287bbbff"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.PhaseSpectrum.mass_nonneg": {
+    "note": "For every phase spectrum on a finite type J, the mass assigned to each state j is nonnegative.",
+    "statement_sha256": "093050cd55bb61d1a7628d1f9a0341f73289e33875e0c0611a99bdf60dac097e"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.PhaseSpectrum.phase_pos": {
+    "note": "For every phase spectrum on a finite type J, the phase assigned to each state j is strictly positive.",
+    "statement_sha256": "5ddd6b00c535f4fd44ee9733b2eafda44291be822059b1468cb6bb2b8e5bd51d"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.PhaseSpectrum.zeroMass_nonneg": {
+    "note": "For every phase spectrum on a finite type J, its zero-mass quantity is nonnegative.",
+    "statement_sha256": "c9ca225aad8a4926152674fc2af2a72453f6fd51c9dfbf5ed0d3004676d9a22f"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.TulsiData.W_pos": {
+    "note": "For every Tulsi datum on a finite type A with decidable equality, W(a) is strictly positive for every a in A.",
+    "statement_sha256": "f01aa3b460dbd4c53bfc012bf08626d937919d0eb40316d2df7c506d559ccdc6"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.TulsiData.Wt_pos": {
+    "note": "For every Tulsi datum on a finite type A with decidable equality, Wt(a) is strictly positive for every a in A.",
+    "statement_sha256": "eefdaa61b96e52b52776dd5c4e1be534de1799856c69d4a9a1063c8b5fade672"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.TulsiData.a0_ne": {
+    "note": "For every Tulsi datum on a finite type A with decidable equality, the parameter a0 is nonzero.",
+    "statement_sha256": "c30d8dfe9d512f0ec26e39cb04b70025a557b7152945b4ab9e3d835c6b5c57e6"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.TulsiData.alphaT_pos": {
+    "note": "For every Tulsi datum on a finite type A with decidable equality, alphaT(a) is strictly positive for every a in A.",
+    "statement_sha256": "eaf46b93c07f869678e67552c29b15e1b9b21059d11516a879ba2e2e44cefe52"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.TulsiData.alpha_pos": {
+    "note": "For every Tulsi datum on a finite type A with decidable equality, alpha(a) is strictly positive for every a in A.",
+    "statement_sha256": "dba64696e2f4bcd1b446ff098959666834bb5d523ed0e50dcfc96ee5e7dc928c"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.TulsiData.inner_mu": {
+    "note": "For every Tulsi datum on a finite type A with decidable equality and each a, the sum over b of the indicator that b equals a times mu(b) times W(b) is 1.",
+    "statement_sha256": "583f63ff700c97ff6189fded876b7b81e451fef96a3c4fca7ccdc2d7e0042530"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.TulsiData.inner_phi": {
+    "note": "For every Tulsi datum on a finite type A with decidable equality and each a, the sum over b of the indicator that b equals a times phi(b) times W(b) equals i times a0 times cot(alpha(a)/2).",
+    "statement_sha256": "337c48841da8ab2fb0f4b780b766151dd54e5de4f76cefa17282bc9382931775"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.TulsiData.inner_phiTheta": {
+    "note": "For every Tulsi datum on a finite type A with decidable equality and each a, the sum over b of the indicator that b equals a times phiTheta(b) times Wt(b) equals i times a0 times cos(theta) times cot(alphaT(a)/2).",
+    "statement_sha256": "5c4f4a036ef1e3152beed8f272d8f8a776c29faf5591b0642d8e9dd331759487"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.TulsiData.inner_target": {
+    "note": "For every Tulsi datum on a finite type A with decidable equality and each a, the sum over b of the indicator that b equals a times target(b) times Wt(b) is 1.",
+    "statement_sha256": "5e4b52f831da2a55494cdedf139285f40a0a6b813966923732459a39709963aa"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.WalkStructure.w_φ": {
+    "note": "For every walk structure on a finite type and all states x and y, w(x,y) equals the square root of π(x) times φ(x,y).",
+    "statement_sha256": "d5f4ca6af564f21b909495d4cc8798c64fd27668c164fab037b2256acbae1785"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.WalkStructure.w_ψ": {
+    "note": "For every walk structure on a finite type and all states x and y, w(x,y) equals the square root of π(y) times ψ(y,x).",
+    "statement_sha256": "9216a7045fc20821ac9f25a09e0acb6866b2caee540c51205a11355cf47e893e"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.WalkStructure.π_nonneg": {
+    "note": "For every walk structure on a finite type, π(x) is nonnegative at every state x.",
+    "statement_sha256": "5e58cec7bd17b9db2b20924a0eb30859d5271e36e39b024259d8fb3b72a454f6"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.WalkStructure.π_sum": {
+    "note": "For every walk structure on a finite type, the sum of π(x) over all states x is 1.",
+    "statement_sha256": "5ba17e41e64c76db5e01d6449cbcd40aa5e5cffe769bb70a363da807d0e697f4"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.WalkStructure.φ_unit": {
+    "note": "For every walk structure on a finite type and each state x, the sum over y of φ(x,y) squared is 1.",
+    "statement_sha256": "ec5668ff04e11553d51c6589dcbad6fa354dec0f931ed770df1f9a5ea5b1581f"
+  },
+  "Qatlib.Papers.HittingTimes08.MainResults.WalkStructure.ψ_unit": {
+    "note": "For every walk structure on a finite type and each state y, the sum over x of ψ(y,x) squared is 1.",
+    "statement_sha256": "e2df0cdaeddd73e7fec8364ea4155f67b1ad29b9ec25f335feb9782139c7df75"
+  },
+  "Qatlib.Papers.MixednessTest26.MainResults.AdaptiveFamilyProtocol.complete": {
+    "note": "For every AdaptiveFamilyProtocol object and every measurement label m, the effects over all outcomes sum to the identity.",
+    "statement_sha256": "0ac0ea567c98e8e92bfcb92c648cd4a8818e815f133f068fc2c820573dfe6644"
+  },
+  "Qatlib.Papers.MixednessTest26.MainResults.AdaptiveFamilyProtocol.psd": {
+    "note": "For every AdaptiveFamilyProtocol object, measurement label m, and outcome x in Fin k, the effect at m and x is positive semidefinite.",
+    "statement_sha256": "6c47a67bbe48f8093e5110315e291e9f7a65171d504f78f85ec03b3446191cb1"
+  },
+  "Qatlib.Papers.MixednessTest26.MainResults.MeasurementModel.complete": {
+    "note": "For every MeasurementModel object and every measurement label m in its label type, the effects over all outcomes sum to the identity.",
+    "statement_sha256": "4fec00fbcd68e07f88c706266736cd0459f8c58235610219156fbacb4b36c4c9"
+  },
+  "Qatlib.Papers.MixednessTest26.MainResults.MeasurementModel.kpos": {
+    "note": "For every MeasurementModel object, its outcome count k is positive.",
+    "statement_sha256": "dd3949a341cd003160b03c08387f3cc0626eaf6368f5b8b01c571908a421a3af"
+  },
+  "Qatlib.Papers.MixednessTest26.MainResults.MeasurementModel.psd": {
+    "note": "For every MeasurementModel object, measurement label m, and outcome x in Fin self.k, the effect at m and x is positive semidefinite.",
+    "statement_sha256": "b06000d6906978dde09b677fe461c5cfea10d6809be8dc47e4940efad73b4954"
+  },
+  "Qatlib.Papers.MixednessTest26.MainResults.SingleQubitMeasurement.psd": {
+    "note": "For every SingleQubitMeasurement object and every index i in Fin N, the effect E i is positive semidefinite.",
+    "statement_sha256": "a9d0320674206f4b81dd85554d5601837340c92a033efc5377cf25aeaef07434"
+  },
+  "Qatlib.Papers.MixednessTest26.MainResults.SingleQubitMeasurement.psd_compl": {
+    "note": "For every SingleQubitMeasurement object and every index i in Fin N, the complementary effect 1-E i is positive semidefinite.",
+    "statement_sha256": "bd2edecea58641a1dc6351664fcd62b04573fb6aee7fd846ab7697596748bb56"
+  },
+  "Qatlib.Papers.NoisyNonlin25.MainResults.KolmogorovModel.A_pos": {
+    "note": "In every KolmogorovModel on a complex Hilbert space H, the operator A satisfies the IsPositive predicate.",
+    "statement_sha256": "7701e94e20b30b15fc66b98a8f910bd4dfd9a5d4e7113668ffcb562845ff0b17"
+  },
+  "Qatlib.Papers.NoisyNonlin25.MainResults.KolmogorovModel.A_self": {
+    "note": "In every KolmogorovModel on a complex Hilbert space H, the operator A is self-adjoint.",
+    "statement_sha256": "2e35f9c513f68ab8beab45ad98d70de9157e4bf2ab4fe3fa80688eeb4dfa4327"
+  },
+  "Qatlib.Papers.NoisyNonlin25.MainResults.KolmogorovModel.B_anti": {
+    "note": "In every KolmogorovModel on a complex Hilbert space H, the continuous-linear adjoint of B equals −B.",
+    "statement_sha256": "0d7df16a32ddeb94e3fa9715843994b7f96867b9858805eb71196692a1acf49f"
+  },
+  "Qatlib.Papers.NoisyNonlin25.MainResults.KolmogorovModel.C_anti": {
+    "note": "In every KolmogorovModel on a complex Hilbert space H, the continuous-linear adjoint of C equals −C.",
+    "statement_sha256": "cf523724a6cbda8b2e6a8ca3eb07354f323327a685d8336b273d8d49f27c888d"
+  },
+  "Qatlib.Papers.NoisyNonlin25.MainResults.KolmogorovModel.lam1_pos": {
+    "note": "In every KolmogorovModel on a complex Hilbert space H, lam1 is strictly positive.",
+    "statement_sha256": "5c65772c2f29dd2ce020b0464853f2e853f3a2731faef4d8cb2c0926dedcc4f2"
+  },
+  "Qatlib.Papers.NonrevMarkov25.GroupSpectrum.RowKernel.nonnegative": {
+    "note": "Every transition value of a RowKernel is nonnegative.",
+    "statement_sha256": "71ddf79e07e1f9527433c11f88d5d6e94e8600d58dd8837072b127d04cabbc37"
+  },
+  "Qatlib.Papers.NonrevMarkov25.GroupSpectrum.RowKernel.rows": {
+    "note": "For each state x, the transition values from x to all states sum to one.",
+    "statement_sha256": "f84bf4b5a00c1696be8886763d47d9de0f7c7e26638b3f41a505ccc9bc633937"
+  },
+  "Qatlib.Papers.NonrevMarkov25.SzegedyFrame.Model.normalized": {
+    "note": "The probabilities of a SzegedyFrame Model over all states sum to one.",
+    "statement_sha256": "8083e1634dfcaf6eaa658d27cfbd30263c34da8a0b419ee33724b663bd5562ac"
+  },
+  "Qatlib.Papers.NonrevMarkov25.SzegedyFrame.Model.positive": {
+    "note": "Every state in a SzegedyFrame Model has strictly positive probability.",
+    "statement_sha256": "b8ad96d8c066ef0af37aa9f631a77891445ed00a8fb863d35d3b2c980647de16"
+  },
+  "Qatlib.Papers.NonrevMarkov25.SzegedyFrame.Model.stationary": {
+    "note": "The Model probability distribution satisfies the Stationary predicate for the Model transition kernel.",
+    "statement_sha256": "d3acb15f70b751bf77d5ee20b3b0a038d709db305b7ea102a3cbd90798455639"
+  },
+  "Qatlib.Papers.NonrevMarkov25.SzegedyFrame.Model.stochastic": {
+    "note": "The transition matrix of a SzegedyFrame Model is row-stochastic over the real numbers.",
+    "statement_sha256": "35c00c732aff3ee4e87964ba3ae03e873c8f6fc91ffc6aa41756893b8d25a531"
+  },
+  "Qatlib.Papers.NormalHSP03.KernelSampling.Catalogue.irreducible": {
+    "note": "Every representation in a KernelSampling Catalogue is irreducible.",
+    "statement_sha256": "c61877dc67cc1358df74ebf6a135269bef6c6b56bf3e1a5345875ceb33c6420b"
+  },
+  "Qatlib.Papers.NormalHSP03.KernelSampling.WeakFourierReadout.sourceLaw": {
+    "note": "For every labeling, the mass assigned by a WeakFourierReadout equals the corresponding transcriptWeight.",
+    "statement_sha256": "8e73ff6022d62be710678c8b1a8b389ced88003102d7a0953aae2d651d4f8c76"
+  },
+  "Qatlib.Papers.ParabolicPDE24.MainResults.GoldsteinTaylor.u_deriv": {
+    "note": "Under the GoldsteinTaylor hypothesis, u has derivative −(1/ε) times D applied to v(t) at every real time t.",
+    "statement_sha256": "190fb26813e24b72fdae47b30b90b2f0a329d239dd85c2edab5d5b328ae45666"
+  },
+  "Qatlib.Papers.ParabolicPDE24.MainResults.GoldsteinTaylor.v_deriv": {
+    "note": "Under the GoldsteinTaylor hypothesis, v has derivative −(1/ε)D(u(t))−(1/(kε²))v(t) at every real time t.",
+    "statement_sha256": "402237afabccedb23a68c9fac2ed7c18d1ed7e13769f007aa33e2a444400d056"
+  },
+  "Qatlib.Papers.ParabolicPDE24.MainResults.GoldsteinTaylorMultidim.u_deriv": {
+    "note": "Under the multidimensional GoldsteinTaylor hypothesis, u has derivative equal to the negative finite sum over j of (1/ε j) times D j applied to v j t at every real time t.",
+    "statement_sha256": "040b475ea47c7508e61ccef900fba9c0a41fd323c1a5d3571d606a8c2d9d4d9c"
+  },
+  "Qatlib.Papers.ParabolicPDE24.MainResults.GoldsteinTaylorMultidim.v_deriv": {
+    "note": "Under the multidimensional GoldsteinTaylor hypothesis, each component v j has derivative −(1/ε j)D j(u(t))−(1/(k j·ε j²))v j t at every real time t.",
+    "statement_sha256": "31ef12ffe8500ded9458e9c9cb562e9f5cb563780e57900da33bb45fcca29d33"
+  },
+  "Qatlib.Papers.QDirectProd11.MainResults.Model.StateGenerationProblem.initNormalized": {
+    "note": "The initial state of every state-generation problem is normalized.",
+    "statement_sha256": "d2aca1aab51c7bf75deee37afe96d54fa955d9f7d539cf8e20d7e7bc1a3f09e3"
+  },
+  "Qatlib.Papers.QDirectProd11.MainResults.Model.StateGenerationProblem.targetNormalized": {
+    "note": "For every state-generation problem and every input x, the target state at x is normalized.",
+    "statement_sha256": "64e03c2eab111d57441ed559bef200258686edc9a72fc9385feb8b348b41fc16"
+  },
+  "Qatlib.Papers.QInspired25.MainResults.Model.QicAlgorithm.respects": {
+    "note": "For a QIC algorithm and two pair-answer tuples that agree on all of the algorithm's queries, the algorithm produces the same output on both tuples.",
+    "statement_sha256": "57024814960270edd1982589c0d2ea12c3ecd9a2404a9bf1877f25884336c07b"
+  },
+  "Qatlib.Papers.QInspired25.MainResults.Model.RandProtocol.instNonempty": {
+    "note": "For every randomized protocol, its Coin type is nonempty.",
+    "statement_sha256": "e31939de3086a45ffb6a9ceeb4837d9fc14a32964aa7459266d1a965049dd276"
+  },
+  "Qatlib.Papers.QInspired25.MainResults.Model.SqMat.normSqF_eq": {
+    "note": "For every SqMat object, its normSqF equals frobSqBlock applied to its underlying value.",
+    "statement_sha256": "c96571a9bfd01af9ab3b4534e374d55e3d7490d54cfee62781ea472df9f0537e"
+  },
+  "Qatlib.Papers.QInspired25.MainResults.Model.SqMat.prob_eq": {
+    "note": "For every SqMat object and matrix entry, the corresponding probability equals the square of that entry divided by normSqF.",
+    "statement_sha256": "3150f5fcff28956758b5a1c5dcfe6782d31cb73ff2b8037087753e6769bcae25"
+  },
+  "Qatlib.Papers.QInspired25.MainResults.Model.SqMat.prob_nonneg": {
+    "note": "For every SqMat object and matrix entry, the corresponding probability is nonnegative.",
+    "statement_sha256": "1989bdfddad3548ccfecc7848212d0821b697a88dcbd1f8d90b4d2e4de8e3838"
+  },
+  "Qatlib.Papers.QInspired25.MainResults.Model.SqMat.prob_sum": {
+    "note": "For every SqMat object, the sum of its probabilities over all row and column indices is 1.",
+    "statement_sha256": "f118fb631b0d562e5ea64e1587f610cd5665e6afbf2953028469356e80d8b324"
+  },
+  "Qatlib.Papers.QInspired25.MainResults.Model.SqMat.rowNormSq_eq": {
+    "note": "For every SqMat object and row index, rowNormSq at that row equals the sum of the squared entries in that row.",
+    "statement_sha256": "b8af421a425b2bb14ca22ad6c0d17bb9112c46797a4e51835d9726b7f1c01f58"
+  },
+  "Qatlib.Papers.QInspired25.MainResults.Model.SqVec.normSq_eq": {
+    "note": "For every SqVec object, its normSq equals frobSqVec applied to its underlying value.",
+    "statement_sha256": "c421e5a743d1ec16556090848b3305df7a3006e178ef23867ea4e9fbcf2d570e"
+  },
+  "Qatlib.Papers.QInspired25.MainResults.Model.SqVec.prob_eq": {
+    "note": "For every SqVec object and index, the probability at that index equals the square of the corresponding value divided by normSq.",
+    "statement_sha256": "0f59d1d2ca7ab406424232d9f989981fbc0eb1ce51fa58eb66871ac6612bd05f"
+  },
+  "Qatlib.Papers.QInspired25.MainResults.Model.SqVec.prob_nonneg": {
+    "note": "For every SqVec object and index, the probability at that index is nonnegative.",
+    "statement_sha256": "4f152d405e1be671376b38f40d10b76ea34df5b44ae6f8398a9ac94a96524f1c"
+  },
+  "Qatlib.Papers.QInspired25.MainResults.Model.SqVec.prob_sum": {
+    "note": "For every SqVec object, the sum of its probabilities over all indices is 1.",
+    "statement_sha256": "2da89510abaf6bbff2e600987e72c88eded86df37aee829e9799724d8021706e"
+  },
+  "Qatlib.Papers.QMAAmplify09.MainResults.Defs.PromiseBounds.a_le_one": {
+    "note": "For every promise-bounds object, its parameter a is at most 1.",
+    "statement_sha256": "8b59a9cdbff5b21f16b92777dfe4f3dbb726ff800edf838a41fbf6ed78153dfa"
+  },
+  "Qatlib.Papers.QMAAmplify09.MainResults.Defs.PromiseBounds.b_nonneg": {
+    "note": "For every promise-bounds object, its parameter b is nonnegative.",
+    "statement_sha256": "7a5d1bdccf472f6ac2b15a75dba75653e3db4a3117afa98683eb942beaa3d580"
+  },
+  "Qatlib.Papers.QMAAmplify09.MainResults.Defs.PromiseBounds.lt": {
+    "note": "For every promise-bounds object, its parameter b is strictly less than its parameter a.",
+    "statement_sha256": "2fadf6c6779ae719704791d1afcc0bf8ffb32309a41ac3fd832d6be42f1f7ed1"
+  },
+  "Qatlib.Papers.QMAExpGap16.MainResults.BoundedProtocol.accept_le_one": {
+    "note": "For a bounded protocol, if r is accepted for a Boolean-list input x, then r is at most 1.",
+    "statement_sha256": "4dbb3fadda72ebde0d29b272b6be7d6ba575e27bc56740e421088c80c14b9b2f"
+  },
+  "Qatlib.Papers.QMAExpGap16.MainResults.BoundedProtocol.accept_nonneg": {
+    "note": "For a bounded protocol, if r is accepted for a Boolean-list input x, then r is nonnegative.",
+    "statement_sha256": "bc7ca1fbc5539e05a8b1ac20d92b08ff37896113d6ea07287ca95abe4ce987a4"
+  },
+  "Qatlib.Papers.QMAExpGap16.MainResults.PolyReduction.map_no": {
+    "note": "For every polynomial reduction from A to B, each no-instance of A is mapped by f to a no-instance of B.",
+    "statement_sha256": "a8d40049a3e28fcb465e8e58562f3e399d5c2118d1cea29d1844f2c4b31aa088"
+  },
+  "Qatlib.Papers.QMAExpGap16.MainResults.PolyReduction.map_yes": {
+    "note": "For every polynomial reduction from A to B, each yes-instance of A is mapped by f to a yes-instance of B.",
+    "statement_sha256": "d83f13d5c89077e6e942b39e3804a6405679c8c68126d084ead0ab99a7d48402"
+  },
+  "Qatlib.Papers.QMAExpGap16.MainResults.PolyReduction.time_poly": {
+    "note": "For every polynomial reduction, there exist constants C and d such that its time on every Boolean-list input x is at most C times (length(x) + 1) raised to d.",
+    "statement_sha256": "c7c417550c72572745077a2918d61bfde0de78d70b5a9322ff18bd85d076bced"
+  },
+  "Qatlib.Papers.QMAExpGap16.MainResults.QuantumSpaceDecider.accept_le_one": {
+    "note": "For every quantum space decider and Boolean-list input, its acceptance value is at most 1.",
+    "statement_sha256": "387c5dbb5dc157a7a4ef73a4af04ae4b3bcc33fc14d14052102f00ae8583a646"
+  },
+  "Qatlib.Papers.QMAExpGap16.MainResults.QuantumSpaceDecider.accept_nonneg": {
+    "note": "For every quantum space decider and Boolean-list input, its acceptance value is nonnegative.",
+    "statement_sha256": "ccc900636620b3e13d15b08060011ff61696ac04ff1ca28c84c81d3ce34a315f"
+  },
+  "Qatlib.Papers.QMAExpGap16.MainResults.SpaceDecider.correct_no": {
+    "note": "For every space decider, its run returns false on every no-instance of the associated promise problem.",
+    "statement_sha256": "8d012b17f98d85f5fb24eba600b9b22323a6557cbaa8c177c3b280df975657d6"
+  },
+  "Qatlib.Papers.QMAExpGap16.MainResults.SpaceDecider.correct_yes": {
+    "note": "For every space decider, its run returns true on every yes-instance of the associated promise problem.",
+    "statement_sha256": "c57895af2f73be4555c6024508c1e150aa85c4e7782148dffa76dd4fde87fea0"
+  },
+  "Qatlib.Papers.QMAPerfect26.MainResults.Reduction.no_to_no": {
+    "note": "For every reduction from P to L, if an instance x is a no-instance of P, then its image under toFun is a no-instance of L.",
+    "statement_sha256": "16ed3a9e4a6b30eb96b35c2a05e097a28b2d7141b37e658f4b656ccbe96ae298"
+  },
+  "Qatlib.Papers.QMAPerfect26.MainResults.Reduction.yes_to_yes": {
+    "note": "For every reduction from P to L, if an instance x is a yes-instance of P, then its image under toFun is a yes-instance of L.",
+    "statement_sha256": "825267e5b8431436432a267c63162b5688cba1c3c44b3b9026ad48168ee1d172"
+  },
+  "Qatlib.Papers.QWalkConnect98.MainResults.MachineResults.GraphInstance.regular": {
+    "note": "Every vertex of the graph in a GraphInstance d has exactly d neighbors.",
+    "statement_sha256": "ed1919623e718cfc2e3ce1399e4952219c776c687cdaa520b84bb16b1ef92563"
+  },
+  "Qatlib.Papers.QWalkConnect98.MainResults.MachineResults.QTM.acceptProb_le_one": {
+    "note": "For a QTM, the acceptance probability of every Boolean input list is at most 1.",
+    "statement_sha256": "d2736bf4b178e87aa49d04d62ab1d8dcdb315aa7affba7eb8b37cf46949e333a"
+  },
+  "Qatlib.Papers.QWalkConnect98.MainResults.MachineResults.QTM.acceptProb_nonneg": {
+    "note": "For a QTM, the acceptance probability of every Boolean input list is nonnegative.",
+    "statement_sha256": "34afa03264bf0accc2f6a0b69103fb9a61b32535054e453138432df675d2fbfd"
+  },
+  "Qatlib.Papers.QWalkConnect98.MainResults.MachineResults.USTCONMachine.acceptProb_le_one": {
+    "note": "For a USTCONMachine d, its acceptance probability on every GraphInstance d is at most 1.",
+    "statement_sha256": "0f0c34daf610e69f7737db668d970bef98c935a0309b0d1761632ad8791f0166"
+  },
+  "Qatlib.Papers.QWalkConnect98.MainResults.MachineResults.USTCONMachine.acceptProb_nonneg": {
+    "note": "For a USTCONMachine d, its acceptance probability on every GraphInstance d is nonnegative.",
+    "statement_sha256": "01f570f890da5fd91af505999a74198ff85c0ecbec898e11ee1de9d3a349f475"
+  },
+  "Qatlib.Papers.QuantumLWE25.MainResults.QuantumAlgo.prob_nonneg": {
+    "note": "For a QuantumAlgo, prob n x y is nonnegative for every n, every input x in Input n, and every output y in Output n.",
+    "statement_sha256": "004fb170da98ae7d83f8ff764c8659d40e80bf34887ae6ab3cd6df9ab2389548"
+  },
+  "Qatlib.Papers.QuantumLWE25.MainResults.QuantumAlgo.prob_sum": {
+    "note": "For a QuantumAlgo, for every n and input x in Input n, the total sum of prob n x y over all outputs y in Output n equals 1.",
+    "statement_sha256": "fc4b313edf5a3084c6c192f8dd90cccf7d344bcaf697b38852757e560cf390bc"
+  },
+  "Qatlib.Papers.QuantumPCPs25.MainResults.Model.CLDMInstance.beta_pos": {
+    "note": "The parameter beta of a CLDMInstance is strictly positive.",
+    "statement_sha256": "b28119519a0d712c27093f98c82aa5086d064996d0645334d8bfc1bc13d88dda"
+  },
+  "Qatlib.Papers.QuantumPCPs25.MainResults.Model.CLDMInstance.gap": {
+    "note": "In a CLDMInstance, alpha is strictly less than beta.",
+    "statement_sha256": "b7b0474d411df399d5b8e20796df1f5117027c9535e8cb6c2a4855053a9e83b8"
+  },
+  "Qatlib.Papers.QuantumPCPs25.MainResults.Model.KLHInstance.gap": {
+    "note": "For a KLHInstance with parameter δ, the difference b − a equals δ.",
+    "statement_sha256": "08f02830125189e42497f66ae2fac431e1f3a7e3f601d48b0b3a84698fc2a1a2"
+  },
+  "Qatlib.Papers.QuantumPCPs25.MainResults.Model.KLHInstance.hδ": {
+    "note": "The parameter δ of a KLHInstance is strictly positive.",
+    "statement_sha256": "2236318dd00a8175226800da2cc08aa29c8b6bf38dfabd36be43331284236500"
+  },
+  "Qatlib.Papers.QuantumPCPs25.MainResults.Model.KLHInstance.term_norm_le_one": {
+    "note": "For every i in Fin m of a KLHInstance, the operator spectral norm of term i is at most 1.",
+    "statement_sha256": "adb3fcff79803ec102d32f09a41812cdd5fc5da1177d546a08386b8dcd8d3e4b"
+  },
+  "Qatlib.Papers.QuantumPCPs25.MainResults.Model.KLHInstance.term_psd": {
+    "note": "For every i in Fin m of a KLHInstance, the matrix term i is positive semidefinite.",
+    "statement_sha256": "e85e901bd6f43c37bee7ac940319200d7c0910d336fd69d6aa7c67df5bac5965"
+  },
+  "Qatlib.Papers.QuantumPCPs25.MainResults.Model.KLHInstance.weight_nonneg": {
+    "note": "For every i in Fin m of a KLHInstance, the weight at i is nonnegative.",
+    "statement_sha256": "c11c2a41df1e651f4ebe77d6a9efffa60a3d5f2f36e2912650a85c1ff16e4089"
+  },
+  "Qatlib.Papers.QuantumPCPs25.MainResults.Model.KLHInstance.weight_sum": {
+    "note": "For a KLHInstance, the weights over all i in Fin m sum to 1.",
+    "statement_sha256": "6cea0d927960cb34fef11aa1eec79ef021f0ce5ca25754fae67d390d51e3c640"
+  },
+  "Qatlib.Papers.QuantumPCPs25.MainResults.Model.OracleVerifier.acceptProb_le_one": {
+    "note": "For an OracleVerifier, for every input x and every ξ assigning each prover a complex vector indexed by Fin (proofDim x), acceptProb x ξ is at most 1.",
+    "statement_sha256": "7631862f0e693a5c62dd127227697fc16f241a9c15a2415b8a67955e5f30ba5d"
+  },
+  "Qatlib.Papers.QuantumPCPs25.MainResults.Model.OracleVerifier.acceptProb_nonneg": {
+    "note": "For an OracleVerifier, for every input x and every ξ assigning each prover a complex vector indexed by Fin (proofDim x), acceptProb x ξ is nonnegative.",
+    "statement_sha256": "9475bf08097b81129ee3257f0130f28ffecb8ae03e4a01732b67ebe6e3d26a60"
+  },
+  "Qatlib.Papers.QuantumPCPs25.MainResults.Model.QLHInstance.gap": {
+    "note": "For a QLHInstance with parameter δ, the difference b − a equals δ.",
+    "statement_sha256": "b21c87138b06c44f6b9abd14f15d23f1bb5836e12141df7ead0a74c69de5ebbe"
+  },
+  "Qatlib.Papers.QuantumPCPs25.MainResults.Model.QLHInstance.hδ": {
+    "note": "The parameter δ of a QLHInstance is strictly positive.",
+    "statement_sha256": "b6fd8f25f3d9b4d149c96001cec40ec15ae876fc88803945ea5772f5f1632312"
+  },
+  "Qatlib.Papers.QuantumPCPs25.MainResults.Model.QLHInstance.term_norm_le_one": {
+    "note": "For every i in Fin m of a QLHInstance, the operator spectral norm of term i is at most 1.",
+    "statement_sha256": "fb63bc926f5f7a99c65aaef188e5e0d885105004c6cac8c209a23afa316fdd59"
+  },
+  "Qatlib.Papers.QuantumPCPs25.MainResults.Model.QLHInstance.term_psd": {
+    "note": "For every i in Fin m of a QLHInstance, the matrix term i is positive semidefinite.",
+    "statement_sha256": "63d4adf84c46b90e500cea00e64655f54a610dca8299779cd6d40710d344d215"
+  },
+  "Qatlib.Papers.QuantumPCPs25.MainResults.Model.QLHInstance.weight_nonneg": {
+    "note": "For every i in Fin m of a QLHInstance, the weight at i is nonnegative.",
+    "statement_sha256": "74f142069869c6a0e1d487150e391d6743ec798129293500638a2ae758d903f4"
+  },
+  "Qatlib.Papers.QuantumPCPs25.MainResults.Model.QLHInstance.weight_sum": {
+    "note": "For a QLHInstance, the weights over all i in Fin m sum to 1.",
+    "statement_sha256": "c01a5c1b3a90efe8ec8a1a069d273d6a59278d1fdfbcad3e37b3eb5c51b8ef3f"
+  },
+  "Qatlib.Papers.RiccatiWang26.SolutionEnc.CoherentAccess.alpha_pos": {
+    "note": "For every CoherentAccess instance with the stated matrix family, real parameters, and finite decidable index type n, the parameter αA is strictly positive.",
+    "statement_sha256": "47e55d7223f97b7b75ef6f29586476a7c8d0311a0ee15931d55aaf0e03d63199"
+  },
+  "Qatlib.Papers.RiccatiWang26.SolutionEnc.CoherentAccess.estimates": {
+    "note": "For every CoherentAccess instance with the stated data, the corresponding NodeInvEstimates assertion holds for A, β, and cβ.",
+    "statement_sha256": "2d9265ba8eaf179b292a271572ff8e1eeb4c0b57ee6a4ffa0e44584e57c8df66"
+  },
+  "Qatlib.Papers.RiccatiWang26.SolutionEnc.CoherentAccess.inverse_schedule_cost": {
+    "note": "For every CoherentAccess instance and every positive real εinv, the quantity cβ(αA/4)/εinv is strictly positive.",
+    "statement_sha256": "8d849f0b76514b6fddcf31232310b007ccdf5d3041789b36a1914ddf999f7184"
+  },
+  "Qatlib.Papers.RiccatiWang26.SolutionEnc.Geometry.JuliaLift.blocks": {
+    "note": "For every JuliaLift of T, its matrix U is the block matrix with blocks T, sqrtR, sqrtL, and the negative conjugate transpose of T.",
+    "statement_sha256": "cffe975e95d771eab5550ad7c29a75fe59eeb30ad92b3e246bb86360df23235b"
+  },
+  "Qatlib.Papers.RiccatiWang26.SolutionEnc.Geometry.JuliaLift.sqrtL_sq": {
+    "note": "For every JuliaLift of T, the product of sqrtL with itself equals the identity minus the product of the conjugate transpose of T with T.",
+    "statement_sha256": "764ac1d5806d387649c48ac28e75943fa77fbca2206b6581f9e578ea90a0951a"
+  },
+  "Qatlib.Papers.RiccatiWang26.SolutionEnc.Geometry.JuliaLift.sqrtR_sq": {
+    "note": "For every JuliaLift of T, the product of sqrtR with itself equals the identity minus the product of T with its conjugate transpose.",
+    "statement_sha256": "9e214f8c388879938d98e29a85d5e0f4ea9acbc1769d40caaebca849ab741a3c"
+  },
+  "Qatlib.Papers.RiccatiWang26.SolutionEnc.Geometry.JuliaLift.unitary": {
+    "note": "For every JuliaLift of T over the finite decidable type n, its matrix U belongs to the set denoted 𝐔[n ⊕ n].",
+    "statement_sha256": "805fb62a12b17177078e861d75e6cbcce9d5c810eb254800f6aa1b9f38818125"
+  },
+  "Qatlib.Papers.RiccatiWang26.SolutionEnc.LowerBounds.Solver.correct": {
+    "note": "For every Solver F ε and every X in F, the solver's block-encoding parameters a and α encode X with error ε in the sense of BlockEncodes.",
+    "statement_sha256": "820447bb67716fc89ccfd1010e43cf18ddfec4a97ebdc472e2be2c7eee1f2025"
+  },
+  "Qatlib.Papers.RiccatiWang26.SolutionEnc.LowerBounds.Solver.queries_nonneg": {
+    "note": "For every Solver F ε, the solver's query count is nonnegative.",
+    "statement_sha256": "fd613ed9f786820210caaa067e504bf904984cf42c704d47c8049e6a782356d9"
+  },
+  "Qatlib.Papers.RiccatiWang26.SolutionEnc.NodeInvEstimates.cβ_ge_four": {
+    "note": "For every NodeInvEstimates instance with the stated matrix family and parameters, cβ is at least 4.",
+    "statement_sha256": "a429485e6a13c5a20602bc8d56fa7c9ffee56b1bc97b72904eb9dfd33790530b"
+  },
+  "Qatlib.Papers.RiccatiWang26.SolutionEnc.NodeInvEstimates.lower": {
+    "note": "For every NodeInvEstimates instance and every index j, four times the norm of the inverse of A(j) is at most β(j).",
+    "statement_sha256": "cee1e399d53b5cd38f21fee69cc9ac2bb4c5ad4433bbea731f2bec4f8338dd9d"
+  },
+  "Qatlib.Papers.RiccatiWang26.SolutionEnc.NodeInvEstimates.upper": {
+    "note": "For every NodeInvEstimates instance and every index j, β(j) is at most cβ times the norm of the inverse of A(j).",
+    "statement_sha256": "df58075632a8d997227c27036d664c4bf8c3f486fbe3ba69e24c2f1d97f7fc64"
+  },
+  "Qatlib.Papers.RiccatiWang26.SolutionEnc.QueryCost.nonneg": {
+    "note": "For every QueryCost, its cost is nonnegative.",
+    "statement_sha256": "447bf6a963305c9027eb0954ab11a0eed123ae74f6008ea99f0c83d312ceed81"
+  },
+  "Qatlib.Papers.RydbergMaxCut26.Rounding.GaussianPair.correlatedLaw_probability": {
+    "note": "For every real parameter t, the GaussianPair correlated law at t is a probability measure.",
+    "statement_sha256": "8a3c10e7569a4f4ebf8512ff83db1182545c9252055e2fa89c56d84bebb320bb"
+  },
+  "Qatlib.Papers.RydbergMaxCut26.Rounding.GaussianPair.roundedLaw_probability": {
+    "note": "For every real parameter t, the GaussianPair rounded law at t is a probability measure.",
+    "statement_sha256": "0171923ed557f2313f86ea092e0ccfc3533d06f1c2f0686830fc2937353c1c4a"
+  },
+  "Qatlib.Papers.StateConvLee10.EffectiveCert.DiagonalScaleCertificate.scale_pos": {
+    "note": "For every DiagonalScaleCertificate over a finite type with decidable equality, its scale is strictly positive.",
+    "statement_sha256": "18298745ec86312133e4687f8e0d3dc563d90bef475e08fde6ec0fad9078e240"
+  },
+  "Qatlib.Papers.StateConvLee10.EffectiveCert.DiagonalScaleCertificate.witness_valid": {
+    "note": "For every DiagonalScaleCertificate over a finite type with decidable equality, its witness satisfies rationalCertValid.",
+    "statement_sha256": "2f5a152218109877d31b678533790c1e4168c2597c692384e724c372e9a83646"
+  },
+  "Qatlib.Papers.StateTesting26.MainResults.Model.IsTinyEigenvalueTruncation.hermitian": {
+    "note": "Whenever IsTinyEigenvalueTruncation σ ε σstar holds, the matrix σstar is Hermitian.",
+    "statement_sha256": "f7ea67c6a0097188b005ceecc913e91fde650ae9fc77e45b3e0a23faa167e475"
+  },
+  "Qatlib.Papers.StateTesting26.MainResults.Model.IsTinyEigenvalueTruncation.le_sigma": {
+    "note": "Whenever IsTinyEigenvalueTruncation σ ε σstar holds, the matrix MState.m σ − σstar is positive semidefinite.",
+    "statement_sha256": "1d928f4512861156968c1f3a0aa31fdbdc95de7f6a6ad3dc15cfe24b4a8f9f7f"
+  },
+  "Qatlib.Papers.StateTesting26.MainResults.Model.IsTinyEigenvalueTruncation.psd": {
+    "note": "Whenever IsTinyEigenvalueTruncation σ ε σstar holds, the matrix σstar is positive semidefinite.",
+    "statement_sha256": "f77ed469fd671f78f675dd7fd0566c7280ed7c0f95bfeec609806929de4145af"
+  },
+  "Qatlib.Papers.StateTesting26.MainResults.Model.IsTinyEigenvalueTruncation.spectral": {
+    "note": "If IsTinyEigenvalueTruncation σ ε σstar holds, then some θ gives σstar as spectralTrunc σ θ, and every θ′ greater than θ satisfies ε²/20 < trace(MState.m σ − spectralTrunc σ θ′).re.",
+    "statement_sha256": "d8f2200daa2e94731df3303dc0a09bfe1d6c7fc8ae18a0352e104a2e385ad46b"
+  },
+  "Qatlib.Papers.StateTesting26.MainResults.Model.PrivateScheme.seedProb_nonneg": {
+    "note": "For every PrivateScheme and every seed s, the seed probability self.seedProb s is nonnegative.",
+    "statement_sha256": "e06445334ffe3787d14fef8e9754f6ef7091f272c824834ea11d4f9411cf6455"
+  },
+  "Qatlib.Papers.StateTesting26.MainResults.Model.PrivateScheme.seedProb_sum": {
+    "note": "For every PrivateScheme over a finite seed type, the sum of self.seedProb over all seeds equals 1.",
+    "statement_sha256": "c499e427d08ccf2ec95880d98d264664858b30ba3b7b2751b5b4cf6213d2cdb3"
+  },
+  "Qatlib.Papers.StateTesting26.MainResults.Model.SharedScheme.seedProb_nonneg": {
+    "note": "For every SharedScheme and every seed s, the seed probability self.seedProb s is nonnegative.",
+    "statement_sha256": "04b9d12d7aba7796b312a205638a8b30752811b2ab11ac6a527e72cce533ed48"
+  },
+  "Qatlib.Papers.StateTesting26.MainResults.Model.SharedScheme.seedProb_sum": {
+    "note": "For every SharedScheme over a finite seed type, the sum of self.seedProb over all seeds equals 1.",
+    "statement_sha256": "23eec64783b1929ca4aba1c8e522accf6d74527be49f2b72b7cf13431660d4bc"
+  },
+  "Qatlib.Papers.StateTesting26.MainResults.Model.instBorelSpaceMatrix": {
+    "note": "Matrices with complex entries have a BorelSpace structure whenever both index types are finite.",
+    "statement_sha256": "3e3317ffa353a925006ed1e8c9c48baff382eaa2fa568a20b06fa618ec95f8d9"
+  },
+  "Qatlib.Papers.SubgraphDet26.MainResults.FinGraph.loopless": {
+    "note": "For every FinGraph and every vertex a, the adjacency value self.adj a a is false.",
+    "statement_sha256": "6573bff6ca76a62938c772d6e1209907c08bc12ce593fae80b3def505a99d3f3"
+  },
+  "Qatlib.Papers.SubgraphDet26.MainResults.FinGraph.symm": {
+    "note": "For every FinGraph and all vertices a and b, self.adj a b equals self.adj b a.",
+    "statement_sha256": "741a4412eb4f4657b18697fc55ec81088340ae2e558dfe322a9ec99f475a33f5"
+  },
+  "Qatlib.Papers.Superposition02.MainResults.DyadicSource.DyadicMass.nonneg": {
+    "note": "Every dyadic mass value is nonnegative for all natural-number values of m and k.",
+    "statement_sha256": "d6fdc0cd2da8df6969a19c2eb97483974ddb756036f598d20a5ff90735693f99"
+  },
+  "Qatlib.Papers.Superposition02.MainResults.DyadicSource.DyadicMass.refine": {
+    "note": "At every level m and index k, the dyadic mass equals the sum of the masses at level m+1 and indices 2k and 2k+1.",
+    "statement_sha256": "5ff6f3a931c22813a65c6f148235e07150063c67cdb18eef58fceeb3322a4d09"
+  },
+  "Qatlib.Papers.Superposition02.MainResults.DyadicSource.DyadicMass.total_zero": {
+    "note": "The dyadic mass at level 0 and index 0 equals 1.",
+    "statement_sha256": "ae9573f8a252471a1a5f7a0080cb02bccf8f1d7636b43b48ac0ca34c3160393b"
+  },
+  "Qatlib.Papers.SymQueryComm20.MainResults.Theorem3_1.CountedSearchProtocol.prob_le_one": {
+    "note": "For every counted search protocol and every X and Y of the stated word types, the success probability is at most 1.",
+    "statement_sha256": "8094c45f40b22aff14e1c3363b256e090cce74be8297dc8e2b86b573ef79b0bb"
+  },
+  "Qatlib.Papers.SymQueryComm20.MainResults.Theorem3_1.CountedSearchProtocol.prob_nonneg": {
+    "note": "For every counted search protocol and every X and Y of the stated word types, the success probability is nonnegative.",
+    "statement_sha256": "c433bf964e661b3aa113d1643cebad7d7840f4547c22ebbeaa0e34b48471582b"
+  },
+  "Qatlib.Papers.SymQueryComm20.MainResults.Theorem3_1.SearchProtocol.prob_le_one": {
+    "note": "For every search protocol and every X and Y of the stated word types, the success probability is at most 1.",
+    "statement_sha256": "4aa61ee608048b129606e29bf496341f82c28162f7926808836ab1e099cd0224"
+  },
+  "Qatlib.Papers.SymQueryComm20.MainResults.Theorem3_1.SearchProtocol.prob_nonneg": {
+    "note": "For every search protocol and every X and Y of the stated word types, the success probability is nonnegative.",
+    "statement_sha256": "8c4d4e66a5966450057bf798bcaac63b1ed9a5ae0560a0bd1c80ca51ff6f3c87"
+  },
+  "Qatlib.Papers.SymQueryComm20.MainResults.Theorem4_1.CountingProtocol.prob_le_one": {
+    "note": "For every counting protocol and every X and Y of the stated word types, the success probability is at most 1.",
+    "statement_sha256": "8612fcd22abda4ac6017a81b0f724124da5370e0371f8aa4fe7c3581d3c8f640"
+  },
+  "Qatlib.Papers.SymQueryComm20.MainResults.Theorem4_1.CountingProtocol.prob_nonneg": {
+    "note": "For every counting protocol and every X and Y of the stated word types, the success probability is nonnegative.",
+    "statement_sha256": "2b2a5c31f11883bf59236a1a3558403f38d970d04ba547617dfd37a7a0b73076"
+  },
+  "Qatlib.Papers.ZeroSumImran24.MainResults.ExactHSPSolver.correct": {
+    "note": "For every group G, exact HSP solver, and HSP instance over G, applying the solver to the instance function f returns the instance subgroup H.",
+    "statement_sha256": "79f69208efb90c732cdc0503ea05c7ed33a2f37415064e127f56e8b4b5aa9596"
+  },
+  "Qatlib.Papers.ZeroSumImran24.MainResults.HSPInstance.constant_on_cosets": {
+    "note": "For any two elements x and y of the group, if y⁻¹x belongs to H, then the HSP function f takes the same value at x and y.",
+    "statement_sha256": "867e6c7a334c1966b918a07b653988530eaabe20149e7125361d7b9398cf8eb0"
+  },
+  "Qatlib.Papers.ZeroSumImran24.MainResults.HSPInstance.separated": {
+    "note": "For any two elements x and y of the group, if y⁻¹x does not belong to H, then the HSP function f has different values at x and y.",
+    "statement_sha256": "93b9d83d7ccdfbfb82ed40e2c93f7bbd194291ed18bfee2e8b6593adfe13a048"
+  },
+  "Qatlib.Papers.ZeroSumImran24.MainResults.HsmcSolver.correct": {
+    "note": "For every group G, HSMC solver, and HSP instance over G, applying the solver to the instance function f returns HsmcAnswer G applied to the instance subgroup H.",
+    "statement_sha256": "3a8a8339730605003d0f441261d2d509ae52226cac734c04114536b59e36176a"
+  },
+  "Qatlib.Papers.ZeroSumImran24.MainResults.RandomizedHsmcSolver.successProb_lower": {
+    "note": "For every randomized HSMC solver over any group, its success probability is at least 1/2.",
+    "statement_sha256": "e1386b6dfff8fe8ef8defb69fc790e0504bf3f724fd975046ab12047d79742a7"
+  },
+  "Qatlib.Papers.ZeroSumImran24.MainResults.SignedSubset.isSigned": {
+    "note": "For every signed subset and every index i, the coefficient at i is equal to −1, 0, or 1.",
+    "statement_sha256": "f951bec1cd548fb44aaa4b4b03dfc1d216e35e473593fd204d4d446bccfaf963"
+  }
+}

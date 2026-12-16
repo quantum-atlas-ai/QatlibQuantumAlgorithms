@@ -1,4 +1,342 @@
 {
+  "AADistrib26": {
+    "arxiv_id": "2609.35327",
+    "authors": [
+      "Uma Girish",
+      "Kunal Mittal",
+      "Barak Nehoran",
+      "Ran Raz"
+    ],
+    "cited_by": [],
+    "claims": 23,
+    "file": "metadata/papers/AADistrib26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.AADistrib26.MainResults.BiasContinuity",
+      "QatlibQuantumAlgorithms.Papers.AADistrib26.MainResults.BiasGadget",
+      "QatlibQuantumAlgorithms.Papers.AADistrib26.MainResults.BiasTransfer",
+      "QatlibQuantumAlgorithms.Papers.AADistrib26.MainResults.DecisionTreeDerandomization",
+      "QatlibQuantumAlgorithms.Papers.AADistrib26.MainResults.DegreeInfluenceBounds",
+      "QatlibQuantumAlgorithms.Papers.AADistrib26.MainResults.DistributionalEquivalence",
+      "QatlibQuantumAlgorithms.Papers.AADistrib26.MainResults.IndependentResponsePairs",
+      "QatlibQuantumAlgorithms.Papers.AADistrib26.MainResults.PolynomialDerivative",
+      "QatlibQuantumAlgorithms.Papers.AADistrib26.MainResults.SliceApproximation",
+      "QatlibQuantumAlgorithms.Papers.AADistrib26.MainResults.SliceCouplingEstimate"
+    ],
+    "supplemental_results": 9,
+    "theorems": 37,
+    "title": "Distributional Variants of the Aaronson-Ambainis Conjecture",
+    "year": "2026"
+  },
+  "AbelianStabil95": {
+    "arxiv_id": "quant-ph/9511026",
+    "authors": [
+      "A. Yu. Kitaev"
+    ],
+    "cited_by": [
+      "AlgebraicProb08",
+      "DiagMatEig19",
+      "ExactSimon97",
+      "GenEigenODE20",
+      "HittingTimes08",
+      "QAlgorithms97",
+      "QLowerBound00",
+      "QMAAmplify09",
+      "QuantumAlgs08",
+      "QuantumSurvey23",
+      "StateConvLee10"
+    ],
+    "claims": 24,
+    "file": "metadata/papers/AbelianStabil95.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.AspAlgorithm.NearUniformBound",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.AspAlgorithm.SamplingParameters",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.AspAlgorithm.SuccessProbability",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.Assembly.DeviationArithmetic",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.Assembly.MeasurementConjugation",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.Assembly.ProjectedUncompute",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspActionBudget",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspActionQuery",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspAugmentedKernel",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspBasisUniqueness",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspCanonicalBasis",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspCanonicalRecovery",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspCoherentPower",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspColumnBitBounds",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspColumnReduction",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspComputedRecovery",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspCongruenceBudget",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspCongruenceCanonical",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspCongruenceElimination",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspCongruenceInputBits",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspCoordinateLabels",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspCountedColumnPass",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspMaterializedRemainder",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspMeasuredCanonical",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspMeasuredCongruence",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspMeasuredGateBudget",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspMeasuredGeneration",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspMeasuredKernel",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspMeasuredLaw",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspModularCanonical",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspModularElimination",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspModularRows",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspOrbitRecord",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspResidueGenerators",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspSignedBitDivision",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspSmithKernelColumns",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspSourceJointRow",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspSourceOrbit",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspStabilizerKernel",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspTriangularElimination",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspTriangularLattice",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.AspTriangularOutput",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.CycleSpectra",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.EightIntervalDecoder",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.HadamardWord",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.Lemma9Theorem1Readout",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.MultiscaleBisection",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.MultiscalePowerReadout",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.MultiscaleReadoutLaw",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationBitDigits",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationBitPrefixes",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationCandidateBits",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationCandidateScan",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationCandidateWindow",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationContinuants",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationEuclidCost",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationFixedBoolean",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationFixedCandidates",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationFixedDigits",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationFixedDivider",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationFixedReadout",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationMeasuredBits",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationMuxWord",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationPhaseBoolean",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationPhaseContinuedFraction",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PermutationPhaseReadout",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseAddressedGates",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseBooleanLowering",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseCleanCompile",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseDyadicBitAssembly",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseDyadicCanonical",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseDyadicCarryWord",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseDyadicFlagWord",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshAbsDiff",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshCandidateScan",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshCandidateWindow",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshCandidates",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshCells",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshComparisons",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshContinuant",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshDivider",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshDyadicLift",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshEuclid",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshFixedCandidates",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshFixedDecoder",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshMeasuredDecoder",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshMeasuredGrid",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshMultiply",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshMux",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshOctantLabel",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshOctantPair",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshOctantThreshold",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshPopulationCount",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshProgram",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshRationalCandidates",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshRipple",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshSampleCoordinates",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshSampleOctant",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshScanChoice",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshScanFinish",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshSignedOctant",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshSubtract",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseFreshWindowProduct",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseIntegerOctants",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseIntegerPermutationReadout",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseIntegerQuarter",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseIntegerReadoutLaw",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhasePhysicalRecordReadout",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseSampleCountBits",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseSampleIntegers",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseSourceAsymptotics",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PhaseSourceResource",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PowerAccessTrial",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PowerRangeTransport",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.PrecisionArithmetic",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.RationalRecovery",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.ReadoutParameters",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.RepeatedReadout",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PhaseReadout.SourcePermutationPowerReadout",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PrecisionBound.IncompletePVM",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PrecisionBound.Lemma5Budget",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PrecisionBound.Lemmas3To5",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.PrecisionBound.PartialUnitaryPrecision",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CharacterTarget",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CoherentReadoutInverse",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CoherentTrialBank",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CoherentTrialReadout",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicCoherentError",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicEndToEnd",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicFixedLabelBits",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicFixedLabelCircuit",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicFourierAssembly",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicFourierEntries",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicFullPreparation",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicLabelCopyError",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicModulusCoherence",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicNativeCopyContext",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicNativeEndToEnd",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicNativeFourierReadout",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicNativeLabelY",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicNativeLayout",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicNativeReadout",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicNativeTrial",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicNativeTrialBank",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicPhaseWord",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicPlacedPreparation",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicPreparation",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicPreparationPlacement",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicPreparedOperation",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicReadoutCopyBound",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicReadoutFromBank",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicRecordLabelCircuit",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicRecordLabelValue",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicRecordPhaseRange",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicShiftControl",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicShiftWord",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicSignedControls",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicSourceLabel",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicSuperposition",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicTrialAmplitudes",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicVariableInteraction",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.CyclicVariablePhase",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.FourierConstruct",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.PrefixGates",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.PrefixPreparation",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.QFTAlgorithm.ShiftSpectrum",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.ReversibleModel.CircuitCompile",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.ReversibleModel.Lemma1Tau",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.ReversibleModel.Lemma2Bijection",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.ReversibleModel.Lemma6Controlled",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.ReversibleModel.Lemma6Matrix",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.ReversibleModel.Lemma6Unitary",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.ReversibleModel.Lemma7ControlledFunction",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.AbelianStabil.ReversibleModel.ReversibleOperationDefs",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.CosetSlice",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.PrecisionExt.Lemma3EuclideanState",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.PrecisionExt.Lemma5CleanInput",
+      "QatlibQuantumAlgorithms.Papers.AbelianStabil95.PrecisionExt.PartialChain"
+    ],
+    "supplemental_results": 100,
+    "theorems": 719,
+    "title": "Quantum measurements and the Abelian Stabilizer Problem",
+    "year": "1995"
+  },
+  "AdaptiveTest26": {
+    "arxiv_id": "2609.08733",
+    "authors": [
+      "Jan Seyfried",
+      "Sayantan Sen",
+      "Marco Tomamichel"
+    ],
+    "cited_by": [],
+    "claims": 30,
+    "file": "metadata/papers/AdaptiveTest26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.AdaptiveTest26.MainResults.AdaptiveFidelityTesting",
+      "QatlibQuantumAlgorithms.Papers.AdaptiveTest26.MainResults.AdaptiveFidelityTestingDefs",
+      "QatlibQuantumAlgorithms.Papers.AdaptiveTest26.MainResults.LowerBound.Typicality",
+      "QatlibQuantumAlgorithms.Papers.AdaptiveTest26.MainResults.Preliminaries.SpectralBlock",
+      "QatlibQuantumAlgorithms.Papers.AdaptiveTest26.MainResults.Preliminaries.UnitaryNorm",
+      "QatlibQuantumAlgorithms.Papers.AdaptiveTest26.MainResults.PureCertification",
+      "QatlibQuantumAlgorithms.Papers.AdaptiveTest26.MainResults.SourceModel"
+    ],
+    "supplemental_results": 16,
+    "theorems": 68,
+    "title": "On the Power of Adaptivity in Testing Quantum States in Fidelity",
+    "year": "2026"
+  },
+  "AdiabaticQLS23": {
+    "arxiv_id": "2312.07690",
+    "authors": [
+      "Pedro C. S. Costa",
+      "Dong An",
+      "Ryan Babbush",
+      "Dominic W. Berry"
+    ],
+    "cited_by": [
+      "QLSStatePrep24",
+      "QLinearSolver24",
+      "QuantumSurvey23"
+    ],
+    "claims": 7,
+    "file": "metadata/papers/AdiabaticQLS23.json",
+    "modules": [
+      "Qatlib.Papers.AdiabaticQLS23.MainResults.BlockEncoding",
+      "Qatlib.Papers.AdiabaticQLS23.MainResults.CircuitEncoding",
+      "Qatlib.Papers.AdiabaticQLS23.MainResults.CircuitGates",
+      "Qatlib.Papers.AdiabaticQLS23.MainResults.FilterCost",
+      "Qatlib.Papers.AdiabaticQLS23.MainResults.OraclePrimitives",
+      "Qatlib.Papers.AdiabaticQLS23.MainResults.RetryClock",
+      "QatlibQuantumAlgorithms.Papers.AdiabaticQLS23.MainResults.LowerBound",
+      "QatlibQuantumAlgorithms.Papers.AdiabaticQLS23.MainResults.NumericalBenchmark"
+    ],
+    "supplemental_results": 3,
+    "theorems": 108,
+    "title": "The discrete adiabatic quantum linear system solver has lower constant factors than the randomized adiabatic solver",
+    "year": "2023"
+  },
+  "AdversaryHam11": {
+    "arxiv_id": "1108.2479",
+    "authors": [
+      "David Yonge-Mallo"
+    ],
+    "cited_by": [
+      "StateConvLee10"
+    ],
+    "claims": 5,
+    "file": "metadata/papers/AdversaryHam11.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.AdversaryHam11.MainResults.EndpointAudit",
+      "QatlibQuantumAlgorithms.Papers.AdversaryHam11.MainResults.FractionalQuery",
+      "QatlibQuantumAlgorithms.Papers.AdversaryHam11.MainResults.HamiltonianOracleModel",
+      "QatlibQuantumAlgorithms.Papers.AdversaryHam11.MainResults.ProgressDerivative",
+      "QatlibQuantumAlgorithms.Papers.AdversaryHam11.MainResults.ProgressReduction",
+      "QatlibQuantumAlgorithms.Papers.AdversaryHam11.MainResults.SourceMath",
+      "QatlibQuantumAlgorithms.Papers.AdversaryHam11.MainResults.TerminalOverlap",
+      "QatlibQuantumAlgorithms.Papers.AdversaryHam11.MainResults.WeightedEndpoint"
+    ],
+    "supplemental_results": 17,
+    "theorems": 45,
+    "title": "Adversary lower bounds in the Hamiltonian oracle model",
+    "year": "2011"
+  },
+  "AlgebraicProb08": {
+    "arxiv_id": "0812.0380",
+    "authors": [
+      "Andrew M. Childs",
+      "Wim van Dam"
+    ],
+    "cited_by": [
+      "NumTheory12",
+      "QuantumAlgRev15",
+      "QuantumSurvey23"
+    ],
+    "claims": 69,
+    "file": "metadata/papers/AlgebraicProb08.json",
+    "modules": [
+      "Qatlib.Papers.AlgebraicProb08.MainResults.UniformBaseOrder",
+      "QatlibQuantumAlgorithms.Papers.AlgebraicProb08.MainResults.DihedralMatrices",
+      "QatlibQuantumAlgorithms.Papers.AlgebraicProb08.MainResults.FactorExtraction",
+      "QatlibQuantumAlgorithms.Papers.AlgebraicProb08.MainResults.FourierTranslation",
+      "QatlibQuantumAlgorithms.Papers.AlgebraicProb08.MainResults.SchurIntertwiners",
+      "QatlibQuantumAlgorithms.Papers.AlgebraicProb08.MainResults.TruncatedFourier"
+    ],
+    "supplemental_results": 1,
+    "theorems": 30,
+    "title": "Quantum algorithms for algebraic problems",
+    "year": "2008"
+  },
   "AmpOps21": {
     "arxiv_id": "2105.09559",
     "authors": [
@@ -21,6 +359,2786 @@
     "theorems": 32,
     "title": "Quantum Amplitude Amplification Operators",
     "year": "2021"
+  },
+  "AnalogDigital96": {
+    "arxiv_id": "quant-ph/9612026",
+    "authors": [
+      "Edward Farhi",
+      "Sam Gutmann"
+    ],
+    "cited_by": [
+      "DiscreteSim08",
+      "HamGrover03",
+      "HamOracle06",
+      "QuantumAlgs08"
+    ],
+    "claims": 5,
+    "file": "metadata/papers/AnalogDigital96.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.AnalogDigital96.MainResults.AnalogSearch",
+      "QatlibQuantumAlgorithms.Papers.AnalogDigital96.MainResults.DigitalAppendix",
+      "QatlibQuantumAlgorithms.Papers.AnalogDigital96.MainResults.EvolutionBridge",
+      "QatlibQuantumAlgorithms.Papers.AnalogDigital96.MainResults.Optimality",
+      "QatlibQuantumAlgorithms.Papers.AnalogDigital96.MainResults.SourceFEval"
+    ],
+    "supplemental_results": 5,
+    "theorems": 26,
+    "title": "An Analog Analogue of a Digital Quantum Computation",
+    "year": "1996"
+  },
+  "ArthurMerlin05": {
+    "arxiv_id": "cs/0506068",
+    "authors": [
+      "Chris Marriott",
+      "John Watrous"
+    ],
+    "cited_by": [],
+    "claims": 11,
+    "file": "metadata/papers/ArthurMerlin05.json",
+    "modules": [
+      "Qatlib.Papers.ArthurMerlin05.StaticGames.Core.Toolkit",
+      "Qatlib.Papers.ArthurMerlin05.StaticGames.Model.PaperGamesModel",
+      "Qatlib.Papers.ArthurMerlin05.StaticGames.Qam.BinomialTail",
+      "QatlibQuantumAlgorithms.Papers.ArthurMerlin05.StaticGames.Counting.Theorem34",
+      "QatlibQuantumAlgorithms.Papers.ArthurMerlin05.StaticGames.ErrorReduction.Theorem33",
+      "QatlibQuantumAlgorithms.Papers.ArthurMerlin05.StaticGames.Fidelity.Lemma52",
+      "QatlibQuantumAlgorithms.Papers.ArthurMerlin05.StaticGames.Fidelity.Lemma53",
+      "QatlibQuantumAlgorithms.Papers.ArthurMerlin05.StaticGames.Fidelity.ProjectedMarginals",
+      "QatlibQuantumAlgorithms.Papers.ArthurMerlin05.StaticGames.Fidelity.ProjectedWitness",
+      "QatlibQuantumAlgorithms.Papers.ArthurMerlin05.StaticGames.Fidelity.Proposition21",
+      "QatlibQuantumAlgorithms.Papers.ArthurMerlin05.StaticGames.LogWitness.Theorem36",
+      "QatlibQuantumAlgorithms.Papers.ArthurMerlin05.StaticGames.Qam.CoinSampling",
+      "QatlibQuantumAlgorithms.Papers.ArthurMerlin05.StaticGames.Qam.Proposition43",
+      "QatlibQuantumAlgorithms.Papers.ArthurMerlin05.StaticGames.Qam.Theorem42",
+      "QatlibQuantumAlgorithms.Papers.ArthurMerlin05.StaticGames.Qam.Theorem44",
+      "QatlibQuantumAlgorithms.Papers.ArthurMerlin05.StaticGames.Qmam.Corollary56",
+      "QatlibQuantumAlgorithms.Papers.ArthurMerlin05.StaticGames.Qmam.Theorem54"
+    ],
+    "supplemental_results": 12,
+    "theorems": 65,
+    "title": "Quantum Arthur-Merlin Games",
+    "year": "2005"
+  },
+  "ArxivCs0506068": {
+    "arxiv_id": "cs/0506068",
+    "authors": [
+      "Chris Marriott",
+      "John Watrous"
+    ],
+    "cited_by": [],
+    "claims": 17,
+    "file": "metadata/papers/ArxivCs0506068.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.ArxivCs0506068.MainResults",
+      "QatlibQuantumAlgorithms.Papers.ArxivCs0506068.MainResults.SingleCoinVerifier",
+      "QatlibQuantumAlgorithms.Papers.ArxivCs0506068.MainResults.SupportedOutcomes",
+      "QatlibQuantumAlgorithms.Papers.ArxivCs0506068.MarkovAmp",
+      "QatlibQuantumAlgorithms.Papers.ArxivCs0506068.ParallelRep",
+      "QatlibQuantumAlgorithms.Papers.ArxivCs0506068.TraceSpectrum"
+    ],
+    "supplemental_results": 17,
+    "theorems": 67,
+    "title": "Quantum Arthur-Merlin Games",
+    "year": "2005"
+  },
+  "BQPvsPHRaz18": {
+    "authors": [
+      "Ran Raz",
+      "Avishay Tal"
+    ],
+    "cited_by": [],
+    "claims": 27,
+    "file": "metadata/papers/BQPvsPHRaz18.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.BQPvsPHRaz18.OracleSep.ClippingNorm",
+      "QatlibQuantumAlgorithms.Papers.BQPvsPHRaz18.OracleSep.ClippingScore",
+      "QatlibQuantumAlgorithms.Papers.BQPvsPHRaz18.OracleSep.ConditionalRounding",
+      "QatlibQuantumAlgorithms.Papers.BQPvsPHRaz18.OracleSep.CoordinateMoments",
+      "QatlibQuantumAlgorithms.Papers.BQPvsPHRaz18.OracleSep.CubeBound",
+      "QatlibQuantumAlgorithms.Papers.BQPvsPHRaz18.OracleSep.FiniteMean",
+      "QatlibQuantumAlgorithms.Papers.BQPvsPHRaz18.OracleSep.FourierLimit",
+      "QatlibQuantumAlgorithms.Papers.BQPvsPHRaz18.OracleSep.GaussianScore",
+      "QatlibQuantumAlgorithms.Papers.BQPvsPHRaz18.OracleSep.OneQuery",
+      "QatlibQuantumAlgorithms.Papers.BQPvsPHRaz18.OracleSep.RoundingSign",
+      "QatlibQuantumAlgorithms.Papers.BQPvsPHRaz18.OracleSep.ScoreExpectations",
+      "QatlibQuantumAlgorithms.Papers.BQPvsPHRaz18.OracleSep.SourceModel"
+    ],
+    "supplemental_results": 30,
+    "theorems": 63,
+    "title": "Oracle Separation of BQP and PH",
+    "year": "2018"
+  },
+  "BayesianPDEAn26": {
+    "arxiv_id": "2608.27028",
+    "authors": [
+      "Dong An",
+      "Yinan Li",
+      "Pucheng Tang",
+      "Yunfeng Xiong"
+    ],
+    "cited_by": [],
+    "claims": 7,
+    "file": "metadata/papers/BayesianPDEAn26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.BayesianPDEAn26.LossBounds.InterferenceReadout",
+      "QatlibQuantumAlgorithms.Papers.BayesianPDEAn26.LossBounds.LossDefinitions",
+      "QatlibQuantumAlgorithms.Papers.BayesianPDEAn26.LossBounds.NormalizedLossError",
+      "QatlibQuantumAlgorithms.Papers.BayesianPDEAn26.LossBounds.PhysicalLossError",
+      "QatlibQuantumAlgorithms.Papers.BayesianPDEAn26.LossBounds.ShotTails",
+      "QatlibQuantumAlgorithms.Papers.BayesianPDEAn26.LossBounds.StatisticalError"
+    ],
+    "supplemental_results": 0,
+    "theorems": 15,
+    "title": "A quantum-assisted framework for PDE-based Bayesian inverse problems",
+    "year": "2026"
+  },
+  "BettiHardness26": {
+    "arxiv_id": "2609.12777",
+    "authors": [
+      "Sergii Strelchuk",
+      "Sathyawageeswar Subramanian",
+      "Adam Wesołowski"
+    ],
+    "cited_by": [],
+    "claims": 18,
+    "file": "metadata/papers/BettiHardness26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.BettiHardness26.MainResults.CandidateEdgeQueries",
+      "QatlibQuantumAlgorithms.Papers.BettiHardness26.MainResults.Claims.ApproximationCorollaries",
+      "QatlibQuantumAlgorithms.Papers.BettiHardness26.MainResults.Claims.DecidingPC",
+      "QatlibQuantumAlgorithms.Papers.BettiHardness26.MainResults.Claims.KahleWindow",
+      "QatlibQuantumAlgorithms.Papers.BettiHardness26.MainResults.Claims.NullValue",
+      "QatlibQuantumAlgorithms.Papers.BettiHardness26.MainResults.Claims.PlantedValue",
+      "QatlibQuantumAlgorithms.Papers.BettiHardness26.MainResults.Claims.Theorem21",
+      "QatlibQuantumAlgorithms.Papers.BettiHardness26.MainResults.Model.BettiProblem",
+      "QatlibQuantumAlgorithms.Papers.BettiHardness26.MainResults.PlantedBoundary",
+      "QatlibQuantumAlgorithms.Papers.BettiHardness26.MainResults.Reduction.BettiEstimationReduction",
+      "QatlibQuantumAlgorithms.Papers.BettiHardness26.MainResults.Topology.CliqueComplexHomology"
+    ],
+    "supplemental_results": 21,
+    "theorems": 47,
+    "title": "Average-case hardness of Betti number estimation",
+    "year": "2026"
+  },
+  "BoundedForm17": {
+    "arxiv_id": "1711.07285",
+    "authors": [
+      "Srinivasan Arunachalam",
+      "Jop Briët",
+      "Carlos Palazuelos"
+    ],
+    "cited_by": [],
+    "claims": 13,
+    "file": "metadata/papers/BoundedForm17.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.BoundedForm17.MainResults.CbTensorAux",
+      "QatlibQuantumAlgorithms.Papers.BoundedForm17.MainResults.CommutingLowerBound",
+      "QatlibQuantumAlgorithms.Papers.BoundedForm17.MainResults.Symmetrization"
+    ],
+    "supplemental_results": 2,
+    "theorems": 22,
+    "title": "Quantum Query Algorithms are Completely Bounded Forms",
+    "year": "2017"
+  },
+  "CarlemanError17": {
+    "arxiv_id": "1711.02552",
+    "authors": [
+      "Marcelo Forets",
+      "Amaury Pouly"
+    ],
+    "cited_by": [
+      "CarlemanLin24",
+      "CarlemanSim26",
+      "EndToEndLB26"
+    ],
+    "claims": 19,
+    "file": "metadata/papers/CarlemanError17.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.CarlemanError17.MainResults.Core.SourceModel",
+      "QatlibQuantumAlgorithms.Papers.CarlemanError17.MainResults.Counter",
+      "QatlibQuantumAlgorithms.Papers.CarlemanError17.MainResults.CounterContract",
+      "QatlibQuantumAlgorithms.Papers.CarlemanError17.MainResults.PathSums",
+      "QatlibQuantumAlgorithms.Papers.CarlemanError17.MainResults.PureQuadraticTail",
+      "QatlibQuantumAlgorithms.Papers.CarlemanError17.MainResults.Radius"
+    ],
+    "supplemental_results": 14,
+    "theorems": 25,
+    "title": "Explicit Error Bounds for Carleman Linearization",
+    "year": "2017"
+  },
+  "CarlemanLB24": {
+    "arxiv_id": "2310.17973",
+    "authors": [
+      "Claudio Sanavio",
+      "Sauro Succi"
+    ],
+    "cited_by": [
+      "EndToEndLB26"
+    ],
+    "claims": 7,
+    "doi": "10.1116/5.0195549",
+    "file": "metadata/papers/CarlemanLB24.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.CarlemanLB24.MainResults.ShearMoments"
+    ],
+    "supplemental_results": 0,
+    "theorems": 4,
+    "title": "Lattice Boltzmann-Carleman quantum algorithm and circuit for fluid flows at moderate Reynolds number",
+    "year": "2024"
+  },
+  "CarlemanLin24": {
+    "arxiv_id": "2405.12714",
+    "authors": [
+      "Hsuan-Cheng Wu",
+      "Jingyao Wang",
+      "Xiantao Li"
+    ],
+    "cited_by": [
+      "BayesianPDEAn26",
+      "CarlemanSim26",
+      "FastForwardLi26",
+      "FluidDynamics26",
+      "MethodOfLines26",
+      "QuantumSurvey23"
+    ],
+    "claims": 19,
+    "file": "metadata/papers/CarlemanLin24.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.CarlemanLin24.MainResults.Lemma211",
+      "QatlibQuantumAlgorithms.Papers.CarlemanLin24.MainResults.Lemma25",
+      "QatlibQuantumAlgorithms.Papers.CarlemanLin24.MainResults.Source.SourceModel",
+      "QatlibQuantumAlgorithms.Papers.CarlemanLin24.MainResults.SourceChecks",
+      "QatlibQuantumAlgorithms.Papers.CarlemanLin24.MainResults.TensorFlow",
+      "QatlibQuantumAlgorithms.Papers.CarlemanLin24.MainResults.TrajectoryError",
+      "QatlibQuantumAlgorithms.Papers.CarlemanLin24.MainResults.TruncationLevel"
+    ],
+    "supplemental_results": 13,
+    "theorems": 23,
+    "title": "Quantum Algorithms for Nonlinear Dynamics: Revisiting Carleman Linearization with No Dissipative Conditions",
+    "year": "2024"
+  },
+  "CarlemanSim26": {
+    "arxiv_id": "2509.07155",
+    "authors": [
+      "David Jennings",
+      "Kamil Korzekwa",
+      "Matteo Lostaglio",
+      "Andrew T Sornborger",
+      "Yigit Subasi",
+      "Guoming Wang"
+    ],
+    "cited_by": [
+      "BayesianPDEAn26",
+      "EndToEndLB26",
+      "FastForwardLi26",
+      "FluidDynamics26",
+      "KoopmanSim26",
+      "MethodOfLines26",
+      "NonlinearSDE26"
+    ],
+    "claims": 82,
+    "file": "metadata/papers/CarlemanSim26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.CarlemanSim26.MainResults.Core.CarlemanObjects",
+      "QatlibQuantumAlgorithms.Papers.CarlemanSim26.MainResults.OscillatoryFrame",
+      "QatlibQuantumAlgorithms.Papers.CarlemanSim26.MainResults.SpectralSeparation"
+    ],
+    "supplemental_results": 4,
+    "theorems": 16,
+    "title": "Quantum algorithms for general nonlinear dynamics based on the Carleman embedding",
+    "year": "2026"
+  },
+  "CertQuery09": {
+    "arxiv_id": "0903.1291",
+    "authors": [
+      "Andris Ambainis",
+      "Andrew M. Childs",
+      "François Le Gall",
+      "Seiichiro Tani"
+    ],
+    "cited_by": [
+      "StateConvLee10"
+    ],
+    "claims": 7,
+    "file": "metadata/papers/CertQuery09.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.CertQuery09.MainResults.Source.CostRecurrence",
+      "QatlibQuantumAlgorithms.Papers.CertQuery09.MainResults.Source.NandCertificate",
+      "QatlibQuantumAlgorithms.Papers.CertQuery09.MainResults.Source.ProdLower",
+      "QatlibQuantumAlgorithms.Papers.CertQuery09.MainResults.Source.QueryLowerSum",
+      "QatlibQuantumAlgorithms.Papers.CertQuery09.MainResults.Source.SpectralBound",
+      "QatlibQuantumAlgorithms.Papers.CertQuery09.MainResults.Source.Theorem1",
+      "QatlibQuantumAlgorithms.Papers.CertQuery09.MainResults.Source.TwoLevelAdversary"
+    ],
+    "supplemental_results": 7,
+    "theorems": 60,
+    "title": "The quantum query complexity of certification",
+    "year": "2009"
+  },
+  "CertSepAmb26": {
+    "arxiv_id": "2609.11664",
+    "authors": [
+      "Andris Ambainis",
+      "Jānis Iraids",
+      "Martins Kokainis"
+    ],
+    "cited_by": [],
+    "claims": 41,
+    "file": "metadata/papers/CertSepAmb26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.CertSepAmb26.MainResults.CertificateBounds",
+      "QatlibQuantumAlgorithms.Papers.CertSepAmb26.MainResults.Defs"
+    ],
+    "supplemental_results": 1,
+    "theorems": 16,
+    "title": "Near-Optimal Separations of Certificate Complexity from Randomized and Quantum Query Complexity",
+    "year": "2026"
+  },
+  "CirculantPrec18": {
+    "arxiv_id": "1807.04563",
+    "authors": [
+      "Changpeng Shao",
+      "Hua Xiang"
+    ],
+    "cited_by": [
+      "QLSStatePrep24",
+      "QuantumSurvey23"
+    ],
+    "claims": 12,
+    "doi": "10.1103/PhysRevA.98.062321",
+    "file": "metadata/papers/CirculantPrec18.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.CirculantPrec18.CirculantBuild.FourierDiagonal",
+      "QatlibQuantumAlgorithms.Papers.CirculantPrec18.CirculantBuild.FourierReadout",
+      "QatlibQuantumAlgorithms.Papers.CirculantPrec18.ErrorScope.SourceErrorEstimate",
+      "QatlibQuantumAlgorithms.Papers.CirculantPrec18.SVETransport.Model",
+      "QatlibQuantumAlgorithms.Papers.CirculantPrec18.SVETransport.SourceModifiedSVE",
+      "QatlibQuantumAlgorithms.Papers.CirculantPrec18.SolveChain.SourceLinearSolver",
+      "QatlibQuantumAlgorithms.Papers.CirculantPrec18.SolveChain.SourcePreconditionedSolver"
+    ],
+    "supplemental_results": 7,
+    "theorems": 12,
+    "title": "Quantum Circulant Preconditioner for Linear System of Equations",
+    "year": "2018"
+  },
+  "CollisionLB26": {
+    "arxiv_id": "2609.10808",
+    "authors": [
+      "Frédéric Magniez",
+      "Sebastian Zur"
+    ],
+    "cited_by": [],
+    "claims": 55,
+    "file": "metadata/papers/CollisionLB26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.CollisionLB26.DeleteNorm.CollisionDeletionOperator",
+      "QatlibQuantumAlgorithms.Papers.CollisionLB26.DeletionGap",
+      "QatlibQuantumAlgorithms.Papers.CollisionLB26.EqualityDefs",
+      "QatlibQuantumAlgorithms.Papers.CollisionLB26.EqualitySim.CleanQuery",
+      "QatlibQuantumAlgorithms.Papers.CollisionLB26.QueryModel.ActualWord",
+      "QatlibQuantumAlgorithms.Papers.CollisionLB26.QueryModel.CyclicBounds",
+      "QatlibQuantumAlgorithms.Papers.CollisionLB26.QueryModel.CyclicCell",
+      "QatlibQuantumAlgorithms.Papers.CollisionLB26.QueryModel.StandardWord",
+      "QatlibQuantumAlgorithms.Papers.CollisionLB26.SpaceOrbit"
+    ],
+    "supplemental_results": 0,
+    "theorems": 55,
+    "title": "Tight Time-Space Lower Bounds for Collision Finding and Element Distinctness under Label Symmetry",
+    "year": "2026"
+  },
+  "CrouzeixLS26": {
+    "arxiv_id": "2608.03841",
+    "authors": [
+      "Emiel Lorist",
+      "Felix L. Schwenninger"
+    ],
+    "cited_by": [],
+    "claims": 9,
+    "file": "metadata/papers/CrouzeixLS26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.AccessLower.BlockOutputReadout",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.AccessLower.BlockOutputSupportLower",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.AccessLower.BlockSamplingReadout",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.AccessLower.BudgetSamplingReadout",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.AccessLower.ConstructorReadout",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.AccessLower.CoordinateFiber",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.AccessLower.ExpectedSupportBudgetLower",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.AccessLower.FrozenOutputWordTransport",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.AccessLower.KnownFrameOutputTransport",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.AccessLower.MarkedHalmosOracle",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.AccessLower.MarkedHalmosRange",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.AccessLower.PointSupportBits",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.AccessLower.PointSupportPrecisionLower",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.AccessLower.RationalPhaseSupport",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.AccessLower.SharedOracleCore",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.AccessLower.SupportAnswerTransport",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.LayerDilation.ActualPolynomialPanelGauss",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.LayerDilation.BanachGaussExistence",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.LayerDilation.PanelGaussTable",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.LayerDilation.PolygonGaussPolynomial",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.LayerDilation.PolygonGaussWinding",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.LayerDilation.PolygonSupportGauss",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.LayerDilation.RationalSupportPolygon",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.MainBound.DoubleLayerPolynomialNorm",
+      "QatlibQuantumAlgorithms.Papers.CrouzeixLS26.Perturbation.FinitePerturbation"
+    ],
+    "supplemental_results": 167,
+    "theorems": 172,
+    "title": "A solution to Crouzeix’s conjecture",
+    "year": "2026"
+  },
+  "CycloSieve26": {
+    "arxiv_id": "2609.34996",
+    "authors": [
+      "Mathias Boucher",
+      "Pierre-Alain Fouque",
+      "Yixin Shen"
+    ],
+    "cited_by": [],
+    "claims": 16,
+    "file": "metadata/papers/CycloSieve26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.CycloSieve26.MainResults.CharacterDuality",
+      "QatlibQuantumAlgorithms.Papers.CycloSieve26.MainResults.CosetReduction",
+      "QatlibQuantumAlgorithms.Papers.CycloSieve26.MainResults.LWEEquivalence",
+      "QatlibQuantumAlgorithms.Papers.CycloSieve26.MainResults.SourceModel"
+    ],
+    "supplemental_results": 7,
+    "theorems": 40,
+    "title": "Cyclotomic Cosets: Hidden Subgroup and Quantum Sieving Algorithm for Prime-Power Moduli",
+    "year": "2026"
+  },
+  "DQIQuadOpt25": {
+    "arxiv_id": "2510.08061",
+    "authors": [
+      "Daniel Cohen Hillel"
+    ],
+    "cited_by": [],
+    "claims": 19,
+    "file": "metadata/papers/DQIQuadOpt25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.DQIQuadOpt25.MainResults.Source.AlgorithmModel",
+      "QatlibQuantumAlgorithms.Papers.DQIQuadOpt25.MainResults.Source.PaperModel",
+      "QatlibQuantumAlgorithms.Papers.DQIQuadOpt25.MainResults.Theorem1StatePrep",
+      "QatlibQuantumAlgorithms.Papers.DQIQuadOpt25.MainResults.Theorem2QuadraticOPI",
+      "QatlibQuantumAlgorithms.Papers.DQIQuadOpt25.MainResults.Theorem3Semicircle"
+    ],
+    "supplemental_results": 9,
+    "theorems": 32,
+    "title": "Optimization of Quadratic Constraints by Decoded Quantum Interferometry",
+    "year": "2025"
+  },
+  "DecisionTrees97": {
+    "arxiv_id": "quant-ph/9706062",
+    "authors": [
+      "Edward Farhi",
+      "Sam Gutmann"
+    ],
+    "cited_by": [
+      "AlgebraicProb08",
+      "DiracSearch04",
+      "DiscreteSim08",
+      "QuantumAlgs08"
+    ],
+    "claims": 16,
+    "doi": "10.1103/physreva.58.915",
+    "file": "metadata/papers/DecisionTrees97.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.AdaptiveRecovery",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.ClassicalWord.AccessibleOracle",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.ClassicalWord.LevelPred",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.MainResults.ActualProductFormula",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.MainResults.CauchyTailBounds",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.MainResults.ClassicalMass",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.MainResults.EvenBushFamily",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.MainResults.ExactCoverGuards",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.MainResults.FiniteGraphPassage",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.MainResults.FlipAnsatzSupport",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.MainResults.GuardedTerms",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.MainResults.LayerMass",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.MainResults.Penetration",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.MainResults.PrefixEncoding",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.MainResults.ProductPrecision",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.MainResults.RaisingHamiltonian",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.MainResults.RunwayBoundStates",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.MainResults.SpectralInputs",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.MainResults.WalkStages",
+      "QatlibQuantumAlgorithms.Papers.DecisionTrees97.UniformQueryBound"
+    ],
+    "supplemental_results": 24,
+    "theorems": 233,
+    "title": "Quantum Computation and Decision Trees",
+    "year": "1997"
+  },
+  "DerivPricing26": {
+    "arxiv_id": "2602.03725",
+    "authors": [
+      "Dylan Herman",
+      "Yue Sun",
+      "Jin-Peng Liu",
+      "Marco Pistoia",
+      "Charlie Che",
+      "Rob Otter",
+      "Shouvanik Chakrabarti",
+      "Aram Harrow"
+    ],
+    "cited_by": [
+      "SPDEPricingLi26"
+    ],
+    "claims": 35,
+    "file": "metadata/papers/DerivPricing26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.DerivPricing26.CIRPricing.AmplitudeFromPoly",
+      "QatlibQuantumAlgorithms.Papers.DerivPricing26.CIRPricing.ChiSquaredShift",
+      "QatlibQuantumAlgorithms.Papers.DerivPricing26.CIRPricing.PathGrowth",
+      "QatlibQuantumAlgorithms.Papers.DerivPricing26.CIRPricing.RiccatiSolution",
+      "QatlibQuantumAlgorithms.Papers.DerivPricing26.CirHyperbolic",
+      "QatlibQuantumAlgorithms.Papers.DerivPricing26.DensityLoading",
+      "QatlibQuantumAlgorithms.Papers.DerivPricing26.HistoryBarrier"
+    ],
+    "supplemental_results": 3,
+    "theorems": 18,
+    "title": "Quantum Speedups for Derivative Pricing Beyond Black-Scholes",
+    "year": "2026"
+  },
+  "DiagMatEig19": {
+    "arxiv_id": "1912.08015",
+    "authors": [
+      "Changpeng Shao"
+    ],
+    "cited_by": [
+      "GenEigenODE20",
+      "QLSStatePrep24"
+    ],
+    "claims": 20,
+    "file": "metadata/papers/DiagMatEig19.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.DiagMatEig19.MainResults.KroneckerCondition",
+      "QatlibQuantumAlgorithms.Papers.DiagMatEig19.MainResults.MeasurementBudget",
+      "QatlibQuantumAlgorithms.Papers.DiagMatEig19.MainResults.SourceErrorAnalysis",
+      "QatlibQuantumAlgorithms.Papers.DiagMatEig19.MainResults.SparseStructure",
+      "QatlibQuantumAlgorithms.Papers.DiagMatEig19.MainResults.TaylorHistory"
+    ],
+    "supplemental_results": 5,
+    "theorems": 15,
+    "title": "Computing eigenvalues of diagonalizable matrices in a quantum computer",
+    "year": "2019"
+  },
+  "DiracSearch04": {
+    "arxiv_id": "quant-ph/0405120",
+    "authors": [
+      "Andrew M. Childs",
+      "Jeffrey Goldstone"
+    ],
+    "cited_by": [
+      "AlgebraicProb08",
+      "HittingTimes08"
+    ],
+    "claims": 5,
+    "doi": "10.1103/PhysRevA.70.042312",
+    "file": "metadata/papers/DiracSearch04.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.DiracSearch04.MainResults.DiracAlgebra",
+      "QatlibQuantumAlgorithms.Papers.DiracSearch04.MainResults.Dispersion",
+      "QatlibQuantumAlgorithms.Papers.DiracSearch04.MainResults.SearchSpeedup"
+    ],
+    "supplemental_results": 4,
+    "theorems": 36,
+    "title": "Spatial search and the Dirac equation",
+    "year": "2004"
+  },
+  "DiscreteSim08": {
+    "arxiv_id": "0811.4428",
+    "authors": [
+      "R. Cleve",
+      "D. Gottesman",
+      "M. Mosca",
+      "R. D. Somma",
+      "D. L. Yonge-Mallo"
+    ],
+    "cited_by": [
+      "GateEffSim12",
+      "StateConvLee10"
+    ],
+    "claims": 2,
+    "doi": "10.1145/1536414.1536471",
+    "file": "metadata/papers/DiscreteSim08.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.DiscreteSim08.MainResults.Budget",
+      "QatlibQuantumAlgorithms.Papers.DiscreteSim08.MainResults.Defs",
+      "QatlibQuantumAlgorithms.Papers.DiscreteSim08.MainResults.ErrorCorrection",
+      "QatlibQuantumAlgorithms.Papers.DiscreteSim08.MainResults.Fidelity",
+      "QatlibQuantumAlgorithms.Papers.DiscreteSim08.MainResults.FractionalQuery",
+      "QatlibQuantumAlgorithms.Papers.DiscreteSim08.MainResults.MainResult",
+      "QatlibQuantumAlgorithms.Papers.DiscreteSim08.MainResults.Theorem1",
+      "QatlibQuantumAlgorithms.Papers.DiscreteSim08.MainResults.TrotterBridge",
+      "QatlibQuantumAlgorithms.Papers.DiscreteSim08.MainResults.Truncation",
+      "QatlibQuantumAlgorithms.Papers.DiscreteSim08.MainResults.TruncationIndex"
+    ],
+    "supplemental_results": 26,
+    "theorems": 44,
+    "title": "Efficient discrete-time simulations of continuous-time quantum query algorithms",
+    "year": "2008"
+  },
+  "DissipDESolve25": {
+    "arxiv_id": "2508.15170",
+    "authors": [
+      "Gengzhi Yang",
+      "Akwum Onwunta",
+      "Dong An"
+    ],
+    "cited_by": [
+      "CarlemanSim26",
+      "FastFwdDissip24"
+    ],
+    "claims": 29,
+    "file": "metadata/papers/DissipDESolve25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.DissipDESolve25.MainResults.PrepLemmas",
+      "QatlibQuantumAlgorithms.Papers.DissipDESolve25.MainResults.SourceBlockEncodingBoost",
+      "QatlibQuantumAlgorithms.Papers.DissipDESolve25.MainResults.SourceNormalizeError",
+      "QatlibQuantumAlgorithms.Papers.DissipDESolve25.MainResults.SourceOneStepPropagator",
+      "QatlibQuantumAlgorithms.Papers.DissipDESolve25.MainResults.SourceTruncationTime",
+      "QatlibQuantumAlgorithms.Papers.DissipDESolve25.MainResults.StatementBank"
+    ],
+    "supplemental_results": 0,
+    "theorems": 21,
+    "title": "Quantum Differential Equation Solvers with Low State Preparation Cost: Eliminating the Time Dependence in Dissipative Equations",
+    "year": "2025"
+  },
+  "DistinctLB26": {
+    "arxiv_id": "2604.05133",
+    "authors": [
+      "Aleksandrs Belovs"
+    ],
+    "cited_by": [],
+    "claims": 34,
+    "file": "metadata/papers/DistinctLB26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.DistinctLB26.MainResults.AntiConcentration.ElementDistinct",
+      "QatlibQuantumAlgorithms.Papers.DistinctLB26.MainResults.Core.StateCore",
+      "QatlibQuantumAlgorithms.Papers.DistinctLB26.MainResults.Execution.BornSuccess",
+      "QatlibQuantumAlgorithms.Papers.DistinctLB26.MainResults.Execution.ConcreteEndpoints",
+      "QatlibQuantumAlgorithms.Papers.DistinctLB26.MainResults.Execution.DegreeSpace",
+      "QatlibQuantumAlgorithms.Papers.DistinctLB26.MainResults.Execution.FixedCorrect",
+      "QatlibQuantumAlgorithms.Papers.DistinctLB26.MainResults.Execution.FlatSpace",
+      "QatlibQuantumAlgorithms.Papers.DistinctLB26.MainResults.Execution.FourierReadout",
+      "QatlibQuantumAlgorithms.Papers.DistinctLB26.MainResults.Execution.FourierRun",
+      "QatlibQuantumAlgorithms.Papers.DistinctLB26.MainResults.Execution.LinearRun",
+      "QatlibQuantumAlgorithms.Papers.DistinctLB26.MainResults.Execution.PhaseBridge",
+      "QatlibQuantumAlgorithms.Papers.DistinctLB26.MainResults.Execution.UniformInput",
+      "QatlibQuantumAlgorithms.Papers.DistinctLB26.MainResults.Execution.WeightedTransfer",
+      "QatlibQuantumAlgorithms.Papers.DistinctLB26.MainResults.Framework.KnowledgeBound",
+      "QatlibQuantumAlgorithms.Papers.DistinctLB26.MainResults.Framework.Operators",
+      "QatlibQuantumAlgorithms.Papers.DistinctLB26.MainResults.Model.Setup"
+    ],
+    "supplemental_results": 83,
+    "theorems": 127,
+    "title": "Tight Quantum Lower Bound for k-Distinctness",
+    "year": "2026"
+  },
+  "DysonSeries22": {
+    "arxiv_id": "2212.03544",
+    "authors": [
+      "Dominic W. Berry",
+      "Pedro C. S. Costa"
+    ],
+    "cited_by": [
+      "CarlemanLin24",
+      "CarlemanSim26",
+      "EndToEndLB26",
+      "QLSStatePrep24",
+      "QuantumSurvey23",
+      "TimeMarch22"
+    ],
+    "claims": 26,
+    "doi": "10.22331/q-2024-06-13-1369",
+    "file": "metadata/papers/DysonSeries22.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.DysonSeries22.ExactSource",
+      "QatlibQuantumAlgorithms.Papers.DysonSeries22.ExactSource.ConstantTaylor",
+      "QatlibQuantumAlgorithms.Papers.DysonSeries22.HistoryReadout",
+      "QatlibQuantumAlgorithms.Papers.DysonSeries22.HistorySystem",
+      "QatlibQuantumAlgorithms.Papers.DysonSeries22.HistorySystem.EndpointRatio",
+      "QatlibQuantumAlgorithms.Papers.DysonSeries22.MainResults",
+      "QatlibQuantumAlgorithms.Papers.DysonSeries22.MainResults.FactorialEndpoint",
+      "QatlibQuantumAlgorithms.Papers.DysonSeries22.PureDistance",
+      "QatlibQuantumAlgorithms.Papers.DysonSeries22.QuantumCompile.LambdaBounds",
+      "QatlibQuantumAlgorithms.Papers.DysonSeries22.QuantumCompile.SuccessAmplitude",
+      "QatlibQuantumAlgorithms.Papers.DysonSeries22.TimeSteps",
+      "QatlibQuantumAlgorithms.Papers.DysonSeries22.TimeSteps.DefectBound",
+      "QatlibQuantumAlgorithms.Papers.DysonSeries22.Truncation"
+    ],
+    "supplemental_results": 5,
+    "theorems": 76,
+    "title": "Quantum algorithm for time-dependent differential equations using Dyson series",
+    "year": "2022"
+  },
+  "EllipticPDELi26": {
+    "arxiv_id": "2606.01270",
+    "authors": [
+      "Xiantao Li"
+    ],
+    "cited_by": [],
+    "claims": 14,
+    "file": "metadata/papers/EllipticPDELi26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.EllipticPDELi26.MainResults.AnalyticScaling.SourceEnergyStability",
+      "QatlibQuantumAlgorithms.Papers.EllipticPDELi26.MainResults.GreenOperatorAlgebra.SourceLevelDifference",
+      "QatlibQuantumAlgorithms.Papers.EllipticPDELi26.MainResults.MidpointEnergy",
+      "QatlibQuantumAlgorithms.Papers.EllipticPDELi26.MainResults.MultilevelAllocation.SourceMultilevelAllocation",
+      "QatlibQuantumAlgorithms.Papers.EllipticPDELi26.MainResults.QuantumEstimator.SourceMultilevelEstimation"
+    ],
+    "supplemental_results": 0,
+    "theorems": 14,
+    "title": "Toward Efficient End-to-End Quantum Elliptic PDE Solvers: a Multilevel Correction Algorithm for Direct Observable Estimation",
+    "year": "2026"
+  },
+  "EndToEndLB26": {
+    "arxiv_id": "2512.03758",
+    "authors": [
+      "David Jennings",
+      "Kamil Korzekwa",
+      "Matteo Lostaglio",
+      "Richard Ashworth",
+      "Emanuele Marsili",
+      "Stephen Rolston"
+    ],
+    "cited_by": [
+      "LocalQLBM26"
+    ],
+    "claims": 10,
+    "doi": "10.1103/xysy-q3fp",
+    "file": "metadata/papers/EndToEndLB26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.EndToEndLB26.MainResults.BlockWeight"
+    ],
+    "supplemental_results": 0,
+    "theorems": 4,
+    "title": "An end-to-end quantum algorithm for nonlinear fluid dynamics with bounded quantum advantage",
+    "year": "2026"
+  },
+  "ExactSimon97": {
+    "arxiv_id": "quant-ph/9704027",
+    "authors": [
+      "Gilles Brassard",
+      "Peter Høyer"
+    ],
+    "cited_by": [
+      "ExtForrel26",
+      "QuantumAlgRev15",
+      "QuantumAlgs08"
+    ],
+    "claims": 30,
+    "doi": "10.1109/istcs.1997.595153",
+    "file": "metadata/papers/ExactSimon97.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MachineEnum",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MachineSuccess",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.ActualSimonTrial",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.AdaptiveLowerBound",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.AdaptiveTranscript",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.Amplification",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.AmplificationHilbert",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.AmplificationState",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.BasisAlgorithm",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.BasisGenerators",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.CertifiedStopping",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.ClassicalLowerBound",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.Cor10Assembly",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.Defs",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.DiscreteLog",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.FourierCoset",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.GOpers",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.GenExpect",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.GeneralSampler",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.GroverLemma",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.OracleSeparation",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.PairingCorrection",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.PolylogExact",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.PolylogProgress",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.QPAlgorithm",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.ShrinkCoherent",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.ShrinkLemma",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.SimonSubroutine",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.StoppingCost",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.TotalQuery",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.MainResults.TranscriptCount",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.OracleMachine",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.PromiseOracle",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.SampleStopping",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.SampleStoppingInf",
+      "QatlibQuantumAlgorithms.Papers.ExactSimon97.SampleStoppingQuantum"
+    ],
+    "supplemental_results": 143,
+    "theorems": 392,
+    "title": "An Exact Quantum Polynomial-Time Algorithm for Simon's Problem",
+    "year": "1997"
+  },
+  "ExtForrel26": {
+    "authors": [
+      "Uma Girish",
+      "Rocco Servedio"
+    ],
+    "cited_by": [],
+    "claims": 10,
+    "doi": "10.4230/lipics.itcs.2026.72",
+    "file": "metadata/papers/ExtForrel26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.ExtForrel26.BentQueries.HiddenAffinePair"
+    ],
+    "supplemental_results": 0,
+    "theorems": 5,
+    "title": "Forrelation Is Extremally Hard",
+    "year": "2026"
+  },
+  "FastForwardLi26": {
+    "arxiv_id": "2608.25822",
+    "authors": [
+      "Yixiang Li",
+      "Dong An"
+    ],
+    "cited_by": [],
+    "claims": 16,
+    "file": "metadata/papers/FastForwardLi26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.FastForwardLi26.CarlemanEmbed.DissipLift",
+      "QatlibQuantumAlgorithms.Papers.FastForwardLi26.CarlemanEmbed.EnergyEstimates",
+      "QatlibQuantumAlgorithms.Papers.FastForwardLi26.CarlemanEmbed.NormBarrier",
+      "QatlibQuantumAlgorithms.Papers.FastForwardLi26.CarlemanEmbed.NormalizedError",
+      "QatlibQuantumAlgorithms.Papers.FastForwardLi26.CarlemanEmbed.SourceModel",
+      "QatlibQuantumAlgorithms.Papers.FastForwardLi26.CarlemanEmbed.TruncError",
+      "QatlibQuantumAlgorithms.Papers.FastForwardLi26.ContourSketch.SourceContourSketch"
+    ],
+    "supplemental_results": 2,
+    "theorems": 46,
+    "title": "Fast-forwarding quantum algorithms for weakly nonlinear dissipative differential equations and beyond",
+    "year": "2026"
+  },
+  "FastFwdDissip24": {
+    "arxiv_id": "2410.13189",
+    "authors": [
+      "Dong An",
+      "Akwum Onwunta",
+      "Gengzhi Yang"
+    ],
+    "cited_by": [
+      "CarlemanSim26",
+      "DissipDESolve25",
+      "EndToEndLB26"
+    ],
+    "claims": 30,
+    "file": "metadata/papers/FastFwdDissip24.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.FastFwdDissip24.MainResults.BlockOperatorNorm",
+      "QatlibQuantumAlgorithms.Papers.FastFwdDissip24.MainResults.SourceBlockEncoding",
+      "QatlibQuantumAlgorithms.Papers.FastFwdDissip24.MainResults.SourceChecks",
+      "QatlibQuantumAlgorithms.Papers.FastFwdDissip24.MainResults.SourceContraction",
+      "QatlibQuantumAlgorithms.Papers.FastFwdDissip24.MainResults.SourceModel"
+    ],
+    "supplemental_results": 3,
+    "theorems": 14,
+    "title": "Fast-forwarding quantum algorithms for linear dissipative differential equations",
+    "year": "2024"
+  },
+  "FixedPtSearch14": {
+    "arxiv_id": "1409.3305",
+    "authors": [
+      "Theodore J. Yoder",
+      "Guang Hao Low",
+      "Isaac L. Chuang"
+    ],
+    "cited_by": [
+      "QLinearSolver24",
+      "QuantumSurvey23"
+    ],
+    "claims": 9,
+    "file": "metadata/papers/FixedPtSearch14.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.CoherentTaylor",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.FixedPointBounds",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.FixedPointDefs",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.OptimalFixedPoint",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.OptimalFixedPointCore",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.OptimalFixedPointDefs",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.OptimalFixedPointExt",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.OptimalFixedPointExtDefs",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.OptimalFixedPointRefined",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.OptimalFixedPointRefinedDefs",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.OptimalWordConstruction",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.OptimalWordConstructionDefs",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.PaperClaims",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.Search",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.SearchCore",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.SearchCoreDefs",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.SearchDefs",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.SearchEstimation",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.SearchEstimationDefs",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.SearchStopping",
+      "QatlibQuantumAlgorithms.Papers.FixedPtSearch14.FixedPoint.YlcWordAuxiliary"
+    ],
+    "supplemental_results": 139,
+    "theorems": 489,
+    "title": "Fixed-point quantum search with an optimal number of queries",
+    "year": "2014"
+  },
+  "FluidDynamics26": {
+    "arxiv_id": "2603.12161",
+    "authors": [
+      "Abtin Ameri",
+      "Joseph Carolan",
+      "Andrew M. Childs",
+      "Hari Krovi"
+    ],
+    "cited_by": [],
+    "claims": 36,
+    "file": "metadata/papers/FluidDynamics26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.FluidDynamics26.MainResults.AsymBounds.SourceEulerLowerBound",
+      "QatlibQuantumAlgorithms.Papers.FluidDynamics26.MainResults.AsymBounds.SourceHistoryReduction",
+      "QatlibQuantumAlgorithms.Papers.FluidDynamics26.MainResults.AsymBounds.SourceKdVLowerBound",
+      "QatlibQuantumAlgorithms.Papers.FluidDynamics26.MainResults.FidelityMetric.SourceFidelityMetricCore",
+      "QatlibQuantumAlgorithms.Papers.FluidDynamics26.MainResults.FidelityMetric.SourceLinearSeparation",
+      "QatlibQuantumAlgorithms.Papers.FluidDynamics26.MainResults.FidelityMetric.SourceSolitonDistance",
+      "QatlibQuantumAlgorithms.Papers.FluidDynamics26.MainResults.NormBarrier.SourceNormBarrier",
+      "QatlibQuantumAlgorithms.Papers.FluidDynamics26.MainResults.PureStateCopyBounds",
+      "QatlibQuantumAlgorithms.Papers.FluidDynamics26.MainResults.SourceModel",
+      "QatlibQuantumAlgorithms.Papers.FluidDynamics26.MainResults.SpectralPerturb.SourceSpectralPerturb"
+    ],
+    "supplemental_results": 8,
+    "theorems": 21,
+    "title": "Quantum lower bounds for simulating fluid dynamics",
+    "year": "2026"
+  },
+  "GWSpeedupYuan25": {
+    "arxiv_id": "2510.08292",
+    "authors": [
+      "Haomu Yuan",
+      "Daniel Stilck França",
+      "Ilia Luchnikov",
+      "Egor Tiunov",
+      "Tobias Haug",
+      "Leandro Aolita"
+    ],
+    "cited_by": [],
+    "claims": 22,
+    "file": "metadata/papers/GWSpeedupYuan25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.GWSpeedupYuan25.MainResults.Commuting.Commutativity",
+      "QatlibQuantumAlgorithms.Papers.GWSpeedupYuan25.MainResults.ConstraintSymmetry",
+      "QatlibQuantumAlgorithms.Papers.GWSpeedupYuan25.MainResults.CostStability",
+      "QatlibQuantumAlgorithms.Papers.GWSpeedupYuan25.MainResults.Definitions",
+      "QatlibQuantumAlgorithms.Papers.GWSpeedupYuan25.MainResults.PauliNormBound",
+      "QatlibQuantumAlgorithms.Papers.GWSpeedupYuan25.MainResults.PauliSparse.Kronecker",
+      "QatlibQuantumAlgorithms.Papers.GWSpeedupYuan25.MainResults.PauliSparse.TaylorExpansion",
+      "QatlibQuantumAlgorithms.Papers.GWSpeedupYuan25.MainResults.Relaxation.DiagonalConstraints",
+      "QatlibQuantumAlgorithms.Papers.GWSpeedupYuan25.MainResults.Relaxation.Monotonicity",
+      "QatlibQuantumAlgorithms.Papers.GWSpeedupYuan25.MainResults.Speedups.ClassicalSpeedup",
+      "QatlibQuantumAlgorithms.Papers.GWSpeedupYuan25.MainResults.Speedups.QuantumSpeedup"
+    ],
+    "supplemental_results": 12,
+    "theorems": 27,
+    "title": "Exponential Speed-ups for Structured Goemans-Williamson relaxations via Quantum Gibbs States and Pauli Sparsity",
+    "year": "2025"
+  },
+  "GateEffSim12": {
+    "arxiv_id": "1211.4637",
+    "authors": [
+      "Dominic W. Berry",
+      "Richard Cleve",
+      "Sevag Gharibian"
+    ],
+    "cited_by": [
+      "TimeMarch22"
+    ],
+    "claims": 18,
+    "file": "metadata/papers/GateEffSim12.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.GateEffSim12.MainResults.CompressedEncoding",
+      "QatlibQuantumAlgorithms.Papers.GateEffSim12.MainResults.ErrorBounds",
+      "QatlibQuantumAlgorithms.Papers.GateEffSim12.MainResults.ErrorFreeMeasurement",
+      "QatlibQuantumAlgorithms.Papers.GateEffSim12.MainResults.SourceModel",
+      "QatlibQuantumAlgorithms.Papers.GateEffSim12.MeasureError.DepthBudget",
+      "QatlibQuantumAlgorithms.Papers.GateEffSim12.MeasureError.RecordDistance"
+    ],
+    "supplemental_results": 3,
+    "theorems": 22,
+    "title": "Gate-efficient discrete simulations of continuous-time quantum query algorithms",
+    "year": "2012"
+  },
+  "GenEigenODE20": {
+    "arxiv_id": "2010.15027",
+    "authors": [
+      "Changpeng Shao",
+      "Jin-Peng Liu"
+    ],
+    "cited_by": [
+      "NeutronDiff26",
+      "QLSStatePrep24"
+    ],
+    "claims": 17,
+    "file": "metadata/papers/GenEigenODE20.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.GenEigenODE20.MainResults.C001Theorem20",
+      "QatlibQuantumAlgorithms.Papers.GenEigenODE20.MainResults.C002Proposition16",
+      "QatlibQuantumAlgorithms.Papers.GenEigenODE20.MainResults.C003Proposition17",
+      "QatlibQuantumAlgorithms.Papers.GenEigenODE20.MainResults.C004Proposition19",
+      "QatlibQuantumAlgorithms.Papers.GenEigenODE20.MainResults.C005Corollary21",
+      "QatlibQuantumAlgorithms.Papers.GenEigenODE20.MainResults.C006Corollary22",
+      "QatlibQuantumAlgorithms.Papers.GenEigenODE20.MainResults.C007Corollary23",
+      "QatlibQuantumAlgorithms.Papers.GenEigenODE20.MainResults.C008Theorem24",
+      "QatlibQuantumAlgorithms.Papers.GenEigenODE20.MainResults.C009Corollary25",
+      "QatlibQuantumAlgorithms.Papers.GenEigenODE20.MainResults.C010Corollary27",
+      "QatlibQuantumAlgorithms.Papers.GenEigenODE20.MainResults.C011Theorem28",
+      "QatlibQuantumAlgorithms.Papers.GenEigenODE20.MainResults.SourceModel"
+    ],
+    "supplemental_results": 2,
+    "theorems": 43,
+    "title": "Solving generalized eigenvalue problems by ordinary differential equations on a quantum computer",
+    "year": "2020"
+  },
+  "GibbsExpect26": {
+    "arxiv_id": "2604.00656",
+    "authors": [
+      "Xinmiao Li",
+      "Jin-Peng Liu"
+    ],
+    "cited_by": [
+      "SPDEPricingLi26"
+    ],
+    "claims": 72,
+    "file": "metadata/papers/GibbsExpect26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.GibbsExpect26.MeanEstimation.Chebyshev",
+      "QatlibQuantumAlgorithms.Papers.GibbsExpect26.MeanEstimation.FiniteMultilevel",
+      "QatlibQuantumAlgorithms.Papers.GibbsExpect26.TailTransform.GibbsTransport"
+    ],
+    "supplemental_results": 1,
+    "theorems": 7,
+    "title": "Quantum Algorithms for Gibbs Expectation of Non-log-concave and Heavy-tailed Distributions",
+    "year": "2026"
+  },
+  "GraphIsoBabai15": {
+    "arxiv_id": "1512.03547",
+    "authors": [
+      "László Babai"
+    ],
+    "cited_by": [],
+    "claims": 76,
+    "file": "metadata/papers/GraphIsoBabai15.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.GraphIsoBabai15.MainResults.BiregularIndependent"
+    ],
+    "supplemental_results": 2,
+    "theorems": 4,
+    "title": "Graph Isomorphism in Quasipolynomial Time",
+    "year": "2015"
+  },
+  "HamGrover03": {
+    "arxiv_id": "quant-ph/0302138",
+    "authors": [
+      "Jérémie Roland",
+      "Nicolas J. Cerf"
+    ],
+    "cited_by": [],
+    "claims": 12,
+    "file": "metadata/papers/HamGrover03.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.HamGrover03.MainResults.AnalogRotation",
+      "QatlibQuantumAlgorithms.Papers.HamGrover03.MainResults.HamiltonianDifference",
+      "QatlibQuantumAlgorithms.Papers.HamGrover03.MainResults.MainRotation",
+      "QatlibQuantumAlgorithms.Papers.HamGrover03.MainResults.OracleRepeatCount"
+    ],
+    "supplemental_results": 10,
+    "theorems": 35,
+    "title": "Quantum circuit implementation of the Hamiltonian versions of Grover's algorithm",
+    "year": "2003"
+  },
+  "HamJacobi25": {
+    "arxiv_id": "2502.15495",
+    "authors": [
+      "Marco Cirant",
+      "Alessandro Goffi"
+    ],
+    "cited_by": [
+      "ViscositySol25"
+    ],
+    "claims": 15,
+    "file": "metadata/papers/HamJacobi25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.HamJacobi25.MainResults.ConservationLawRate.SourceCorollary35",
+      "QatlibQuantumAlgorithms.Papers.HamJacobi25.MainResults.ConvergenceRate.SourceTheorem31",
+      "QatlibQuantumAlgorithms.Papers.HamJacobi25.MainResults.FokkerPlanckW11.SourceLemma42",
+      "QatlibQuantumAlgorithms.Papers.HamJacobi25.MainResults.GradientBound.SourceLemma23",
+      "QatlibQuantumAlgorithms.Papers.HamJacobi25.MainResults.GradientRate.SourceCorollary34",
+      "QatlibQuantumAlgorithms.Papers.HamJacobi25.MainResults.LogRate.SourceTheorem41",
+      "QatlibQuantumAlgorithms.Papers.HamJacobi25.MainResults.SourceModel",
+      "QatlibQuantumAlgorithms.Papers.HamJacobi25.MainResults.SuperquadraticRate.SourceTheorem51",
+      "QatlibQuantumAlgorithms.Papers.HamJacobi25.MainResults.ViscousDerivative.SourceLemma21",
+      "QatlibQuantumAlgorithms.Papers.HamJacobi25.MainResults.WeightedSecondOrder.SourceLemma43"
+    ],
+    "supplemental_results": 10,
+    "theorems": 10,
+    "title": "arxiv:2502.15495",
+    "year": "2025"
+  },
+  "HamOracle06": {
+    "arxiv_id": "quant-ph/0602032",
+    "authors": [
+      "Carlos Mochon"
+    ],
+    "cited_by": [
+      "DiscreteSim08"
+    ],
+    "claims": 13,
+    "file": "metadata/papers/HamOracle06.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.HamOracle06.MainResults.ContinuousGrover",
+      "QatlibQuantumAlgorithms.Papers.HamOracle06.MainResults.DiscreteGrover",
+      "QatlibQuantumAlgorithms.Papers.HamOracle06.MainResults.GroverODE",
+      "QatlibQuantumAlgorithms.Papers.HamOracle06.MainResults.OneBitInterrogation",
+      "QatlibQuantumAlgorithms.Papers.HamOracle06.MainResults.SymmetryReduction",
+      "QatlibQuantumAlgorithms.Papers.HamOracle06.MainResults.TwoBitInterrogation",
+      "QatlibQuantumAlgorithms.Papers.HamOracle06.MainResults.XorLowerBound"
+    ],
+    "supplemental_results": 5,
+    "theorems": 37,
+    "title": "Hamiltonian Oracles",
+    "year": "2006"
+  },
+  "HittingTimes08": {
+    "arxiv_id": "0808.0084",
+    "authors": [
+      "Frederic Magniez",
+      "Ashwin Nayak",
+      "Peter C. Richter",
+      "Miklos Santha"
+    ],
+    "cited_by": [
+      "StateConvLee10"
+    ],
+    "claims": 28,
+    "file": "metadata/papers/HittingTimes08.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.HittingTimes08.MainResults.ClassicalAnalogue",
+      "QatlibQuantumAlgorithms.Papers.HittingTimes08.MainResults.ClassicalBoundary",
+      "QatlibQuantumAlgorithms.Papers.HittingTimes08.MainResults.Comparison",
+      "QatlibQuantumAlgorithms.Papers.HittingTimes08.MainResults.Detect",
+      "QatlibQuantumAlgorithms.Papers.HittingTimes08.MainResults.Discriminant",
+      "QatlibQuantumAlgorithms.Papers.HittingTimes08.MainResults.HittingInteger",
+      "QatlibQuantumAlgorithms.Papers.HittingTimes08.MainResults.HittingSpectrum",
+      "QatlibQuantumAlgorithms.Papers.HittingTimes08.MainResults.Rotate",
+      "QatlibQuantumAlgorithms.Papers.HittingTimes08.MainResults.RotationEuclidean",
+      "QatlibQuantumAlgorithms.Papers.HittingTimes08.MainResults.SpectralBridges",
+      "QatlibQuantumAlgorithms.Papers.HittingTimes08.MainResults.Tulsi",
+      "QatlibQuantumAlgorithms.Papers.HittingTimes08.MainResults.TulsiBounds",
+      "QatlibQuantumAlgorithms.Papers.HittingTimes08.MainResults.TulsiSpectrum"
+    ],
+    "supplemental_results": 75,
+    "theorems": 137,
+    "title": "On the hitting times of quantum versus random walks",
+    "year": "2008"
+  },
+  "HybridQuery26": {
+    "arxiv_id": "2610.06803",
+    "authors": [
+      "Andris Ambainis",
+      "András Gilyén",
+      "Martins Kokainis"
+    ],
+    "cited_by": [],
+    "claims": 15,
+    "file": "metadata/papers/HybridQuery26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.HybridQuery26.QueryModel.ClassificationLowerBound",
+      "QatlibQuantumAlgorithms.Papers.HybridQuery26.QueryModel.CombinedBounds",
+      "QatlibQuantumAlgorithms.Papers.HybridQuery26.QueryModel.TranscriptPotential",
+      "QatlibQuantumAlgorithms.Papers.HybridQuery26.QueryModel.UnitaryDistance"
+    ],
+    "supplemental_results": 13,
+    "theorems": 33,
+    "title": "Tight bounds for hybrid quantum-classical query algorithms",
+    "year": "2026"
+  },
+  "KForrelation20": {
+    "arxiv_id": "2008.07003",
+    "authors": [
+      "Nikhil Bansal",
+      "Makrand Sinha"
+    ],
+    "cited_by": [],
+    "claims": 21,
+    "file": "metadata/papers/KForrelation20.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.KForrelation20.BornBaseline.ForrelationRangeKfor",
+      "QatlibQuantumAlgorithms.Papers.KForrelation20.BornBaseline.ForrelationRangeStat",
+      "QatlibQuantumAlgorithms.Papers.KForrelation20.MainResults.GaussianTools.GaussianConcentration",
+      "QatlibQuantumAlgorithms.Papers.KForrelation20.MainResults.InputDistribution",
+      "QatlibQuantumAlgorithms.Papers.KForrelation20.MainResults.UniformInputMoment"
+    ],
+    "supplemental_results": 21,
+    "theorems": 26,
+    "title": "$k$-Forrelation Optimally Separates Quantum and Classical Query Complexity",
+    "year": "2020"
+  },
+  "KikuchiMaxCut26": {
+    "arxiv_id": "2605.14994",
+    "authors": [
+      "Ainesh Bakshi",
+      "Arpon Basu",
+      "Pravesh Kothari",
+      "Anqi Li"
+    ],
+    "cited_by": [
+      "RydbergMaxCut26"
+    ],
+    "claims": 11,
+    "file": "metadata/papers/KikuchiMaxCut26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.KikuchiMaxCut26.MainResults.Definitions",
+      "QatlibQuantumAlgorithms.Papers.KikuchiMaxCut26.MainResults.Proposition22",
+      "QatlibQuantumAlgorithms.Papers.KikuchiMaxCut26.MainResults.SpectralOrder",
+      "QatlibQuantumAlgorithms.Papers.KikuchiMaxCut26.MainResults.Theorem12",
+      "QatlibQuantumAlgorithms.Papers.KikuchiMaxCut26.MainResults.Theorem31"
+    ],
+    "supplemental_results": 23,
+    "theorems": 27,
+    "title": "Sharp Bounds on the Eigenvalues of Kikuchi Graphs and Applications to Quantum Max Cut",
+    "year": "2026"
+  },
+  "KoopmanSim26": {
+    "arxiv_id": "2607.07338",
+    "authors": [
+      "Baoyang Zhang",
+      "Dong An",
+      "Zhaoyuan Meng",
+      "Yefei Yu",
+      "Xiaoxiao Xiao",
+      "Zhen Lu",
+      "Yue Yang"
+    ],
+    "cited_by": [],
+    "claims": 15,
+    "file": "metadata/papers/KoopmanSim26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.ErrorMetrics.Basic",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.ErrorMetrics.CauchyMixture",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.ErrorMetrics.CoherenceCounterexample",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.ErrorMetrics.PhaseReadout",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.LiftedDynamics.Basic",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.LiftedDynamics.ResidualDynamics",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.SpectralRep.ActualDiagonalization",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.SpectralRep.CanonicalPauliConsumer",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.SpectralRep.DiagonalizedLCHS",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.SpectralRep.GeneratorShift",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.SpectralRep.PauliRepresentation",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.SpectralRep.QuadratureNormalization",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.SpectralRep.SamplingAsymptotics",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.SpectralRep.SpectralSampling",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.SpectralRep.UniversalApproximation",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.StatePrep.LowerBoundSchedule",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.StatePrep.ObservablePreparation",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.StatePrep.Preparation",
+      "QatlibQuantumAlgorithms.Papers.KoopmanSim26.StatePrep.UnknownProbability"
+    ],
+    "supplemental_results": 7,
+    "theorems": 248,
+    "title": "Quantum simulation of real-world nonlinear dynamics via Koopman method",
+    "year": "2026"
+  },
+  "LiftAdversary20": {
+    "arxiv_id": "2012.03415",
+    "authors": [
+      "Anurag Anshu",
+      "Shalev Ben-David",
+      "Srijita Kundu"
+    ],
+    "cited_by": [],
+    "claims": 24,
+    "file": "metadata/papers/LiftAdversary20.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.LiftAdversary20.MainResults.AdversaryBounds",
+      "QatlibQuantumAlgorithms.Papers.LiftAdversary20.MainResults.CompletionCover"
+    ],
+    "supplemental_results": 21,
+    "theorems": 26,
+    "title": "On Query-to-Communication Lifting for Adversary Bounds",
+    "year": "2020"
+  },
+  "LinSolverCF26": {
+    "arxiv_id": "2604.22185",
+    "authors": [
+      "Pedro C. S. Costa",
+      "Alexander M. Dalzell",
+      "Dong An",
+      "Dominic W. Berry"
+    ],
+    "cited_by": [],
+    "claims": 31,
+    "file": "metadata/papers/LinSolverCF26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.LinSolverCF26.KernelReflect.QueryComplexity",
+      "QatlibQuantumAlgorithms.Papers.LinSolverCF26.KernelReflect.QueryRepeat",
+      "QatlibQuantumAlgorithms.Papers.LinSolverCF26.KernelReflect.SourceAugmentation",
+      "QatlibQuantumAlgorithms.Papers.LinSolverCF26.KernelReflect.SuccessBounds",
+      "QatlibQuantumAlgorithms.Papers.LinSolverCF26.KernelReflect.ThetaDecomposition"
+    ],
+    "supplemental_results": 6,
+    "theorems": 38,
+    "title": "Constant Factor Analysis of Optimal Quantum Linear Solvers in Practice",
+    "year": "2026"
+  },
+  "LocalHam06": {
+    "arxiv_id": "quant-ph/0406180",
+    "authors": [
+      "Julia Kempe",
+      "Alexei Kitaev",
+      "Oded Regev"
+    ],
+    "cited_by": [
+      "QuantumSurvey23"
+    ],
+    "claims": 15,
+    "file": "metadata/papers/LocalHam06.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.AdiabaticSimulation",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.AdiabaticTheorem",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.GadgetAlgebra",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.KitaevConstruction",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.OperatorDefs",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.PerturbCore",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.ProjectionLemma",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.QmaComplete",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.QmaCompleteness",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.QmaCompletenessEncoding",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.QmaCompletenessFullSpace",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.QmaCompletenessHermitian",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.QmaCompletenessNative",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.QmaCompletenessNormalized",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.QmaCompletenessOutput",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.QmaCompletenessPadding",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.QmaCompletenessPhysical",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.QmaCompletenessScaledSize",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.QmaCompletenessSize",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.SpectralWeyl",
+      "QatlibQuantumAlgorithms.Papers.LocalHam06.MainResults.TwoLocalGadget"
+    ],
+    "supplemental_results": 188,
+    "theorems": 213,
+    "title": "The Complexity of the Local Hamiltonian Problem",
+    "year": "2006"
+  },
+  "LocalQLBM26": {
+    "arxiv_id": "2511.13072",
+    "authors": [
+      "Antonio David Bastida Zamora",
+      "Ljubomir Budinski",
+      "Valtteri Lahtinen",
+      "Pierre Sagaut"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1103/kbx3-c35d",
+    "file": "metadata/papers/LocalQLBM26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.LocalQLBM26.MainResults.RelativeStreaming"
+    ],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Quantum lattice Boltzmann method for several time steps: A local Carleman linearization algorithm",
+    "year": "2026"
+  },
+  "LowRankSolve25": {
+    "arxiv_id": "2508.13108",
+    "authors": [
+      "Tyler Chen",
+      "Junhyung Lyle Kim",
+      "Archan Ray",
+      "Shouvanik Chakrabarti",
+      "Dylan Herman",
+      "Niraj Kumar"
+    ],
+    "cited_by": [],
+    "claims": 10,
+    "file": "metadata/papers/LowRankSolve25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.LowRankSolve25.MainResults.RowSampling",
+      "QatlibQuantumAlgorithms.Papers.LowRankSolve25.MainResults.SecondMoment",
+      "QatlibQuantumAlgorithms.Papers.LowRankSolve25.MainResults.SourceMainResults",
+      "QatlibQuantumAlgorithms.Papers.LowRankSolve25.MainResults.StatementBank"
+    ],
+    "supplemental_results": 7,
+    "theorems": 34,
+    "title": "A simple analysis of a quantum-inspired algorithm for solving low-rank linear systems",
+    "year": "2025"
+  },
+  "MatrixFunc24": {
+    "arxiv_id": "2410.13937",
+    "authors": [
+      "Santiago Cifuentes",
+      "Samson Wang",
+      "Thais L. Silva",
+      "Mario Berta",
+      "Leandro Aolita"
+    ],
+    "cited_by": [],
+    "claims": 43,
+    "file": "metadata/papers/MatrixFunc24.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.MatrixFunc24.MainResults.ClosedResults",
+      "QatlibQuantumAlgorithms.Papers.MatrixFunc24.MainResults.Polarization",
+      "QatlibQuantumAlgorithms.Papers.MatrixFunc24.MainResults.Problems.SourceProblems",
+      "QatlibQuantumAlgorithms.Papers.MatrixFunc24.MainResults.SourceModel",
+      "QatlibQuantumAlgorithms.Papers.MatrixFunc24.MainResults.SpectralApproximation"
+    ],
+    "supplemental_results": 8,
+    "theorems": 27,
+    "title": "Quantum computational complexity of matrix functions",
+    "year": "2024"
+  },
+  "MatrixScaling16": {
+    "arxiv_id": "1609.06349",
+    "authors": [
+      "Martin Idel"
+    ],
+    "cited_by": [
+      "QLSStatePrep24"
+    ],
+    "claims": 60,
+    "file": "metadata/papers/MatrixScaling16.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.MatrixScaling16.MainResults.ScalingModel"
+    ],
+    "supplemental_results": 12,
+    "theorems": 12,
+    "title": "A review of matrix scaling and Sinkhorn's normal form for matrices and positive maps",
+    "year": "2016"
+  },
+  "MethodOfLines26": {
+    "arxiv_id": "2606.03407",
+    "authors": [
+      "Yixuan Liang",
+      "Jin-Peng Liu"
+    ],
+    "cited_by": [],
+    "claims": 42,
+    "file": "metadata/papers/MethodOfLines26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.MethodOfLines26.HyperbolicBase.Source.CoonsLifting",
+      "QatlibQuantumAlgorithms.Papers.MethodOfLines26.HyperbolicBase.Source.Model",
+      "QatlibQuantumAlgorithms.Papers.MethodOfLines26.HyperbolicBase.Source.Quadrature",
+      "QatlibQuantumAlgorithms.Papers.MethodOfLines26.HyperbolicBase.Source.TotalComplexity",
+      "QatlibQuantumAlgorithms.Papers.MethodOfLines26.HyperbolicBase.Source.Uniqueness",
+      "QatlibQuantumAlgorithms.Papers.MethodOfLines26.ParabolicBase.PeriodicStencil",
+      "QatlibQuantumAlgorithms.Papers.MethodOfLines26.ParabolicBase.Source.BlockEncoding",
+      "QatlibQuantumAlgorithms.Papers.MethodOfLines26.ParabolicBase.Source.BlockEncodingApprox",
+      "QatlibQuantumAlgorithms.Papers.MethodOfLines26.ParabolicBase.Source.CoonsLifting",
+      "QatlibQuantumAlgorithms.Papers.MethodOfLines26.ParabolicBase.Source.Model",
+      "QatlibQuantumAlgorithms.Papers.MethodOfLines26.ParabolicBase.Source.Quadrature",
+      "QatlibQuantumAlgorithms.Papers.MethodOfLines26.ParabolicBase.Source.SpatialError",
+      "QatlibQuantumAlgorithms.Papers.MethodOfLines26.ParabolicBase.Source.TotalComplexity",
+      "QatlibQuantumAlgorithms.Papers.MethodOfLines26.ParabolicBase.Source.Uniqueness",
+      "QatlibQuantumAlgorithms.Papers.MethodOfLines26.ParabolicBase.Source.VectorNormalization",
+      "QatlibQuantumAlgorithms.Papers.MethodOfLines26.ParabolicBase.StencilFactorization"
+    ],
+    "supplemental_results": 5,
+    "theorems": 30,
+    "title": "Structure-Preserving Quantum Method of Lines for Evolutionary PDEs with Mixed Boundary Conditions",
+    "year": "2026"
+  },
+  "MixednessTest26": {
+    "arxiv_id": "2608.18839",
+    "authors": [
+      "Jayadev Acharya",
+      "Abhilash Dharmavarapu",
+      "Yuhan Liu",
+      "Nengkun Yu"
+    ],
+    "cited_by": [],
+    "claims": 11,
+    "file": "metadata/papers/MixednessTest26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.MixednessTest26.MainResults.FixedMeasurement.CopyComplexity",
+      "QatlibQuantumAlgorithms.Papers.MixednessTest26.MainResults.FixedMeasurement.CovarianceCount",
+      "QatlibQuantumAlgorithms.Papers.MixednessTest26.MainResults.Influence.Detectability",
+      "QatlibQuantumAlgorithms.Papers.MixednessTest26.MainResults.Krawtchouk.ComputationalEfficiency",
+      "QatlibQuantumAlgorithms.Papers.MixednessTest26.MainResults.Krawtchouk.ParityIdentity",
+      "QatlibQuantumAlgorithms.Papers.MixednessTest26.MainResults.Krawtchouk.TesterCorrectness",
+      "QatlibQuantumAlgorithms.Papers.MixednessTest26.MainResults.Krawtchouk.UnbiasedStatistic",
+      "QatlibQuantumAlgorithms.Papers.MixednessTest26.MainResults.LowerBound.Framework",
+      "QatlibQuantumAlgorithms.Papers.MixednessTest26.MainResults.LowerBound.KLBound",
+      "QatlibQuantumAlgorithms.Papers.MixednessTest26.MainResults.LowerBound.KOutcome",
+      "QatlibQuantumAlgorithms.Papers.MixednessTest26.MainResults.LowerBound.SingleQubit",
+      "QatlibQuantumAlgorithms.Papers.MixednessTest26.MainResults.Model.SourceModel",
+      "QatlibQuantumAlgorithms.Papers.MixednessTest26.MainResults.RandomizedTester.UpperBound",
+      "QatlibQuantumAlgorithms.Papers.MixednessTest26.PauliShadow.KrawtchoukTester"
+    ],
+    "supplemental_results": 10,
+    "theorems": 24,
+    "title": "Near-Optimal Mixedness Testing with Pauli Measurements",
+    "year": "2026"
+  },
+  "NegWeights06": {
+    "arxiv_id": "quant-ph/0611054",
+    "authors": [
+      "Peter Hoyer",
+      "Troy Lee",
+      "Robert Spalek"
+    ],
+    "cited_by": [
+      "QDirectProd11",
+      "StateConvLee10"
+    ],
+    "claims": 17,
+    "doi": "10.1145/1250790.1250867",
+    "file": "metadata/papers/NegWeights06.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.NegWeights06.MainResults.Automorphism",
+      "QatlibQuantumAlgorithms.Papers.NegWeights06.MainResults.Composition.Lemma16",
+      "QatlibQuantumAlgorithms.Papers.NegWeights06.MainResults.Composition.Lemma19",
+      "QatlibQuantumAlgorithms.Papers.NegWeights06.MainResults.Composition.Theorem13",
+      "QatlibQuantumAlgorithms.Papers.NegWeights06.MainResults.CompositionEigenvector",
+      "QatlibQuantumAlgorithms.Papers.NegWeights06.MainResults.Distinguishability",
+      "QatlibQuantumAlgorithms.Papers.NegWeights06.MainResults.Duality.Theorem18",
+      "QatlibQuantumAlgorithms.Papers.NegWeights06.MainResults.Examples.Theorem20",
+      "QatlibQuantumAlgorithms.Papers.NegWeights06.MainResults.Examples.Theorem21",
+      "QatlibQuantumAlgorithms.Papers.NegWeights06.MainResults.FormulaLowerBound.Theorem7",
+      "QatlibQuantumAlgorithms.Papers.NegWeights06.MainResults.NonnegativeComposition",
+      "QatlibQuantumAlgorithms.Papers.NegWeights06.MainResults.NormDuality.Theorem4",
+      "QatlibQuantumAlgorithms.Papers.NegWeights06.MainResults.PhaseOracleDensity",
+      "QatlibQuantumAlgorithms.Papers.NegWeights06.MainResults.QueryLowerBound.Theorem2",
+      "QatlibQuantumAlgorithms.Papers.NegWeights06.MainResults.StateDistinguishability.Theorem3"
+    ],
+    "supplemental_results": 2,
+    "theorems": 49,
+    "title": "Negative weights make adversaries stronger",
+    "year": "2006"
+  },
+  "NeutronDiff26": {
+    "arxiv_id": "2604.05098",
+    "authors": [
+      "Andrew M. Childs",
+      "Lincoln Johnston",
+      "Brian Kiedrowski",
+      "Mahathi Vempati",
+      "Jeffery Yu"
+    ],
+    "cited_by": [],
+    "claims": 53,
+    "file": "metadata/papers/NeutronDiff26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.NeutronDiff26.MainResults.CubeMassSpectrum",
+      "QatlibQuantumAlgorithms.Papers.NeutronDiff26.MainResults.Framework.DiscreteModel",
+      "QatlibQuantumAlgorithms.Papers.NeutronDiff26.MainResults.MassAssembly",
+      "QatlibQuantumAlgorithms.Papers.NeutronDiff26.MainResults.Multilevel.SourceInterpolation",
+      "QatlibQuantumAlgorithms.Papers.NeutronDiff26.MainResults.PreconditionerInverse"
+    ],
+    "supplemental_results": 5,
+    "theorems": 9,
+    "title": "Quantum Algorithms for Heterogeneous PDEs: The Neutron Diffusion Eigenvalue Problem",
+    "year": "2026"
+  },
+  "NoisyNonlin25": {
+    "arxiv_id": "2507.06198",
+    "authors": [
+      "Sergey Bravyi",
+      "Robert Manson-Sawko",
+      "Mykhaylo Zayats",
+      "Sergiy Zhuk"
+    ],
+    "cited_by": [
+      "CarlemanSim26",
+      "NonlinearSDE26",
+      "SPDEPricingLi26"
+    ],
+    "claims": 36,
+    "file": "metadata/papers/NoisyNonlin25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.NoisyNonlin25.MainResults.CommutatorBounds",
+      "QatlibQuantumAlgorithms.Papers.NoisyNonlin25.MainResults.CubicCommutatorCoefficients",
+      "QatlibQuantumAlgorithms.Papers.NoisyNonlin25.MainResults.Lemma1SkewAdjoint",
+      "QatlibQuantumAlgorithms.Papers.NoisyNonlin25.MainResults.Model",
+      "QatlibQuantumAlgorithms.Papers.NoisyNonlin25.MainResults.StatementBank"
+    ],
+    "supplemental_results": 0,
+    "theorems": 15,
+    "title": "Quantum simulation of a noisy classical nonlinear dynamics",
+    "year": "2025"
+  },
+  "NonIidState24": {
+    "arxiv_id": "2401.16922",
+    "authors": [
+      "Omar Fawzi",
+      "Richard Kueng",
+      "Damian Markham",
+      "Aadil Oufkir"
+    ],
+    "cited_by": [],
+    "claims": 24,
+    "doi": "10.1038/s41467-024-53765-6",
+    "file": "metadata/papers/NonIidState24.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Learning Properties of Quantum States Without the I.I.D. Assumption",
+    "year": "2024"
+  },
+  "NonlinearSDE26": {
+    "arxiv_id": "2603.12398",
+    "authors": [
+      "Xiangyu Li",
+      "Ahmet Burak Catli",
+      "Ho Kiat Lim",
+      "Matthew Pocrnic",
+      "Dong An",
+      "Jin-Peng Liu",
+      "Nathan Wiebe"
+    ],
+    "cited_by": [
+      "MethodOfLines26",
+      "SPDEPricingLi26"
+    ],
+    "claims": 56,
+    "file": "metadata/papers/NonlinearSDE26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.NonlinearSDE26.CarlemanTail.LiftNorm",
+      "QatlibQuantumAlgorithms.Papers.NonlinearSDE26.CarlemanTail.ResidualSup",
+      "QatlibQuantumAlgorithms.Papers.NonlinearSDE26.StochSimulation.DysonOrder",
+      "QatlibQuantumAlgorithms.Papers.NonlinearSDE26.StochSimulation.OrderedProducts",
+      "QatlibQuantumAlgorithms.Papers.NonlinearSDE26.StochSimulation.PathwiseEnergy",
+      "QatlibQuantumAlgorithms.Papers.NonlinearSDE26.StochSimulation.PathwiseLchs"
+    ],
+    "supplemental_results": 9,
+    "theorems": 19,
+    "title": "Efficient Quantum Simulation for Nonlinear Stochastic Differential Equations",
+    "year": "2026"
+  },
+  "NonrevMarkov25": {
+    "arxiv_id": "2501.05868",
+    "authors": [
+      "Baptiste Claudon",
+      "Jean-Philip Piquemal",
+      "Pierre Monmarché"
+    ],
+    "cited_by": [],
+    "claims": 69,
+    "file": "metadata/papers/NonrevMarkov25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.NonrevMarkov25.ChebyshevMin",
+      "QatlibQuantumAlgorithms.Papers.NonrevMarkov25.ChebyshevScale",
+      "QatlibQuantumAlgorithms.Papers.NonrevMarkov25.CurvedKernel",
+      "QatlibQuantumAlgorithms.Papers.NonrevMarkov25.EndpointFilter",
+      "QatlibQuantumAlgorithms.Papers.NonrevMarkov25.FlatSpectrum",
+      "QatlibQuantumAlgorithms.Papers.NonrevMarkov25.GeometricWalk.GeometricReversal",
+      "QatlibQuantumAlgorithms.Papers.NonrevMarkov25.GroupSpectrum",
+      "QatlibQuantumAlgorithms.Papers.NonrevMarkov25.HermitianEncode",
+      "QatlibQuantumAlgorithms.Papers.NonrevMarkov25.QubitizedPower",
+      "QatlibQuantumAlgorithms.Papers.NonrevMarkov25.SzegedyFrame",
+      "QatlibQuantumAlgorithms.Papers.NonrevMarkov25.SzegedyFrame.CurvedWalkSpectrum"
+    ],
+    "supplemental_results": 8,
+    "theorems": 54,
+    "title": "Quantum Speedup for Nonreversible Markov Chains",
+    "year": "2025"
+  },
+  "NormalHSP03": {
+    "authors": [
+      "Sean Hallgren",
+      "Alexander Russell",
+      "Amnon Ta-Shma"
+    ],
+    "cited_by": [],
+    "claims": 10,
+    "doi": "10.1137/S009753970139450X",
+    "file": "metadata/papers/NormalHSP03.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.NormalHSP03.KernelSampling"
+    ],
+    "supplemental_results": 2,
+    "theorems": 16,
+    "title": "The Hidden Subgroup Problem and Quantum Computation Using Group Representations",
+    "year": "2003"
+  },
+  "NumTheory12": {
+    "arxiv_id": "1206.6126",
+    "authors": [
+      "Wim van Dam",
+      "Yoshitaka Sasaki"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/NumTheory12.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.NumTheory12.MainResults.SourceLemma1Probability",
+      "QatlibQuantumAlgorithms.Papers.NumTheory12.MainResults.SourceLemma2CharacterOrthogonality",
+      "QatlibQuantumAlgorithms.Papers.NumTheory12.MainResults.SourceTheorem1Miller"
+    ],
+    "supplemental_results": 0,
+    "theorems": 13,
+    "title": "Quantum algorithms for problems in number theory, algebraic geometry, and group theory",
+    "year": "2012"
+  },
+  "OpenProblems21": {
+    "arxiv_id": "2109.06917",
+    "authors": [
+      "Scott Aaronson"
+    ],
+    "cited_by": [
+      "CollisionLB26",
+      "QuantumSurvey23"
+    ],
+    "claims": 21,
+    "file": "metadata/papers/OpenProblems21.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.OpenProblems21.MainResults.OracleModels",
+      "QatlibQuantumAlgorithms.Papers.OpenProblems21.MainResults.QueryModelSeparation",
+      "QatlibQuantumAlgorithms.Papers.OpenProblems21.MainResults.SimonGarbage"
+    ],
+    "supplemental_results": 3,
+    "theorems": 35,
+    "title": "Open Problems Related to Quantum Query Complexity",
+    "year": "2021"
+  },
+  "OrderedSearch25": {
+    "arxiv_id": "2503.21090",
+    "authors": [
+      "Joseph Carolan",
+      "Andrew M. Childs",
+      "Matt Kovacs-Deak",
+      "Luke Schaeffer"
+    ],
+    "cited_by": [
+      "CollisionLB26"
+    ],
+    "claims": 26,
+    "file": "metadata/papers/OrderedSearch25.json",
+    "modules": [
+      "Qatlib.Papers.OrderedSearch25.MainResults.ReadoutBasis",
+      "QatlibQuantumAlgorithms.Papers.OrderedSearch25.MainResults.BSSInitialization",
+      "QatlibQuantumAlgorithms.Papers.OrderedSearch25.MainResults.CyclicTrace",
+      "QatlibQuantumAlgorithms.Papers.OrderedSearch25.MainResults.Prop23BlockSwap",
+      "QatlibQuantumAlgorithms.Papers.OrderedSearch25.MainResults.Prop25Recurrence",
+      "QatlibQuantumAlgorithms.Papers.OrderedSearch25.MainResults.SourceLemma12RankOne",
+      "QatlibQuantumAlgorithms.Papers.OrderedSearch25.MainResults.SourceLemma29Initial",
+      "QatlibQuantumAlgorithms.Papers.OrderedSearch25.MainResults.SourceProp22BlockDiagonal",
+      "QatlibQuantumAlgorithms.Papers.OrderedSearch25.MainResults.SymmetryDeltaConjugation"
+    ],
+    "supplemental_results": 47,
+    "theorems": 74,
+    "title": "Translation-Invariant Quantum Algorithms for Ordered Search are Optimal",
+    "year": "2025"
+  },
+  "ParabolicPDE24": {
+    "arxiv_id": "2407.01913",
+    "authors": [
+      "Shi Jin",
+      "Nana Liu"
+    ],
+    "cited_by": [
+      "Schrodinger25",
+      "ViscositySol25"
+    ],
+    "claims": 37,
+    "file": "metadata/papers/ParabolicPDE24.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.ParabolicPDE24.DiffusionDefs",
+      "QatlibQuantumAlgorithms.Papers.ParabolicPDE24.FourierModel.FiberGenerator",
+      "QatlibQuantumAlgorithms.Papers.ParabolicPDE24.FourierModel.FourierSystem",
+      "QatlibQuantumAlgorithms.Papers.ParabolicPDE24.FourierModel.StarEnergy",
+      "QatlibQuantumAlgorithms.Papers.ParabolicPDE24.HeatLimit.Band",
+      "QatlibQuantumAlgorithms.Papers.ParabolicPDE24.HeatLimit.ModeState",
+      "QatlibQuantumAlgorithms.Papers.ParabolicPDE24.MainResults.ConditionalBudget",
+      "QatlibQuantumAlgorithms.Papers.ParabolicPDE24.MainResults.InitialLayer",
+      "QatlibQuantumAlgorithms.Papers.ParabolicPDE24.MainResults.Normalization",
+      "QatlibQuantumAlgorithms.Papers.ParabolicPDE24.Resources",
+      "QatlibQuantumAlgorithms.Papers.ParabolicPDE24.Resources.StarModel",
+      "QatlibQuantumAlgorithms.Papers.ParabolicPDE24.Simulation"
+    ],
+    "supplemental_results": 4,
+    "theorems": 52,
+    "title": "Analog quantum simulation of parabolic partial differential equations using Jaynes-Cummings-like models",
+    "year": "2024"
+  },
+  "ParityLimit98": {
+    "arxiv_id": "quant-ph/9802045",
+    "authors": [
+      "Edward Farhi",
+      "Jeffrey Goldstone",
+      "Sam Gutmann",
+      "Michael Sipser"
+    ],
+    "cited_by": [],
+    "claims": 7,
+    "doi": "10.1103/physrevlett.81.5442",
+    "file": "metadata/papers/ParityLimit98.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.ParityLimit98.MainResults.IteratedFunction.ActualLowerBound",
+      "QatlibQuantumAlgorithms.Papers.ParityLimit98.MainResults.IteratedFunction.ActualSubstitution",
+      "QatlibQuantumAlgorithms.Papers.ParityLimit98.MainResults.IteratedFunction.HardIteration",
+      "QatlibQuantumAlgorithms.Papers.ParityLimit98.MainResults.IteratedFunction.ParityIterateReduction",
+      "QatlibQuantumAlgorithms.Papers.ParityLimit98.MainResults.LowerBound.ActualBalance",
+      "QatlibQuantumAlgorithms.Papers.ParityLimit98.MainResults.LowerBound.ClassicalComparator",
+      "QatlibQuantumAlgorithms.Papers.ParityLimit98.MainResults.LowerBound.OracleDefs",
+      "QatlibQuantumAlgorithms.Papers.ParityLimit98.MainResults.LowerBound.ParityBalance",
+      "QatlibQuantumAlgorithms.Papers.ParityLimit98.MainResults.LowerBound.ParityRelaxedSuccess",
+      "QatlibQuantumAlgorithms.Papers.ParityLimit98.MainResults.LowerBound.PhysicalReadout",
+      "QatlibQuantumAlgorithms.Papers.ParityLimit98.MainResults.LowerBound.ProjectorBalance",
+      "QatlibQuantumAlgorithms.Papers.ParityLimit98.MainResults.OptimalAlgorithm"
+    ],
+    "supplemental_results": 6,
+    "theorems": 75,
+    "title": "A Limit on the Speed of Quantum Computation in Determining Parity",
+    "year": "1998"
+  },
+  "PathCycle26": {
+    "arxiv_id": "2605.09017",
+    "authors": [
+      "Arjan Cornelissen",
+      "Amin Shiraz Gilani",
+      "Subhasree Patro"
+    ],
+    "cited_by": [],
+    "claims": 38,
+    "file": "metadata/papers/PathCycle26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.PathCycle26.MainResults.PathContainment",
+      "QatlibQuantumAlgorithms.Papers.PathCycle26.MainResults.PathRecurrence",
+      "QatlibQuantumAlgorithms.Papers.PathCycle26.MainResults.RootedCycleReduction"
+    ],
+    "supplemental_results": 17,
+    "theorems": 55,
+    "title": "Quantum algorithms for path and cycle containment problems",
+    "year": "2026"
+  },
+  "PauliPrecond26": {
+    "arxiv_id": "2606.01733",
+    "authors": [
+      "Hantao Nie",
+      "Zhijian Lai",
+      "Dong An"
+    ],
+    "cited_by": [],
+    "claims": 24,
+    "file": "metadata/papers/PauliPrecond26.json",
+    "modules": [
+      "Qatlib.Papers.PauliPrecond26.DirectEncoding.SourceDirectEncoding",
+      "QatlibQuantumAlgorithms.Papers.PauliPrecond26.DirectEncoding.SineSignal",
+      "QatlibQuantumAlgorithms.Papers.PauliPrecond26.EncodingObstr.SourceObstruction",
+      "QatlibQuantumAlgorithms.Papers.PauliPrecond26.PauliMerge.SourcePauliMerge"
+    ],
+    "supplemental_results": 27,
+    "theorems": 55,
+    "title": "Pauli-structured preconditioning for quantum linear system solvers",
+    "year": "2026"
+  },
+  "PrecondQLS20": {
+    "arxiv_id": "2008.13295",
+    "authors": [
+      "Yu Tong",
+      "Dong An",
+      "Nathan Wiebe",
+      "Lin Lin"
+    ],
+    "cited_by": [
+      "PauliPrecond26",
+      "QLSStatePrep24",
+      "QuantumSurvey23",
+      "TimeMarch22"
+    ],
+    "claims": 35,
+    "file": "metadata/papers/PrecondQLS20.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.PrecondQLS20.MainResults.FastInversion.SourceFastInversion",
+      "QatlibQuantumAlgorithms.Papers.PrecondQLS20.MainResults.Foundation.PrecondModel",
+      "QatlibQuantumAlgorithms.Papers.PrecondQLS20.MainResults.InverseAssembly",
+      "QatlibQuantumAlgorithms.Papers.PrecondQLS20.MainResults.Lemma11.SourceLemma11",
+      "QatlibQuantumAlgorithms.Papers.PrecondQLS20.MainResults.ResolventEstimates",
+      "QatlibQuantumAlgorithms.Papers.PrecondQLS20.MainResults.SolutionReadout"
+    ],
+    "supplemental_results": 29,
+    "theorems": 42,
+    "title": "Fast inversion, preconditioned quantum linear system solvers, and fast evaluation of matrix functions",
+    "year": "2020"
+  },
+  "ProbStructure26": {
+    "arxiv_id": "2609.40105",
+    "authors": [
+      "Qifan Jiang",
+      "Xiao-Ming Zhang",
+      "Debin Xiang",
+      "Xiao Yuan",
+      "Liqiang Lu",
+      "Jianwei Yin"
+    ],
+    "cited_by": [],
+    "claims": 55,
+    "file": "metadata/papers/ProbStructure26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.ProbStructure26.StatePrep.Combinatorics",
+      "QatlibQuantumAlgorithms.Papers.ProbStructure26.StatePrep.DemandAssignment",
+      "QatlibQuantumAlgorithms.Papers.ProbStructure26.StatePrep.Dicke",
+      "QatlibQuantumAlgorithms.Papers.ProbStructure26.StatePrep.DickeIsolation",
+      "QatlibQuantumAlgorithms.Papers.ProbStructure26.StatePrep.LocalUpdate",
+      "QatlibQuantumAlgorithms.Papers.ProbStructure26.StatePrep.RecursiveAmplitudes",
+      "QatlibQuantumAlgorithms.Papers.ProbStructure26.StatePrep.ResourceLedger",
+      "QatlibQuantumAlgorithms.Papers.ProbStructure26.StatePrep.SplitMassChain"
+    ],
+    "supplemental_results": 2,
+    "theorems": 86,
+    "title": "Harnessing problem structure for end-to-end quantum speed-ups",
+    "year": "2026"
+  },
+  "QAlgorithms97": {
+    "arxiv_id": "quant-ph/9708016",
+    "authors": [
+      "Richard Cleve",
+      "Artur Ekert",
+      "Chiara Macchiavello",
+      "Michele Mosca"
+    ],
+    "cited_by": [
+      "ParityLimit98",
+      "QuantumSurvey23",
+      "StateConvLee10"
+    ],
+    "claims": 14,
+    "doi": "10.1098/rspa.1998.0164",
+    "file": "metadata/papers/QAlgorithms97.json",
+    "modules": [
+      "Qatlib.Papers.QAlgorithms97.MainResults.BernsteinVazirani",
+      "Qatlib.Papers.QAlgorithms97.MainResults.InterferencePattern",
+      "Qatlib.Papers.QAlgorithms97.MainResults.PhaseEstimation.ActualDyadicReadout",
+      "Qatlib.Papers.QAlgorithms97.MainResults.PhaseEstimation.ActualReadout",
+      "Qatlib.Papers.QAlgorithms97.MainResults.PhaseEstimation.ActualWindowMass",
+      "Qatlib.Papers.QAlgorithms97.MainResults.PhaseEstimation.PhaseEstimationSuccess",
+      "Qatlib.Papers.QAlgorithms97.MainResults.PhaseEstimation.PoweredProgram",
+      "QatlibQuantumAlgorithms.Papers.QAlgorithms97.DJSlice",
+      "QatlibQuantumAlgorithms.Papers.QAlgorithms97.MainResults.AffineCoefficients",
+      "QatlibQuantumAlgorithms.Papers.QAlgorithms97.MainResults.CircuitExport",
+      "QatlibQuantumAlgorithms.Papers.QAlgorithms97.MainResults.CompiledOracle.DJArtifact",
+      "QatlibQuantumAlgorithms.Papers.QAlgorithms97.MainResults.Deutsch",
+      "QatlibQuantumAlgorithms.Papers.QAlgorithms97.MainResults.DeutschJozsa",
+      "QatlibQuantumAlgorithms.Papers.QAlgorithms97.MainResults.OrderFinding",
+      "QatlibQuantumAlgorithms.Papers.QAlgorithms97.MainResults.ParityPromise",
+      "QatlibQuantumAlgorithms.Papers.QAlgorithms97.MainResults.ParityPromise.ParityActualRun",
+      "QatlibQuantumAlgorithms.Papers.QAlgorithms97.MainResults.PhaseEstimation.AmplifiedPrecision",
+      "QatlibQuantumAlgorithms.Papers.QAlgorithms97.MainResults.PhaseEstimation.Audit",
+      "QatlibQuantumAlgorithms.Papers.QAlgorithms97.MainResults.PhaseEstimation.PhaseEstimationCost",
+      "QatlibQuantumAlgorithms.Papers.QAlgorithms97.MainResults.RsaCracking",
+      "QatlibQuantumAlgorithms.Papers.QAlgorithms97.MainResults.RsaCracking.RsaComputedDecrypt"
+    ],
+    "supplemental_results": 24,
+    "theorems": 171,
+    "title": "Quantum Algorithms Revisited",
+    "year": "1997"
+  },
+  "QDMDXue23": {
+    "authors": [
+      "Cheng Xue",
+      "Zhao-Yun Chen",
+      "Tai-Ping Sun",
+      "Xiao-Fan Xu",
+      "Si-Ming Chen",
+      "Huan-Yu Liu",
+      "Xi-Ning Zhuang",
+      "Yu-Chun Wu",
+      "Guo-Ping Guo"
+    ],
+    "cited_by": [],
+    "claims": 20,
+    "doi": "10.34133/icomputing.0045",
+    "file": "metadata/papers/QDMDXue23.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QDMDXue23.MainResults.EigenvaluePerturbation",
+      "QatlibQuantumAlgorithms.Papers.QDMDXue23.MainResults.ModeFidelity"
+    ],
+    "supplemental_results": 0,
+    "theorems": 9,
+    "title": "Quantum Dynamic Mode Decomposition Algorithm for High-Dimensional Time Series Analysis",
+    "year": "2023"
+  },
+  "QDirectProd11": {
+    "arxiv_id": "1104.4468",
+    "authors": [
+      "Troy Lee",
+      "Jérémie Roland"
+    ],
+    "cited_by": [
+      "StateConvLee10"
+    ],
+    "claims": 21,
+    "file": "metadata/papers/QDirectProd11.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QDirectProd11.MainResults.Classical.ProductCorollary",
+      "QatlibQuantumAlgorithms.Papers.QDirectProd11.MainResults.Classical.ProductMoment",
+      "QatlibQuantumAlgorithms.Papers.QDirectProd11.MainResults.Model.PaperModel"
+    ],
+    "supplemental_results": 4,
+    "theorems": 13,
+    "title": "A strong direct product theorem for quantum query complexity",
+    "year": "2011"
+  },
+  "QFVMChen22": {
+    "arxiv_id": "2102.03557",
+    "authors": [
+      "Zhao-Yun Chen",
+      "Cheng Xue",
+      "Si-Ming Chen",
+      "Bing-Han Lu",
+      "Yu-Chun Wu",
+      "Ju-Chun Ding",
+      "Sheng-Hong Huang",
+      "Guo-Ping Guo"
+    ],
+    "cited_by": [
+      "QuantumSurvey23"
+    ],
+    "claims": 13,
+    "doi": "10.1007/s11128-022-03478-w",
+    "file": "metadata/papers/QFVMChen22.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.QramStorage.ResidualMemory",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.AdaptiveScaleReadout",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.AmplifiedSolver",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.BinClock",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.BinHistoryUncompute",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.BinPhysicalReadout",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.BinProgramReadout",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.BinReciprocal",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.BinSpectralReadout",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.BinSpectralReference",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.BinStage",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.BinSuccessAmplitude",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.BlockEncodingBridge",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.BlockJacobi",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.ChebyshevSolve",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.CoherentSolver",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.EncodedWriteback",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.EstimatedPhysicalTomography",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.Linearization",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.MagnitudeFlag",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.MagnitudeThreshold",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.PhysicalBasisReadout",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.PhysicalTomography",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.ReciprocalReadout",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.SolutionScale",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.SolverTomography",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.SparseCorrection",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.SparseEncoding",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.StencilPhaseTape",
+      "QatlibQuantumAlgorithms.Papers.QFVMChen22.TimeStep.StencilSpectrum"
+    ],
+    "supplemental_results": 49,
+    "theorems": 185,
+    "title": "Quantum Approach to Accelerate Finite Volume Method on Steady Computational Fluid Dynamics Problems",
+    "year": "2022"
+  },
+  "QGeomMethods10": {
+    "authors": [
+      "Marco Lanzagorta",
+      "Jeffrey Uhlmann"
+    ],
+    "cited_by": [],
+    "claims": 9,
+    "doi": "10.1017/S0960129510000411",
+    "file": "metadata/papers/QGeomMethods10.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QGeomMethods10.HullOutput.Pruning",
+      "QatlibQuantumAlgorithms.Papers.QGeomMethods10.SearchCost.Enumeration"
+    ],
+    "supplemental_results": 3,
+    "theorems": 6,
+    "title": "Quantum algorithmic methods for computational geometry",
+    "year": "2010"
+  },
+  "QHamXue25": {
+    "arxiv_id": "2411.06759",
+    "authors": [
+      "Cheng Xue",
+      "Xiao-Fan Xu",
+      "Xi-Ning Zhuang",
+      "Tai-Ping Sun",
+      "Yun-Jie Wang",
+      "Ming-Yang Tan",
+      "Chuang-Chao Ye",
+      "Huan-Yu Liu",
+      "Yu-Chun Wu",
+      "Zhao-Yun Chen",
+      "Guo-Ping Guo"
+    ],
+    "cited_by": [],
+    "claims": 28,
+    "doi": "10.1007/s11433-024-2584-2",
+    "file": "metadata/papers/QHamXue25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QHamXue25.MainResults.GeometricTail",
+      "QatlibQuantumAlgorithms.Papers.QHamXue25.MainResults.LiftDimension",
+      "QatlibQuantumAlgorithms.Papers.QHamXue25.MainResults.Postselection",
+      "QatlibQuantumAlgorithms.Papers.QHamXue25.MainResults.QuadraticReadout",
+      "QatlibQuantumAlgorithms.Papers.QHamXue25.MainResults.ResidualConvolution",
+      "QatlibQuantumAlgorithms.Papers.QHamXue25.MainResults.RowSupport",
+      "QatlibQuantumAlgorithms.Papers.QHamXue25.NSDualLift.Linearization"
+    ],
+    "supplemental_results": 4,
+    "theorems": 24,
+    "title": "Quantum homotopy analysis method with quantum-compatible linearization for nonlinear partial differential equations",
+    "year": "2025"
+  },
+  "QInspired25": {
+    "arxiv_id": "2402.15686",
+    "authors": [
+      "Nikhil S. Mande",
+      "Changpeng Shao"
+    ],
+    "cited_by": [],
+    "claims": 14,
+    "file": "metadata/papers/QInspired25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QInspired25.MainResults.Algebra.WalshHadamard",
+      "QatlibQuantumAlgorithms.Papers.QInspired25.MainResults.Combination.HierarchicalCost",
+      "QatlibQuantumAlgorithms.Papers.QInspired25.MainResults.CommutingHadamards",
+      "QatlibQuantumAlgorithms.Papers.QInspired25.MainResults.Model.Basic",
+      "QatlibQuantumAlgorithms.Papers.QInspired25.MainResults.Quantum.CommunicationProtocols",
+      "QatlibQuantumAlgorithms.Papers.QInspired25.MainResults.Quantum.QueryLowerBounds",
+      "QatlibQuantumAlgorithms.Papers.QInspired25.MainResults.Reductions.DenseSampling",
+      "QatlibQuantumAlgorithms.Papers.QInspired25.MainResults.Reductions.HamiltonianSimulation",
+      "QatlibQuantumAlgorithms.Papers.QInspired25.MainResults.Reductions.PrincipalComponent",
+      "QatlibQuantumAlgorithms.Papers.QInspired25.MainResults.Reductions.RowSparse",
+      "QatlibQuantumAlgorithms.Papers.QInspired25.MainResults.Reductions.SupervisedClustering",
+      "QatlibQuantumAlgorithms.Papers.QInspired25.MainResults.Simulation.CoordinatorSimulation"
+    ],
+    "supplemental_results": 106,
+    "theorems": 140,
+    "title": "Lower bounds for quantum-inspired classical algorithms via communication complexity",
+    "year": "2025"
+  },
+  "QLSStatePrep24": {
+    "arxiv_id": "2410.18178",
+    "authors": [
+      "Guang Hao Low",
+      "Yuan Su"
+    ],
+    "cited_by": [
+      "DissipDESolve25",
+      "QLinearSolver24"
+    ],
+    "claims": 58,
+    "file": "metadata/papers/QLSStatePrep24.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QLSStatePrep24.Amplification.SourceAmplificationTheorems",
+      "QatlibQuantumAlgorithms.Papers.QLSStatePrep24.Amplification.SourceDefinitions",
+      "QatlibQuantumAlgorithms.Papers.QLSStatePrep24.Amplification.SourceDirichletKernel",
+      "QatlibQuantumAlgorithms.Papers.QLSStatePrep24.Amplification.SourceProjectorAlgebras",
+      "QatlibQuantumAlgorithms.Papers.QLSStatePrep24.PrepLowerBound.SourceMainResults",
+      "QatlibQuantumAlgorithms.Papers.QLSStatePrep24.SpectralLeak.BandModels",
+      "QatlibQuantumAlgorithms.Papers.QLSStatePrep24.SpectralLeak.FiveSuccessProbabilitiesLows",
+      "QatlibQuantumAlgorithms.Papers.QLSStatePrep24.SpectralLeak.FiveSuccessProbabilitiesStat",
+      "QatlibQuantumAlgorithms.Papers.QLSStatePrep24.SpectralLeak.SourceLeakage",
+      "QatlibQuantumAlgorithms.Papers.QLSStatePrep24.SpectralLeak.ThresholdSumStabilityLows",
+      "QatlibQuantumAlgorithms.Papers.QLSStatePrep24.SpectralLeak.ThresholdSumStabilityStat",
+      "QatlibQuantumAlgorithms.Papers.QLSStatePrep24.SpectralLeak.WeightedSpectralLeakageLows",
+      "QatlibQuantumAlgorithms.Papers.QLSStatePrep24.SpectralLeak.WeightedSpectralLeakageStat",
+      "QatlibQuantumAlgorithms.Papers.QLSStatePrep24.WalkQSVT.CyclicQubitizationBlock"
+    ],
+    "supplemental_results": 1,
+    "theorems": 51,
+    "title": "Quantum linear system algorithm with optimal queries to initial state preparation",
+    "year": "2024"
+  },
+  "QLSVerify20": {
+    "arxiv_id": "2007.15698",
+    "authors": [
+      "Rolando D. Somma",
+      "Yigit Subasi"
+    ],
+    "cited_by": [
+      "QLSStatePrep24"
+    ],
+    "claims": 9,
+    "file": "metadata/papers/QLSVerify20.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QLSVerify20.MainResults.QsvModel"
+    ],
+    "supplemental_results": 7,
+    "theorems": 13,
+    "title": "Complexity of quantum state verification in the quantum linear systems problem",
+    "year": "2020"
+  },
+  "QLinearSolver18": {
+    "arxiv_id": "1805.10549",
+    "authors": [
+      "Yigit Subasi",
+      "Rolando D. Somma",
+      "Davide Orsucci"
+    ],
+    "cited_by": [
+      "AdiabaticQLS23",
+      "PrecondQLS20",
+      "QLSStatePrep24",
+      "QLSVerify20",
+      "QLinearSolver24",
+      "QuantumSurvey23",
+      "TimeMarch22"
+    ],
+    "claims": 4,
+    "file": "metadata/papers/QLinearSolver18.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QLinearSolver18.MainResults.GateComplexity.TaylorGateComplexity",
+      "QatlibQuantumAlgorithms.Papers.QLinearSolver18.MainResults.Readout.PseudoinverseReadout",
+      "QatlibQuantumAlgorithms.Papers.QLinearSolver18.MainResults.SpectralGap.AmplifiedGapTime",
+      "QatlibQuantumAlgorithms.Papers.QLinearSolver18.MainResults.SpectralGap.GroundStateTime"
+    ],
+    "supplemental_results": 2,
+    "theorems": 25,
+    "title": "Quantum algorithms for systems of linear equations inspired by adiabatic quantum computing",
+    "year": "2018"
+  },
+  "QLinearSolver24": {
+    "arxiv_id": "2406.12086",
+    "authors": [
+      "Alexander M. Dalzell"
+    ],
+    "cited_by": [
+      "CarlemanSim26",
+      "DissipDESolve25",
+      "EndToEndLB26",
+      "FastFwdDissip24",
+      "QLSStatePrep24",
+      "QuantumSurvey23"
+    ],
+    "claims": 39,
+    "file": "metadata/papers/QLinearSolver24.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QLinearSolver24.MainResults.Definitions",
+      "QatlibQuantumAlgorithms.Papers.QLinearSolver24.MainResults.FilterPolynomials",
+      "QatlibQuantumAlgorithms.Papers.QLinearSolver24.MainResults.KernelProjection",
+      "QatlibQuantumAlgorithms.Papers.QLinearSolver24.MainResults.NormEstimation",
+      "QatlibQuantumAlgorithms.Papers.QLinearSolver24.MainResults.NormLowerBound",
+      "QatlibQuantumAlgorithms.Papers.QLinearSolver24.MainResults.QueryDegree",
+      "QatlibQuantumAlgorithms.Papers.QLinearSolver24.MainResults.RandomSolver",
+      "QatlibQuantumAlgorithms.Papers.QLinearSolver24.MainResults.TheoremOneCorollaryOne"
+    ],
+    "supplemental_results": 10,
+    "theorems": 32,
+    "title": "A shortcut to an optimal quantum linear system solver",
+    "year": "2024"
+  },
+  "QLinearSys15": {
+    "arxiv_id": "1501.00008",
+    "authors": [
+      "Aram W. Harrow"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/QLinearSys15.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QLinearSys15.MainResults.LinearSystemSample.FiniteGateBridge",
+      "QatlibQuantumAlgorithms.Papers.QLinearSys15.MainResults.LinearSystemSample.SourceVocabulary",
+      "QatlibQuantumAlgorithms.Papers.QLinearSys15.MainResults.MainRuntime.SinEnvelopeBridge",
+      "QatlibQuantumAlgorithms.Papers.QLinearSys15.MainResults.MainRuntime.SourceVocabulary"
+    ],
+    "supplemental_results": 8,
+    "theorems": 49,
+    "title": "Review of Quantum Algorithms for Systems of Linear Equations",
+    "year": "2015"
+  },
+  "QLowerBound00": {
+    "arxiv_id": "quant-ph/0002066",
+    "authors": [
+      "Andris Ambainis"
+    ],
+    "cited_by": [
+      "CertQuery09",
+      "QDirectProd11",
+      "QuantumAlgs08",
+      "StateConvLee10",
+      "SymmetryAdv10"
+    ],
+    "claims": 11,
+    "file": "metadata/papers/QLowerBound00.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QLowerBound00.CoherentLabel",
+      "QatlibQuantumAlgorithms.Papers.QLowerBound00.MainResults.AdversaryCore",
+      "QatlibQuantumAlgorithms.Papers.QLowerBound00.MainResults.Lemma1",
+      "QatlibQuantumAlgorithms.Papers.QLowerBound00.MainResults.Model.AdversaryD",
+      "QatlibQuantumAlgorithms.Papers.QLowerBound00.MainResults.Model.ValueOracle",
+      "QatlibQuantumAlgorithms.Papers.QLowerBound00.MainResults.Theorem2",
+      "QatlibQuantumAlgorithms.Papers.QLowerBound00.MainResults.Theorem4",
+      "QatlibQuantumAlgorithms.Papers.QLowerBound00.MainResults.Theorem6",
+      "QatlibQuantumAlgorithms.Papers.QLowerBound00.MainResults.Theorem7"
+    ],
+    "supplemental_results": 7,
+    "theorems": 75,
+    "title": "Quantum lower bounds by quantum arguments",
+    "year": "2000"
+  },
+  "QMA2Sep26": {
+    "arxiv_id": "2609.02865",
+    "authors": [
+      "John Bostanci",
+      "Sabee Grewal",
+      "Jonas Haferkamp",
+      "Andrew Huang",
+      "Yeongwoo Hwang",
+      "Anand Natarajan",
+      "Chinmay Nirkhe"
+    ],
+    "cited_by": [],
+    "claims": 11,
+    "file": "metadata/papers/QMA2Sep26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QMA2Sep26.MainResults.ProductValue.SourceProductValue",
+      "QatlibQuantumAlgorithms.Papers.QMA2Sep26.MainResults.SourceClasses",
+      "QatlibQuantumAlgorithms.Papers.QMA2Sep26.MainResults.SourceModel"
+    ],
+    "supplemental_results": 4,
+    "theorems": 8,
+    "title": "A quantum oracle separation between QMA(2) and QMA",
+    "year": "2026"
+  },
+  "QMAAmplify09": {
+    "arxiv_id": "0904.1549",
+    "authors": [
+      "Daniel Nagaj",
+      "Pawel Wocjan",
+      "Yong Zhang"
+    ],
+    "cited_by": [
+      "QLinearSolver24",
+      "QMAExpGap16",
+      "QuantumSurvey23",
+      "StateConvLee10"
+    ],
+    "claims": 8,
+    "file": "metadata/papers/QMAAmplify09.json",
+    "modules": [
+      "Qatlib.Papers.QMAAmplify09.MainResults.Defs",
+      "Qatlib.Papers.QMAAmplify09.MainResults.FastAmplification",
+      "Qatlib.Papers.QMAAmplify09.MainResults.MedianLemma",
+      "QatlibQuantumAlgorithms.Papers.QMAAmplify09.MainResults.ExactAmplification",
+      "QatlibQuantumAlgorithms.Papers.QMAAmplify09.MainResults.FilterWitness",
+      "QatlibQuantumAlgorithms.Papers.QMAAmplify09.MainResults.GapBudget",
+      "QatlibQuantumAlgorithms.Papers.QMAAmplify09.MainResults.ReverseFilter",
+      "QatlibQuantumAlgorithms.Papers.QMAAmplify09.MainResults.TwoProjectorRotation"
+    ],
+    "supplemental_results": 10,
+    "theorems": 65,
+    "title": "Fast Amplification of QMA",
+    "year": "2009"
+  },
+  "QMAExpGap16": {
+    "arxiv_id": "1601.01975",
+    "authors": [
+      "Bill Fefferman",
+      "Cedric Lin"
+    ],
+    "cited_by": [],
+    "claims": 16,
+    "file": "metadata/papers/QMAExpGap16.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QMAExpGap16.MainResults.AmplifyRefute",
+      "QatlibQuantumAlgorithms.Papers.QMAExpGap16.MainResults.DecoderRefute",
+      "QatlibQuantumAlgorithms.Papers.QMAExpGap16.MainResults.SourceModel"
+    ],
+    "supplemental_results": 16,
+    "theorems": 16,
+    "title": "Quantum Merlin Arthur with Exponentially Small Gap",
+    "year": "2016"
+  },
+  "QMAPerfect26": {
+    "arxiv_id": "2609.13032",
+    "authors": [
+      "Sabee Grewal",
+      "Dorian Rudolph"
+    ],
+    "cited_by": [],
+    "claims": 13,
+    "file": "metadata/papers/QMAPerfect26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QMAPerfect26.MainResults.SourceClassResults",
+      "QatlibQuantumAlgorithms.Papers.QMAPerfect26.MainResults.SourceCorollary32",
+      "QatlibQuantumAlgorithms.Papers.QMAPerfect26.MainResults.SourceLemma33",
+      "QatlibQuantumAlgorithms.Papers.QMAPerfect26.MainResults.SourceLemma34",
+      "QatlibQuantumAlgorithms.Papers.QMAPerfect26.MainResults.SourceLemma36",
+      "QatlibQuantumAlgorithms.Papers.QMAPerfect26.MainResults.SourceLemma37",
+      "QatlibQuantumAlgorithms.Papers.QMAPerfect26.MainResults.SourceModel"
+    ],
+    "supplemental_results": 4,
+    "theorems": 40,
+    "title": "QMA has perfect completeness",
+    "year": "2026"
+  },
+  "QMAvsQCMA25": {
+    "arxiv_id": "2511.09551",
+    "authors": [
+      "John Bostanci",
+      "Jonas Haferkamp",
+      "Chinmay Nirkhe",
+      "Mark Zhandry"
+    ],
+    "cited_by": [],
+    "claims": 32,
+    "file": "metadata/papers/QMAvsQCMA25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.Forrelation.AdaptiveXorDatabaseTransport",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.Forrelation.CompressedOracleBosonic",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.Forrelation.CompressedOracleBosonicDefs",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.Forrelation.CompressedOracleBounds",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.Forrelation.CompressedOracleBoundsDefs",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.Forrelation.CompressedQueryDynamics",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.Forrelation.CompressedQueryDynamicsDefs",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.Forrelation.MarriottWatrousAmplificationSepa",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.Forrelation.MarriottWatrousAmplificationStat",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.Forrelation.PhaseBitCircuitTransportDefs",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.Forrelation.PhaseBitCircuitTransportSepa",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.Forrelation.PhaseBitCircuitTransportStat",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.Forrelation.SpectralOperationalBridgeSepa",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.Forrelation.SpectralOperationalBridgeStat",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.Forrelation.StrongYesInstancePropertySepa",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.Forrelation.XorCompressedDatabaseIntertwining",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.MainResults.BranchPerturbation",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.MainResults.ProjectionChainBound",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.OracleSeparator.CumulativeSamplerProgram",
+      "QatlibQuantumAlgorithms.Papers.QMAvsQCMA25.WitnessSampler.CumulativeSamplerProgram"
+    ],
+    "supplemental_results": 333,
+    "theorems": 383,
+    "title": "Separating QMA from QCMA with a classical oracle",
+    "year": "2025"
+  },
+  "QNewtonXue21": {
+    "arxiv_id": "2109.08470",
+    "authors": [
+      "Cheng Xue",
+      "Yuchun Wu",
+      "Guoping Guo"
+    ],
+    "cited_by": [],
+    "claims": 29,
+    "doi": "10.1142/s201032472140004x",
+    "file": "metadata/papers/QNewtonXue21.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QNewtonXue21.MainResults.NewtonStepReadout"
+    ],
+    "supplemental_results": 0,
+    "theorems": 11,
+    "title": "Quantum Newton's Method for Solving the System of Nonlinear Equations",
+    "year": "2021"
+  },
+  "QQueryIntro25": {
+    "arxiv_id": "2508.08852",
+    "authors": [
+      "Yassine Hamoudi"
+    ],
+    "cited_by": [],
+    "claims": 36,
+    "file": "metadata/papers/QQueryIntro25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QQueryIntro25.MainResults.Distinguishing",
+      "QatlibQuantumAlgorithms.Papers.QQueryIntro25.MainResults.DualOrCircuit",
+      "QatlibQuantumAlgorithms.Papers.QQueryIntro25.MainResults.HybridBlockSensitivity",
+      "QatlibQuantumAlgorithms.Papers.QQueryIntro25.MainResults.HybridMethod",
+      "QatlibQuantumAlgorithms.Papers.QQueryIntro25.MainResults.OracleAction",
+      "QatlibQuantumAlgorithms.Papers.QQueryIntro25.MainResults.RandomizedTreeApproxDegree",
+      "QatlibQuantumAlgorithms.Papers.QQueryIntro25.MainResults.SourceModel",
+      "QatlibQuantumAlgorithms.Papers.QQueryIntro25.MainResults.Symmetrization",
+      "QatlibQuantumAlgorithms.Papers.QQueryIntro25.MainResults.WitnessBudgetScaling"
+    ],
+    "supplemental_results": 2,
+    "theorems": 78,
+    "title": "A Brief Introduction to Quantum Query Complexity",
+    "year": "2025"
+  },
+  "QRegularLS22": {
+    "arxiv_id": "2206.13143",
+    "authors": [
+      "Shantanav Chakraborty",
+      "Aditya Morolia",
+      "Anurudh Peduri"
+    ],
+    "cited_by": [
+      "QLSStatePrep24",
+      "QLinearSolver24"
+    ],
+    "claims": 36,
+    "file": "metadata/papers/QRegularLS22.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QRegularLS22.MainResults.Arithmetic",
+      "QatlibQuantumAlgorithms.Papers.QRegularLS22.MainResults.AugmentedMixture",
+      "QatlibQuantumAlgorithms.Papers.QRegularLS22.MainResults.AugmentedRegression",
+      "QatlibQuantumAlgorithms.Papers.QRegularLS22.MainResults.AugmentedSpectrum",
+      "QatlibQuantumAlgorithms.Papers.QRegularLS22.MainResults.BlockEncodingCore",
+      "QatlibQuantumAlgorithms.Papers.QRegularLS22.MainResults.RectCore",
+      "QatlibQuantumAlgorithms.Papers.QRegularLS22.MainResults.StatePrep"
+    ],
+    "supplemental_results": 27,
+    "theorems": 47,
+    "title": "Quantum Regularized Least Squares",
+    "year": "2022"
+  },
+  "QRiskWoerner18": {
+    "arxiv_id": "1806.06893",
+    "authors": [
+      "Stefan Woerner",
+      "Daniel J. Egger"
+    ],
+    "cited_by": [
+      "QuantumSurvey23"
+    ],
+    "claims": 5,
+    "file": "metadata/papers/QRiskWoerner18.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QRiskWoerner18.CVaREstimation.SourceCVaRReadout",
+      "QatlibQuantumAlgorithms.Papers.QRiskWoerner18.EmpiricalRisk.EmpiricalNativeCDFReadoutJointQuan",
+      "QatlibQuantumAlgorithms.Papers.QRiskWoerner18.EmpiricalRisk.EmpiricalNativeCDFReadoutJointStat",
+      "QatlibQuantumAlgorithms.Papers.QRiskWoerner18.EmpiricalRisk.EmpiricalNativeCVaRTargetErrorQuan",
+      "QatlibQuantumAlgorithms.Papers.QRiskWoerner18.EmpiricalRisk.EmpiricalNativeCVaRTargetErrorStat",
+      "QatlibQuantumAlgorithms.Papers.QRiskWoerner18.EmpiricalRisk.EmpiricalNativeVaRJointQuan",
+      "QatlibQuantumAlgorithms.Papers.QRiskWoerner18.EmpiricalRisk.EmpiricalNativeVaRJointStat",
+      "QatlibQuantumAlgorithms.Papers.QRiskWoerner18.PayoffMean",
+      "QatlibQuantumAlgorithms.Papers.QRiskWoerner18.PayoffMean.SourcePayoffVariance",
+      "QatlibQuantumAlgorithms.Papers.QRiskWoerner18.PayoffMean.VarianceFees",
+      "QatlibQuantumAlgorithms.Papers.QRiskWoerner18.VaRQuantile.SourceVaRBisection"
+    ],
+    "supplemental_results": 10,
+    "theorems": 54,
+    "title": "Quantum Risk Analysis",
+    "year": "2018"
+  },
+  "QSearchPrec26": {
+    "arxiv_id": "2603.26039",
+    "authors": [
+      "Zhijian Lai",
+      "Dong An",
+      "Jiang Hu",
+      "Zaiwen Wen"
+    ],
+    "cited_by": [],
+    "claims": 12,
+    "file": "metadata/papers/QSearchPrec26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QSearchPrec26.RmSearch.Algebra.SourceHessianEigen",
+      "QatlibQuantumAlgorithms.Papers.QSearchPrec26.RmSearch.Complexity.SourceClassicalSimulability",
+      "QatlibQuantumAlgorithms.Papers.QSearchPrec26.RmSearch.Complexity.SourceEntranceComplexity",
+      "QatlibQuantumAlgorithms.Papers.QSearchPrec26.RmSearch.Complexity.SourceTotalComplexity",
+      "QatlibQuantumAlgorithms.Papers.QSearchPrec26.RmSearch.Convergence.SourceEffectiveStep",
+      "QatlibQuantumAlgorithms.Papers.QSearchPrec26.RmSearch.Convergence.SourceGlobalConvergence",
+      "QatlibQuantumAlgorithms.Papers.QSearchPrec26.RmSearch.GroverPlane.SourceAcceptedRadius",
+      "QatlibQuantumAlgorithms.Papers.QSearchPrec26.RmSearch.GroverPlane.SourceAngleIncrement",
+      "QatlibQuantumAlgorithms.Papers.QSearchPrec26.RmSearch.GroverPlane.SourceCoefficientLength",
+      "QatlibQuantumAlgorithms.Papers.QSearchPrec26.RmSearch.NewtonRegion.SourceNewtonQuadratic"
+    ],
+    "supplemental_results": 5,
+    "theorems": 25,
+    "title": "Achieving double-logarithmic precision dependence in optimization-based quantum unstructured search",
+    "year": "2026"
+  },
+  "QWalkConnect98": {
+    "arxiv_id": "cs.cc/9812012",
+    "authors": [
+      "John Watrous"
+    ],
+    "cited_by": [
+      "AlgebraicProb08",
+      "DiracSearch04"
+    ],
+    "claims": 6,
+    "file": "metadata/papers/QWalkConnect98.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QWalkConnect98.MainResults.Connectivity",
+      "QatlibQuantumAlgorithms.Papers.QWalkConnect98.MainResults.MachineResults.Lemma5",
+      "QatlibQuantumAlgorithms.Papers.QWalkConnect98.MainResults.MachineResults.Lemma6",
+      "QatlibQuantumAlgorithms.Papers.QWalkConnect98.MainResults.MachineResults.Lemma6Amplitude",
+      "QatlibQuantumAlgorithms.Papers.QWalkConnect98.MainResults.MachineResults.MachineDefs",
+      "QatlibQuantumAlgorithms.Papers.QWalkConnect98.MainResults.MachineResults.Theorem1",
+      "QatlibQuantumAlgorithms.Papers.QWalkConnect98.MainResults.MachineResults.Theorem2",
+      "QatlibQuantumAlgorithms.Papers.QWalkConnect98.MainResults.PairSymmetry",
+      "QatlibQuantumAlgorithms.Papers.QWalkConnect98.MainResults.SpectralMixing.Lemma3",
+      "QatlibQuantumAlgorithms.Papers.QWalkConnect98.MainResults.SpectralMixing.MixingContraction",
+      "QatlibQuantumAlgorithms.Papers.QWalkConnect98.MainResults.SpectralMixing.SpectralGapProof",
+      "QatlibQuantumAlgorithms.Papers.QWalkConnect98.MainResults.TotalAccept",
+      "QatlibQuantumAlgorithms.Papers.QWalkConnect98.MainResults.WalkOperator.WalkOperatorAction",
+      "QatlibQuantumAlgorithms.Papers.QWalkConnect98.MainResults.WalkOperator.WalkOperatorDefinitions"
+    ],
+    "supplemental_results": 7,
+    "theorems": 130,
+    "title": "Quantum simulations of classical random walks and undirected graph connectivity",
+    "year": "1998"
+  },
+  "QWalkSearch02": {
+    "arxiv_id": "quant-ph/0210064",
+    "authors": [
+      "Neil Shenvi",
+      "Julia Kempe",
+      "K. Birgitta Whaley"
+    ],
+    "cited_by": [
+      "AlgebraicProb08",
+      "HittingTimes08"
+    ],
+    "claims": 9,
+    "file": "metadata/papers/QWalkSearch02.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QWalkSearch02.MainResults.Theorem1SwapCommutation",
+      "QatlibQuantumAlgorithms.Papers.QWalkSearch02.MainResults.UnitarySpectral",
+      "QatlibQuantumAlgorithms.Papers.QWalkSearch02.MainResults.UnperturbedSpectrum",
+      "QatlibQuantumAlgorithms.Papers.QWalkSearch02.MainResults.WalkDefs"
+    ],
+    "supplemental_results": 0,
+    "theorems": 42,
+    "title": "A Quantum Random Walk Search Algorithm",
+    "year": "2002"
+  },
+  "QsampleCoup25": {
+    "arxiv_id": "2504.02651",
+    "authors": [
+      "Kristan Temme",
+      "Pawel Wocjan"
+    ],
+    "cited_by": [],
+    "claims": 18,
+    "file": "metadata/papers/QsampleCoup25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QsampleCoup25.MainResults.Coalescence",
+      "QatlibQuantumAlgorithms.Papers.QsampleCoup25.MainResults.CoalescenceBound",
+      "QatlibQuantumAlgorithms.Papers.QsampleCoup25.MainResults.EdgeLaplacian",
+      "QatlibQuantumAlgorithms.Papers.QsampleCoup25.MainResults.EdgePreservation",
+      "QatlibQuantumAlgorithms.Papers.QsampleCoup25.MainResults.GrandCouplingKraus",
+      "QatlibQuantumAlgorithms.Papers.QsampleCoup25.MainResults.QuantizedCoupling"
+    ],
+    "supplemental_results": 6,
+    "theorems": 47,
+    "title": "Quantized Markov Chain Couplings that Prepare Qsamples",
+    "year": "2025"
+  },
+  "QuantumAlgRev15": {
+    "arxiv_id": "1511.04206",
+    "authors": [
+      "Ashley Montanaro"
+    ],
+    "cited_by": [
+      "QuantumSurvey23"
+    ],
+    "claims": 19,
+    "file": "metadata/papers/QuantumAlgRev15.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Quantum algorithms: an overview",
+    "year": "2015"
+  },
+  "QuantumAlgs08": {
+    "arxiv_id": "0808.0369",
+    "authors": [
+      "Michele Mosca"
+    ],
+    "cited_by": [
+      "QuantumAlgRev15"
+    ],
+    "claims": 57,
+    "file": "metadata/papers/QuantumAlgs08.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Quantum Algorithms",
+    "year": "2008"
+  },
+  "QuantumLWE25": {
+    "arxiv_id": "2310.00644",
+    "authors": [
+      "Yilei Chen",
+      "Zihan Hu",
+      "Qipeng Liu",
+      "Han Luo",
+      "Yaxin Tu"
+    ],
+    "cited_by": [],
+    "claims": 30,
+    "file": "metadata/papers/QuantumLWE25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QuantumLWE25.MainResults.LweToPhase.EdcpFourierReadout",
+      "QatlibQuantumAlgorithms.Papers.QuantumLWE25.MainResults.LweToPhase.EdcpGaussianAmplitude",
+      "QatlibQuantumAlgorithms.Papers.QuantumLWE25.MainResults.PoissonSummation.SourcePoissonSummation",
+      "QatlibQuantumAlgorithms.Papers.QuantumLWE25.MainResults.SourceModel",
+      "QatlibQuantumAlgorithms.Papers.QuantumLWE25.MainResults.StateDistance.NormalizedTraceBound"
+    ],
+    "supplemental_results": 3,
+    "theorems": 9,
+    "title": "LWE with Quantum Amplitudes: Algorithm, Hardness, and Oblivious Sampling",
+    "year": "2025"
+  },
+  "QuantumPCPs25": {
+    "arxiv_id": "2403.04841",
+    "authors": [
+      "Harry Buhrman",
+      "Jonas Helsen",
+      "Jordi Weggemans"
+    ],
+    "cited_by": [],
+    "claims": 27,
+    "file": "metadata/papers/QuantumPCPs25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QuantumPCPs25.MainResults.Algebra.HamiltonianApprox",
+      "QatlibQuantumAlgorithms.Papers.QuantumPCPs25.MainResults.Algebra.PartialTraceCut",
+      "QatlibQuantumAlgorithms.Papers.QuantumPCPs25.MainResults.Algebra.PauliBasisExpansion",
+      "QatlibQuantumAlgorithms.Papers.QuantumPCPs25.MainResults.Model",
+      "QatlibQuantumAlgorithms.Papers.QuantumPCPs25.MainResults.Model.Definitions",
+      "QatlibQuantumAlgorithms.Papers.QuantumPCPs25.MainResults.ProjectorDecomp",
+      "QatlibQuantumAlgorithms.Papers.QuantumPCPs25.MainResults.SourceAdaptivity",
+      "QatlibQuantumAlgorithms.Papers.QuantumPCPs25.MainResults.SourceHardness",
+      "QatlibQuantumAlgorithms.Papers.QuantumPCPs25.MainResults.SourceSmoothing",
+      "QatlibQuantumAlgorithms.Papers.QuantumPCPs25.MainResults.WeightedMeasurement"
+    ],
+    "supplemental_results": 14,
+    "theorems": 56,
+    "title": "Quantum PCPs: on Adaptivity, Multiple Provers and Reductions to Local Hamiltonians",
+    "year": "2025"
+  },
+  "QuantumSurvey23": {
+    "arxiv_id": "2310.03011",
+    "authors": [
+      "Alexander M. Dalzell",
+      "Sam McArdle",
+      "Mario Berta",
+      "Przemyslaw Bienias",
+      "Chi-Fang Chen",
+      "András Gilyén",
+      "Connor T. Hann",
+      "Michael J. Kastoryano",
+      "Emil T. Khabiboulline",
+      "Aleksander Kubica",
+      "Grant Salton",
+      "Samson Wang",
+      "Fernando G. S. L. Brandão"
+    ],
+    "cited_by": [
+      "QLinearSolver24",
+      "QuantumSurvey23"
+    ],
+    "claims": 210,
+    "file": "metadata/papers/QuantumSurvey23.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QuantumSurvey23.MainResults.Cryptography.ShorGateCost",
+      "QatlibQuantumAlgorithms.Papers.QuantumSurvey23.MainResults.Cryptography.SymmetricKeySearch",
+      "QatlibQuantumAlgorithms.Papers.QuantumSurvey23.MainResults.DataAccess.BlockEncodingDense",
+      "QatlibQuantumAlgorithms.Papers.QuantumSurvey23.MainResults.DataAccess.QramMemory",
+      "QatlibQuantumAlgorithms.Papers.QuantumSurvey23.MainResults.Finance.OptionPricing",
+      "QatlibQuantumAlgorithms.Papers.QuantumSurvey23.MainResults.Finance.PortfolioOptimization",
+      "QatlibQuantumAlgorithms.Papers.QuantumSurvey23.MainResults.Intro.QpeExactDiag",
+      "QatlibQuantumAlgorithms.Papers.QuantumSurvey23.MainResults.Learning.TensorPca",
+      "QatlibQuantumAlgorithms.Papers.QuantumSurvey23.MainResults.Optimization.ConvexOptimization",
+      "QatlibQuantumAlgorithms.Papers.QuantumSurvey23.MainResults.Optimization.LinearPrograms",
+      "QatlibQuantumAlgorithms.Papers.QuantumSurvey23.MainResults.Pde.LinearPde",
+      "QatlibQuantumAlgorithms.Papers.QuantumSurvey23.MainResults.Scaling.CostScaling",
+      "QatlibQuantumAlgorithms.Papers.QuantumSurvey23.MainResults.Search.GroverCircuit",
+      "QatlibQuantumAlgorithms.Papers.QuantumSurvey23.MainResults.Simulation.NuclearDynamics",
+      "QatlibQuantumAlgorithms.Papers.QuantumSurvey23.MainResults.Simulation.SykHamiltonianSim",
+      "QatlibQuantumAlgorithms.Papers.QuantumSurvey23.MainResults.Topology.TdaSpeedup"
+    ],
+    "supplemental_results": 5,
+    "theorems": 53,
+    "title": "Quantum algorithms: A survey of applications and end-to-end complexities",
+    "year": "2023"
   },
   "QuasiCheb24": {
     "arxiv_id": "2403.02057",
@@ -45,5 +3163,673 @@
     "theorems": 31,
     "title": "Revisiting fixed-point quantum search: proof of the quasi-Chebyshev lemma",
     "year": "2025"
+  },
+  "RiccatiWang26": {
+    "arxiv_id": "2609.37207",
+    "authors": [
+      "Jingyao Wang",
+      "Yanqiao Wang",
+      "Bowen Li",
+      "Jin-Peng Liu",
+      "Zhengfeng Ji"
+    ],
+    "cited_by": [],
+    "claims": 75,
+    "file": "metadata/papers/RiccatiWang26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.RiccatiWang26.SolutionEnc.Applications.Readout",
+      "QatlibQuantumAlgorithms.Papers.RiccatiWang26.SolutionEnc.Construction.DreConstruction",
+      "QatlibQuantumAlgorithms.Papers.RiccatiWang26.SolutionEnc.Construction.RrCareDareConstruction",
+      "QatlibQuantumAlgorithms.Papers.RiccatiWang26.SolutionEnc.Contour.ContourConstruction",
+      "QatlibQuantumAlgorithms.Papers.RiccatiWang26.SolutionEnc.Core.PaperModel",
+      "QatlibQuantumAlgorithms.Papers.RiccatiWang26.SolutionEnc.Geometry.SpectralGeometry",
+      "QatlibQuantumAlgorithms.Papers.RiccatiWang26.SolutionEnc.Graph.GraphRecovery",
+      "QatlibQuantumAlgorithms.Papers.RiccatiWang26.SolutionEnc.LowerBounds.QueryLowerBounds",
+      "QatlibQuantumAlgorithms.Papers.RiccatiWang26.SolutionEnc.Perturb.InversePerturbation",
+      "QatlibQuantumAlgorithms.Papers.RiccatiWang26.SolutionEnc.PropagatedGraph",
+      "QatlibQuantumAlgorithms.Papers.RiccatiWang26.SolutionEnc.Riccati.CoefficientBounds",
+      "QatlibQuantumAlgorithms.Papers.RiccatiWang26.SolutionEnc.Selector.PolynomialSelector"
+    ],
+    "supplemental_results": 41,
+    "theorems": 80,
+    "title": "Near-Optimal Quantum Algorithm and Complexity Analysis for Riccati Problems",
+    "year": "2026"
+  },
+  "RydbergMaxCut26": {
+    "arxiv_id": "2606.27224",
+    "authors": [
+      "Tomás Crosta",
+      "Matthieu Saubanere",
+      "Felix Huber"
+    ],
+    "cited_by": [],
+    "claims": 19,
+    "file": "metadata/papers/RydbergMaxCut26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.MainResults.FiniteHybrid",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.MainResults.GaussianBov",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.MainResults.GaussianHybrid",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.MainResults.GaussianOutput",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.MainResults.GraphSigns",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.MainResults.GroundInfimum",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.MainResults.MeasureHybrid",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.MainResults.PauliReadout",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.MainResults.PhysicalHybrid",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.MainResults.PhysicalRatios",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.MainResults.RationalSelector",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.MainResults.SampledHybrid",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.MomentSdp.DensityMoment",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.MomentSdp.GramFactor",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.MomentSdp.PauliRotation",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.MomentSdp.Phase",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.QubitPhysics.BlochProduct",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.QubitPhysics.EnergyBounds",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.QubitPhysics.GroundBounds",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.QubitPhysics.Hamiltonian",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.QubitPhysics.PartialTrace",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.QubitPhysics.TensorPair",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.QubitPhysics.TensorProduct",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.QubitPhysics.TwoQubitCorrelation",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.QubitPhysics.WeightedHamiltonian",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.RatioBounds.BinomialKernel",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.RatioBounds.ClippedCertificates",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.RatioBounds.ConditionalRatio",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.RatioBounds.EulerIntegral",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.RatioBounds.GammaFactor",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.RatioBounds.Hypergeometric",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.RatioBounds.NumericEndpoints",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.RatioBounds.RationalSOS",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Resources.DipolarDefs",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Resources.DipolarMatrix",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Resources.MomentCounts",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Resources.OperatorBound",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Resources.PauliLabels",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.Analytic.ActualGaussianEndpoints",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.Analytic.ActualGaussianKernel",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.Analytic.Gaussian",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.Analytic.GaussianPairTilt",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.Analytic.GaussianScalarMoments",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.Analytic.LaplaceAffineIntegral",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.Analytic.LaplaceEulerChart",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.Analytic.LaplaceFubini",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.Analytic.LaplaceMomentBound",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.Analytic.LaplaceNorm",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.Analytic.PairGaussianLaw",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.Analytic.PositiveChart",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.Analytic.TiltedClosedForm",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.Analytic.TiltedProductMoments",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.Analytic.TiltedSource",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.ExpectedProduct",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.GaussianCore",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.GaussianEndpoints",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.GaussianEnergy",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.GaussianMatrix",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.GaussianPhysical",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.GaussianPhysicalCases",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.GaussianSymmetry",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.GaussianZero",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.GeneralBov",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.JointTransport",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.NormalizedProjection",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.OrthogonalResidual",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.PhysicalRounding",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Rounding.TensorReadout",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.StateBounds.CliffordIsotropy",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.StateBounds.IsingGround",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.StateBounds.TwoThirds",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.StateBounds.Variational",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.StateBounds.XProductBasis",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Thermal.FrozenNormalization",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Thermal.GibbsSpectral",
+      "QatlibQuantumAlgorithms.Papers.RydbergMaxCut26.Thermal.RydbergGibbs"
+    ],
+    "supplemental_results": 44,
+    "theorems": 501,
+    "title": "A 0.651-approximation to quantum Max Cut via Rydberg atoms",
+    "year": "2026"
+  },
+  "SCWFPrep24": {
+    "arxiv_id": "2406.04652",
+    "authors": [
+      "Hao Su",
+      "Shiying Xiong",
+      "Yue Yang"
+    ],
+    "cited_by": [],
+    "claims": 13,
+    "file": "metadata/papers/SCWFPrep24.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Encoding.OriginalScope",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.AddressCounts",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.CoherentInput",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.DenseFamily",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.DenseOverlap",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.DenseTesting",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.FullLossNuisance",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.GridLossBridge",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.GridMatching",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.MatchingEnergy",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.OriginalLower",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.OriginalOperational",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.OriginalPhysical",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.OriginalQuantum",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.OriginalReadout",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.PairInformation",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.PairedPrior",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.PeriodFour",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.PhaseLaw",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.PhysicalScales",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.PhysicalUpper",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.PriorBasis",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.PriorMoments",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.RateExtraction",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.SharedInput",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.WeakPair",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.Confidence.WeakPromise",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.AdaptivePOVM",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.BornMoments",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.Checkerboard",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.DyadicRisk",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.EffectFrames",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.FiniteRisk",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.GramEffects",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.GridParity",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.LegalNull",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.OriginalPromise",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.OriginalRisk",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PaidBell",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PaidComparator",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PaidCurrent",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PaidExecutionTrace",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PaidFiniteOutput",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PaidMixture",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PaidPhysicalLaw",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PaidPhysicalReceipt",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PaidPhysicalSupply",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PaidRational",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PaidSeparation",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PairCoefficients",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PauliFrame",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PauliStates",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PhasedAlternative",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PhysicalPriors",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.PhysicalRisk",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.RotatingBell",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.RotatingField",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.RotatingSpinor",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.SeparablePOVM",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.SharedPhases",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.SuppliedEffects",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.NullRisk.TensorEffects",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Estimation.OriginalScope",
+      "QatlibQuantumAlgorithms.Papers.SCWFPrep24.Numerics.SinusoidalWave"
+    ],
+    "supplemental_results": 377,
+    "theorems": 481,
+    "title": "Quantum state preparation for a velocity field based on the spherical Clebsch wave function",
+    "year": "2024"
+  },
+  "SPDEPricingLi26": {
+    "arxiv_id": "2606.31076",
+    "authors": [
+      "Xinmiao Li",
+      "Yanqiao Wang",
+      "Rundi Lu",
+      "Zhengwei Liu",
+      "Jin-Peng Liu"
+    ],
+    "cited_by": [],
+    "claims": 34,
+    "file": "metadata/papers/SPDEPricingLi26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.SPDEPricingLi26.ClippedEstimate.NestedError",
+      "QatlibQuantumAlgorithms.Papers.SPDEPricingLi26.ConditionalMom.JointToConditional",
+      "QatlibQuantumAlgorithms.Papers.SPDEPricingLi26.PayoffError.StrongPayoff"
+    ],
+    "supplemental_results": 0,
+    "theorems": 4,
+    "title": "Quantum Derivative Pricing for SPDEs via BDSDE Representation",
+    "year": "2026"
+  },
+  "Schrodinger25": {
+    "arxiv_id": "2505.00370",
+    "authors": [
+      "Shi Jin",
+      "Nana Liu",
+      "Chuwen Ma",
+      "Yizhe Peng",
+      "Yue Yu"
+    ],
+    "cited_by": [
+      "DissipDESolve25",
+      "NonlinearSDE26",
+      "ViscositySol25"
+    ],
+    "claims": 22,
+    "file": "metadata/papers/Schrodinger25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.Schrodinger25.MainResults.Boundary.BoundaryDecay",
+      "QatlibQuantumAlgorithms.Papers.Schrodinger25.MainResults.Complexity.QueryComplexity",
+      "QatlibQuantumAlgorithms.Papers.Schrodinger25.MainResults.Initialization.ErfConstruction",
+      "QatlibQuantumAlgorithms.Papers.Schrodinger25.MainResults.Initialization.MollifierBound",
+      "QatlibQuantumAlgorithms.Papers.Schrodinger25.MainResults.Initialization.SmoothInitialization",
+      "QatlibQuantumAlgorithms.Papers.Schrodinger25.MainResults.Model",
+      "QatlibQuantumAlgorithms.Papers.Schrodinger25.MainResults.Recovery.L2Recovery",
+      "QatlibQuantumAlgorithms.Papers.Schrodinger25.MainResults.Spectral.SpectralError",
+      "QatlibQuantumAlgorithms.Papers.Schrodinger25.MainResults.Transport.FiniteSpeed",
+      "QatlibQuantumAlgorithms.Papers.Schrodinger25.MainResults.Truncation.FluxBound",
+      "QatlibQuantumAlgorithms.Papers.Schrodinger25.MainResults.Truncation.PeriodicModel"
+    ],
+    "supplemental_results": 11,
+    "theorems": 29,
+    "title": "On the Schrödingerization method for linear non-unitary dynamics with optimal dependence on matrix queries",
+    "year": "2025"
+  },
+  "SemidirectHSP26": {
+    "arxiv_id": "2608.05321",
+    "authors": [
+      "Mauro E. S. Morales"
+    ],
+    "cited_by": [],
+    "claims": 39,
+    "file": "metadata/papers/SemidirectHSP26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.SemidirectHSP26.MainResults.BlockMeasurement",
+      "QatlibQuantumAlgorithms.Papers.SemidirectHSP26.MainResults.SemidirectNormal",
+      "QatlibQuantumAlgorithms.Papers.SemidirectHSP26.MainResults.Solvable"
+    ],
+    "supplemental_results": 3,
+    "theorems": 12,
+    "title": "The Hidden Subgroup Problem in Semidirect Products and Quasi-Hamiltonian Groups",
+    "year": "2026"
+  },
+  "SignEmbed26": {
+    "arxiv_id": "2604.25333",
+    "authors": [
+      "Yanqiao Wang",
+      "Jin-Peng Liu"
+    ],
+    "cited_by": [],
+    "claims": 73,
+    "file": "metadata/papers/SignEmbed26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.SignEmbed26.MatrixSqrt.SourceSqrtEmbedding",
+      "QatlibQuantumAlgorithms.Papers.SignEmbed26.MatrixSqrt.SquareRootResolvent",
+      "QatlibQuantumAlgorithms.Papers.SignEmbed26.SignCore.FieldOfValuesResolvent",
+      "QatlibQuantumAlgorithms.Papers.SignEmbed26.SignCore.SourceShiftRotation",
+      "QatlibQuantumAlgorithms.Papers.SignEmbed26.SignCore.SourceSignEmbedding",
+      "QatlibQuantumAlgorithms.Papers.SignEmbed26.SignCore.SourceSylvesterUnique",
+      "QatlibQuantumAlgorithms.Papers.SignEmbed26.SignCore.SylvesterResolvent"
+    ],
+    "supplemental_results": 0,
+    "theorems": 33,
+    "title": "Sign Embedding Quantum Algorithms for Matrix Equations and Matrix Functions",
+    "year": "2026"
+  },
+  "SpectralSum26": {
+    "arxiv_id": "2509.20183",
+    "authors": [
+      "Roman Edenhofer",
+      "Atsuya Hasegawa",
+      "François Le Gall"
+    ],
+    "cited_by": [],
+    "claims": 19,
+    "file": "metadata/papers/SpectralSum26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.SpectralSum26.MainResults.CoefficientNorm",
+      "QatlibQuantumAlgorithms.Papers.SpectralSum26.MainResults.SpectralApproximation"
+    ],
+    "supplemental_results": 8,
+    "theorems": 14,
+    "title": "Dequantization and Hardness of Spectral Sum Estimation",
+    "year": "2026"
+  },
+  "StateCertify25": {
+    "arxiv_id": "2507.06010",
+    "authors": [
+      "Ryan O'Donnell",
+      "Chirag Wadhwa"
+    ],
+    "cited_by": [],
+    "claims": 20,
+    "file": "metadata/papers/StateCertify25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.StateCertify25.MainResults.BlockSeparation",
+      "QatlibQuantumAlgorithms.Papers.StateCertify25.MainResults.FiniteMixtureChiSquare"
+    ],
+    "supplemental_results": 0,
+    "theorems": 5,
+    "title": "Instance-Optimal Quantum State Certification with Entangled Measurements",
+    "year": "2025"
+  },
+  "StateConvLee10": {
+    "arxiv_id": "1011.3020",
+    "authors": [
+      "Troy Lee",
+      "Rajat Mittal",
+      "Ben W. Reichardt",
+      "Robert Spalek",
+      "Mario Szegedy"
+    ],
+    "cited_by": [
+      "GateEffSim12",
+      "QDirectProd11",
+      "SymmetryAdv10"
+    ],
+    "claims": 30,
+    "doi": "10.1109/FOCS.2011.75",
+    "file": "metadata/papers/StateConvLee10.json",
+    "modules": [
+      "Qatlib.Papers.StateConvLee10.QueryEval",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.AdvCompare",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.ApproxCost",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.Composition",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.ContQueries",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.DualNorm",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.EffectiveCert.StateConversionCertified",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.EffectiveCert.StateConversionCertifiedDefs",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.GramClose",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.GramClose.SameSpace",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.GramClose.SourceGramValueBridge",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.NormTheory",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.PhaseDetect",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.PhaseDetect.ConversionParams",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.QueryLower",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.StateConvert",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.StateConvert.EuclideanOutput",
+      "QatlibQuantumAlgorithms.Papers.StateConvLee10.StateConvert.SourceFullRange"
+    ],
+    "supplemental_results": 45,
+    "theorems": 144,
+    "title": "Quantum query complexity of state conversion",
+    "year": "2010"
+  },
+  "StateHSP24": {
+    "arxiv_id": "2410.12706",
+    "authors": [
+      "Adam Bouland",
+      "Tudor Giurgica-Tiron",
+      "John Wright"
+    ],
+    "cited_by": [],
+    "claims": 20,
+    "file": "metadata/papers/StateHSP24.json",
+    "modules": [
+      "Qatlib.Papers.StateHSP24.MainResults.SourceSwapTest",
+      "QatlibQuantumAlgorithms.Papers.StateHSP24.CopyRounds",
+      "QatlibQuantumAlgorithms.Papers.StateHSP24.MainResults.SourceHiddenCut",
+      "QatlibQuantumAlgorithms.Papers.StateHSP24.MainResults.SourceMultipartite",
+      "QatlibQuantumAlgorithms.Papers.StateHSP24.MainResults.SourceSchmidtPurity",
+      "QatlibQuantumAlgorithms.Papers.StateHSP24.MainResults.WeakFourierSampling"
+    ],
+    "supplemental_results": 35,
+    "theorems": 90,
+    "title": "The state hidden subgroup problem and an efficient algorithm for locating unentanglement",
+    "year": "2024"
+  },
+  "StateTesting26": {
+    "arxiv_id": "2604.07460",
+    "authors": [
+      "Chirag Wadhwa",
+      "Sitan Chen"
+    ],
+    "cited_by": [],
+    "claims": 28,
+    "file": "metadata/papers/StateTesting26.json",
+    "modules": [
+      "Qatlib.Papers.StateTesting26.MainResults.Model.StateModel",
+      "QatlibQuantumAlgorithms.Papers.StateTesting26.MainResults.Channels.LudersChannel",
+      "QatlibQuantumAlgorithms.Papers.StateTesting26.MainResults.CostAccounting.BudgetMonotone",
+      "QatlibQuantumAlgorithms.Papers.StateTesting26.MainResults.Moments.EstimatorMoments",
+      "QatlibQuantumAlgorithms.Papers.StateTesting26.MainResults.Moments.OutcomeMaps",
+      "QatlibQuantumAlgorithms.Papers.StateTesting26.MainResults.Moments.TracePairMoments",
+      "QatlibQuantumAlgorithms.Papers.StateTesting26.MainResults.Protocols.SwapTester",
+      "QatlibQuantumAlgorithms.Papers.StateTesting26.MainResults.PurityIdentity",
+      "QatlibQuantumAlgorithms.Papers.StateTesting26.MainResults.SwapObservable",
+      "QatlibQuantumAlgorithms.Papers.StateTesting26.MainResults.SymmetricSubspace.Dimension",
+      "QatlibQuantumAlgorithms.Papers.StateTesting26.MainResults.SymmetricSubspace.PermMatrixMul",
+      "QatlibQuantumAlgorithms.Papers.StateTesting26.MainResults.VarianceConfidence"
+    ],
+    "supplemental_results": 15,
+    "theorems": 68,
+    "title": "Optimal Quantum State Testing Even with Limited Entanglement",
+    "year": "2026"
+  },
+  "SubgraphDet26": {
+    "arxiv_id": "2609.40263",
+    "authors": [
+      "Amin Shiraz Gilani",
+      "Xingyu Zhou"
+    ],
+    "cited_by": [],
+    "claims": 29,
+    "file": "metadata/papers/SubgraphDet26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.SubgraphDet26.MainResults.BipartiteDetection",
+      "QatlibQuantumAlgorithms.Papers.SubgraphDet26.MainResults.CertificateSearch",
+      "QatlibQuantumAlgorithms.Papers.SubgraphDet26.MainResults.CertificateSecondMoment",
+      "QatlibQuantumAlgorithms.Papers.SubgraphDet26.MainResults.ChromaticPatterns",
+      "QatlibQuantumAlgorithms.Papers.SubgraphDet26.MainResults.CliqueCollision",
+      "QatlibQuantumAlgorithms.Papers.SubgraphDet26.MainResults.CompressedOracle",
+      "QatlibQuantumAlgorithms.Papers.SubgraphDet26.MainResults.GraphModel"
+    ],
+    "supplemental_results": 2,
+    "theorems": 21,
+    "title": "Superlinear Quantum Query Lower Bounds for Subgraph Detection",
+    "year": "2026"
+  },
+  "Superposition02": {
+    "arxiv_id": "quant-ph/0208112",
+    "authors": [
+      "Lov Grover",
+      "Terry Rudolph"
+    ],
+    "cited_by": [
+      "FastFwdDissip24",
+      "GateEffSim12",
+      "NeutronDiff26",
+      "NoisyNonlin25",
+      "QFVMChen22",
+      "QHamXue25",
+      "QNewtonXue21",
+      "QuantumSurvey23"
+    ],
+    "claims": 2,
+    "file": "metadata/papers/Superposition02.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.Superposition02.MainResults.DyadicMidpoint",
+      "QatlibQuantumAlgorithms.Papers.Superposition02.MainResults.RefinementComposition",
+      "QatlibQuantumAlgorithms.Papers.Superposition02.MainResults.Superposition",
+      "QatlibQuantumAlgorithms.Papers.Superposition02.MainResults.WalshOutcome"
+    ],
+    "supplemental_results": 4,
+    "theorems": 47,
+    "title": "Creating superpositions that correspond to efficiently integrable probability distributions",
+    "year": "2002"
+  },
+  "SymQueryComm20": {
+    "arxiv_id": "2012.05233",
+    "authors": [
+      "Sourav Chakraborty",
+      "Arkadev Chattopadhyay",
+      "Peter Høyer",
+      "Nikhil S. Mande",
+      "Manaswi Paraashar",
+      "Ronald de Wolf"
+    ],
+    "cited_by": [
+      "QLSStatePrep24",
+      "VarTimeSearch23"
+    ],
+    "claims": 21,
+    "file": "metadata/papers/SymQueryComm20.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.SymQueryComm20.MainResults.Lemma54",
+      "QatlibQuantumAlgorithms.Papers.SymQueryComm20.MainResults.Lemma55.Lemma55",
+      "QatlibQuantumAlgorithms.Papers.SymQueryComm20.MainResults.SourceComplexity",
+      "QatlibQuantumAlgorithms.Papers.SymQueryComm20.MainResults.SourceModel",
+      "QatlibQuantumAlgorithms.Papers.SymQueryComm20.MainResults.Theorem223",
+      "QatlibQuantumAlgorithms.Papers.SymQueryComm20.MainResults.Theorem31",
+      "QatlibQuantumAlgorithms.Papers.SymQueryComm20.MainResults.Theorem41"
+    ],
+    "supplemental_results": 7,
+    "theorems": 49,
+    "title": "The Role of Symmetry in Quantum Query-to-Communication Simulation",
+    "year": "2020"
+  },
+  "SymmetryAdv10": {
+    "arxiv_id": "1012.2112",
+    "authors": [
+      "Andris Ambainis",
+      "Loïck Magnin",
+      "Martin Roetteler",
+      "Jérémie Roland"
+    ],
+    "cited_by": [
+      "CollisionLB26",
+      "QDirectProd11",
+      "StateConvLee10"
+    ],
+    "claims": 33,
+    "file": "metadata/papers/SymmetryAdv10.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.SymmetryAdv10.MainResults.AlignedTrace",
+      "QatlibQuantumAlgorithms.Papers.SymmetryAdv10.MainResults.BlockAudit",
+      "QatlibQuantumAlgorithms.Papers.SymmetryAdv10.MainResults.BlockNorm",
+      "QatlibQuantumAlgorithms.Papers.SymmetryAdv10.MainResults.FreeThreshold",
+      "QatlibQuantumAlgorithms.Papers.SymmetryAdv10.MainResults.GroupAverage",
+      "QatlibQuantumAlgorithms.Papers.SymmetryAdv10.MainResults.HybridBound",
+      "QatlibQuantumAlgorithms.Papers.SymmetryAdv10.MainResults.JunkKernel",
+      "QatlibQuantumAlgorithms.Papers.SymmetryAdv10.MainResults.NormInequality",
+      "QatlibQuantumAlgorithms.Papers.SymmetryAdv10.MainResults.OracleProgress",
+      "QatlibQuantumAlgorithms.Papers.SymmetryAdv10.MainResults.ProductAudit",
+      "QatlibQuantumAlgorithms.Papers.SymmetryAdv10.MainResults.ProjectorAudit",
+      "QatlibQuantumAlgorithms.Papers.SymmetryAdv10.MainResults.SourceModel",
+      "QatlibQuantumAlgorithms.Papers.SymmetryAdv10.MainResults.SourcePieces",
+      "QatlibQuantumAlgorithms.Papers.SymmetryAdv10.MainResults.SwapWitness"
+    ],
+    "supplemental_results": 20,
+    "theorems": 75,
+    "title": "Symmetry-assisted adversaries for quantum state generation",
+    "year": "2010"
+  },
+  "TimeMarch22": {
+    "arxiv_id": "2208.06941",
+    "authors": [
+      "Di Fang",
+      "Lin Lin",
+      "Yu Tong"
+    ],
+    "cited_by": [
+      "CarlemanSim26",
+      "DysonSeries22",
+      "FluidDynamics26",
+      "QLSStatePrep24",
+      "QuantumSurvey23"
+    ],
+    "claims": 25,
+    "doi": "10.22331/q-2023-03-20-955",
+    "file": "metadata/papers/TimeMarch22.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Time-marching based quantum solvers for time-dependent linear differential equations",
+    "year": "2022"
+  },
+  "VarTimeSearch23": {
+    "arxiv_id": "2302.06749",
+    "authors": [
+      "Andris Ambainis",
+      "Martins Kokainis",
+      "Jevgēnijs Vihrovs"
+    ],
+    "cited_by": [
+      "QLSStatePrep24",
+      "QuantumSurvey23"
+    ],
+    "claims": 11,
+    "file": "metadata/papers/VarTimeSearch23.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.VarTimeSearch23.MainResults.FixedStages",
+      "QatlibQuantumAlgorithms.Papers.VarTimeSearch23.MainResults.Lemma3Arithmetic",
+      "QatlibQuantumAlgorithms.Papers.VarTimeSearch23.MainResults.Lemma4GeneralStages",
+      "QatlibQuantumAlgorithms.Papers.VarTimeSearch23.MainResults.VtsStageModel"
+    ],
+    "supplemental_results": 0,
+    "theorems": 29,
+    "title": "Improved Algorithm and Lower Bound for Variable Time Quantum Search",
+    "year": "2023"
+  },
+  "ViscositySol25": {
+    "arxiv_id": "2512.07919",
+    "authors": [
+      "Shi Jin",
+      "Nana Liu"
+    ],
+    "cited_by": [
+      "FastForwardLi26"
+    ],
+    "claims": 29,
+    "file": "metadata/papers/ViscositySol25.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.ViscositySol25.MainResults.ColeHopf",
+      "QatlibQuantumAlgorithms.Papers.ViscositySol25.MainResults.DigitalSoftMinGrid",
+      "QatlibQuantumAlgorithms.Papers.ViscositySol25.MainResults.MedianOfMeansBudget",
+      "QatlibQuantumAlgorithms.Papers.ViscositySol25.MainResults.OptimizationReadout",
+      "QatlibQuantumAlgorithms.Papers.ViscositySol25.MainResults.OptimizationReadout.MinimiserGap",
+      "QatlibQuantumAlgorithms.Papers.ViscositySol25.MainResults.PrecisionEstimation"
+    ],
+    "supplemental_results": 1,
+    "theorems": 22,
+    "title": "Quantum algorithms for viscosity solutions to nonlinear Hamilton-Jacobi equations based on an entropy penalisation method",
+    "year": "2025"
+  },
+  "WeldedTree26": {
+    "arxiv_id": "2609.26712",
+    "authors": [
+      "Joseph Carolan",
+      "Andrew M. Childs",
+      "Matthew Coudron",
+      "Amin Shiraz Gilani"
+    ],
+    "cited_by": [],
+    "claims": 21,
+    "file": "metadata/papers/WeldedTree26.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.WeldedTree26.MainResults.Appendix.SourceRestrictionEvent",
+      "QatlibQuantumAlgorithms.Papers.WeldedTree26.MainResults.PathSuccessBound",
+      "QatlibQuantumAlgorithms.Papers.WeldedTree26.MainResults.PlacementStability",
+      "QatlibQuantumAlgorithms.Papers.WeldedTree26.MainResults.SourceModel"
+    ],
+    "supplemental_results": 15,
+    "theorems": 23,
+    "title": "A quantum lower bound for path finding in welded trees",
+    "year": "2026"
+  },
+  "ZeroSumImran24": {
+    "authors": [
+      "Muhammad Imran",
+      "Gábor Ivanyos"
+    ],
+    "cited_by": [],
+    "claims": 13,
+    "file": "metadata/papers/ZeroSumImran24.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.ZeroSumImran24.MainResults.CollisionAmplification",
+      "QatlibQuantumAlgorithms.Papers.ZeroSumImran24.MainResults.GroupModel",
+      "QatlibQuantumAlgorithms.Papers.ZeroSumImran24.MainResults.MainTheorem",
+      "QatlibQuantumAlgorithms.Papers.ZeroSumImran24.MainResults.OlsonGenerators",
+      "QatlibQuantumAlgorithms.Papers.ZeroSumImran24.MainResults.Purification",
+      "QatlibQuantumAlgorithms.Papers.ZeroSumImran24.MainResults.SemiElementaryHsmc",
+      "QatlibQuantumAlgorithms.Papers.ZeroSumImran24.MainResults.SignedSubsetSums",
+      "QatlibQuantumAlgorithms.Papers.ZeroSumImran24.MainResults.SourceModel",
+      "QatlibQuantumAlgorithms.Papers.ZeroSumImran24.MainResults.SubgroupStateConversion",
+      "QatlibQuantumAlgorithms.Papers.ZeroSumImran24.MainResults.ZeroSumTheorem"
+    ],
+    "supplemental_results": 3,
+    "theorems": 18,
+    "title": "Zero sum subsequences and hidden subgroups",
+    "year": "2024"
   }
 }
