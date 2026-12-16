@@ -1,1 +1,49 @@
-{}
+{
+  "AmpOps21": {
+    "arxiv_id": "2105.09559",
+    "authors": [
+      "Hyeokjea Kwon",
+      "Joonwoo Bae"
+    ],
+    "cited_by": [],
+    "claims": 13,
+    "doi": "10.1103/physreva.104.062438",
+    "file": "metadata/papers/AmpOps21.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.AmpOps21.LimitingRegion",
+      "QatlibQuantumAlgorithms.Papers.AmpOps21.PhaseIteration",
+      "QatlibQuantumAlgorithms.Papers.AmpOps21.ProbabilityIncrement",
+      "QatlibQuantumAlgorithms.Papers.AmpOps21.ReachablePhase",
+      "QatlibQuantumAlgorithms.Papers.AmpOps21.SourceChecks",
+      "QatlibQuantumAlgorithms.Papers.AmpOps21.WindowMeasure"
+    ],
+    "supplemental_results": 6,
+    "theorems": 32,
+    "title": "Quantum Amplitude Amplification Operators",
+    "year": "2021"
+  },
+  "QuasiCheb24": {
+    "arxiv_id": "2403.02057",
+    "authors": [
+      "Guanzhong Li",
+      "Shiguang Feng",
+      "Lvzhou Li"
+    ],
+    "cited_by": [],
+    "claims": 18,
+    "doi": "10.1007/s11704-025-50626-3",
+    "file": "metadata/papers/QuasiCheb24.json",
+    "modules": [
+      "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Marked",
+      "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Polynomial",
+      "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Queries",
+      "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Recurrence",
+      "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Search",
+      "QatlibQuantumAlgorithms.Papers.QuasiCheb24.Transport"
+    ],
+    "supplemental_results": 0,
+    "theorems": 31,
+    "title": "Revisiting fixed-point quantum search: proof of the quasi-Chebyshev lemma",
+    "year": "2025"
+  }
+}

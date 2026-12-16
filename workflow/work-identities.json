@@ -1,3 +1,36 @@
 {
-  "works": []
+  "works": [
+    {
+      "id": "arxiv:2105.09559",
+      "aliases": [
+        "doi:10.1103/physreva.104.062438"
+      ],
+      "source_version": "2105.09559v3",
+      "source_sha256": "473d68db3466fcda86474373b9fcfc4ea9f5aa3122ea9a2c004e31396c98420a",
+      "implementations": [
+        {
+          "library": "QatlibQuantumAlgorithms",
+          "paper_path": "metadata/papers/AmpOps21.json",
+          "lean_commit": "efa3f20fb2aa51bf8dd52e8cd9907ad1ec68cce1",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2403.02057",
+      "aliases": [
+        "doi:10.1007/s11704-025-50626-3"
+      ],
+      "source_version": "2403.02057v3",
+      "source_sha256": "4d1a6e43150e227f826de4aad20644e5ca179d0dac21084b0c9b21e1dacac3a7",
+      "implementations": [
+        {
+          "library": "QatlibQuantumAlgorithms",
+          "paper_path": "metadata/papers/QuasiCheb24.json",
+          "lean_commit": "69b495fd5ed2a37735378b0bc665b963a895b781",
+          "rating_source": "paper_record"
+        }
+      ]
+    }
+  ]
 }

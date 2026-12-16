@@ -1,0 +1,186 @@
+{
+  "paper_id": "AmpOps21",
+  "source_sha256": "473d68db3466fcda86474373b9fcfc4ea9f5aa3122ea9a2c004e31396c98420a",
+  "library_commit": "efa3f20fb2aa51bf8dd52e8cd9907ad1ec68cce1",
+  "dimensions": {
+    "math": {
+      "target": "Exact single-target amplification, optimal phases and exact search.",
+      "boundary": "The two-dimensional step, finite gain, first Grover step and a phase-index counterexample are checked. The optimality theorem, multi-step algorithms and fixed-point analysis remain open.",
+      "claims": {
+        "c001": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.AmpOps21.target_mass": {
+              "coverage": "full",
+              "note": "The target Born mass equals the square of its real amplitude."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.AmpOps21.iteration_exponential": {
+              "coverage": "full",
+              "note": "Uses Qatlib.Papers.QInspired25.exp_smul_idempotent to identify each matrix exponential with a selective phase in oracle-first order."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.AmpOps21.probability_increment": {
+              "coverage": "full",
+              "note": "Uses the incoming relative phase, with the polar angle between zero and π. The phase-index issue is recorded separately."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c005": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.AmpOps21.first_grover_increment": {
+              "coverage": "full",
+              "note": "First Grover increment in §II.B, using a uniform search space of size 2^n."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c007": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.AmpOps21.eventualQAAO_iff": {
+              "coverage": "restricted",
+              "note": "Fix the input amplitudes with positive product and unit squared norm and fix all angles before n tends to infinity. The positive lower-bound constant can depend on the angles."
+            }
+          }
+        },
+        "c008": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.AmpOps21.limiting_probability_half": {
+              "coverage": "restricted",
+              "note": "The indicator is for the pointwise eventual event. This does not establish an exact finite-size probability or a single threshold uniform over phase pairs."
+            }
+          }
+        },
+        "c010": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c011": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c012": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Growth of the interference term, the limiting region and search iteration bounds as N = 2^n grows.",
+      "boundary": "The pointwise eventual criterion and its uniform-angle measure hold for a fixed interior state. No uniform finite threshold, evolving-state progress or total query rate follows.",
+      "claims": {
+        "c006": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c007": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.AmpOps21.eventualQAAO_iff": {
+              "coverage": "restricted",
+              "note": "Fix the input amplitudes with positive product and unit squared norm and fix all angles before n tends to infinity. The positive lower-bound constant can depend on the angles."
+            }
+          }
+        },
+        "c008": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.AmpOps21.limiting_probability_half": {
+              "coverage": "restricted",
+              "note": "The indicator is for the pointwise eventual event. This does not establish an exact finite-size probability or a single threshold uniform over phase pairs."
+            }
+          }
+        },
+        "c009": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c010": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c012": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Implementation of the oracle and diffusion by the Figure 2 circuit.",
+      "boundary": "Matrix action in the target plane does not verify the controlled-gate decomposition or any hardware run.",
+      "claims": {
+        "c013": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Query and iteration counts for the optimization, generation and fixed-point algorithms.",
+      "boundary": "There is no certified end-to-end query schedule or operation budget. The first-step probability calculation is not a resource estimate.",
+      "claims": {
+        "c006": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c009": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c010": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c011": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c012": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

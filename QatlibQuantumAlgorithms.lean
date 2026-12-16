@@ -1,3 +1,15 @@
 module
 
 public import QatlibQuantumAlgorithms.Concepts.StateReflection.RankOne
+public import QatlibQuantumAlgorithms.Papers.AmpOps21.LimitingRegion
+public import QatlibQuantumAlgorithms.Papers.AmpOps21.PhaseIteration
+public import QatlibQuantumAlgorithms.Papers.AmpOps21.ProbabilityIncrement
+public import QatlibQuantumAlgorithms.Papers.AmpOps21.ReachablePhase
+public import QatlibQuantumAlgorithms.Papers.AmpOps21.SourceChecks
+public import QatlibQuantumAlgorithms.Papers.AmpOps21.WindowMeasure
+public import QatlibQuantumAlgorithms.Papers.QuasiCheb24.Marked
+public import QatlibQuantumAlgorithms.Papers.QuasiCheb24.Polynomial
+public import QatlibQuantumAlgorithms.Papers.QuasiCheb24.Queries
+public import QatlibQuantumAlgorithms.Papers.QuasiCheb24.Recurrence
+public import QatlibQuantumAlgorithms.Papers.QuasiCheb24.Search
+public import QatlibQuantumAlgorithms.Papers.QuasiCheb24.Transport

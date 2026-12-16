@@ -1,0 +1,246 @@
+{
+  "paper_id": "QuasiCheb24",
+  "source_sha256": "4d1a6e43150e227f826de4aad20644e5ca179d0dac21084b0c9b21e1dacac3a7",
+  "library_commit": "69b495fd5ed2a37735378b0bc665b963a895b781",
+  "dimensions": {
+    "math": {
+      "target": "Prove the odd polynomial identity, phase transport and fixed-point success theorem.",
+      "boundary": "The terminal complex polynomial, exact degree, oddness and arbitrary-projector search are verified. The argument consumes an existing algebraic recurrence identity. The separate numerator, tangent products, tilings and cyclic sums in §4 are open.",
+      "claims": {
+        "c002": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_normalized": {
+              "coverage": "full",
+              "note": "The actual marked word remains normalized after every prefix."
+            }
+          }
+        },
+        "c003": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.sequence_eq": {
+              "coverage": "full",
+              "note": "The two recurrences agree at every index and for every real argument."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.quasi_chebyshev": {
+              "coverage": "full",
+              "note": "The real identity covers γ = 1 separately. For 0 < γ < 1 the proof uses FixedPtSearch14.ylcRecA_chebyshev_of_width after aligning phases."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.polynomial_identity": {
+              "coverage": "full",
+              "note": "The real-line equality determines the complex polynomial. The denominator is shown positive for the degree theorem."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_failure": {
+              "coverage": "full",
+              "note": "The finite-dimensional transport uses shared response polynomials. No nonzero assumption on either initial projection is needed."
+            }
+          }
+        },
+        "c007": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.search_paired": {
+              "coverage": "full",
+              "note": "Equation (21) in one-based order for both kinds of phase update."
+            }
+          }
+        },
+        "c008": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.success_formula": {
+              "coverage": "full",
+              "note": "Equation (23) in the paper's amplitude convention λ = √p."
+            }
+          }
+        },
+        "c009": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.quotient_bound": {
+              "coverage": "full",
+              "note": "At any mass above w², the absolute Chebyshev quotient is bounded by δ."
+            }
+          }
+        },
+        "c010": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_success": {
+              "coverage": "full",
+              "note": "Input and output thresholds are projection lengths. The probability parameter passed to the two-level API is the squared input length."
+            }
+          }
+        },
+        "c014": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c015": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c016": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c017": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c018": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "The query upper rate and the optimality attributed to the earlier fixed-point search.",
+      "boundary": "A uniform finite inequality gives a constant 1 + 2/log(2) for the upper bound. No lower bound for competing algorithms is established.",
+      "claims": {
+        "c012": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.uniform_query_bound": {
+              "coverage": "full",
+              "note": "The finite bound holds for all 0 < w,δ < 1. It is an upper bound only."
+            }
+          }
+        },
+        "c013": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Realize the phase word using a bit oracle, an answer register and explicit rotations.",
+      "boundary": "The Qatlib circuit runs the actual XOR oracle twice per phase pair and restores the bit after each pair. The source rotation is a matrix gate. No hardware decomposition, finite precision or noise is included.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.phaseCircuit_run": {
+              "coverage": "full",
+              "note": "Two bit queries enclose one phase operation on the answer register. The output factors with that register at zero."
+            }
+          }
+        },
+        "c002": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit_run": {
+              "coverage": "full",
+              "note": "Every executed prefix agrees with the marked word and has a clean answer register."
+            }
+          }
+        },
+        "c010": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit_success": {
+              "coverage": "full",
+              "note": "The Oracle API executes independent gates with BitOracleOn, then measures the address register of the resulting state."
+            }
+          }
+        }
+      }
+    },
+    "resource": {
+      "target": "Count bit queries and control the sufficient phase-pair budget, including its rounded example.",
+      "boundary": "QueryCount and GateCount are exact in the explicit matrix-gate model. The integer ceiling and the sufficient output amplitude are checked. No optimality or elementary-gate cost is established.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.phaseCircuit_run": {
+              "coverage": "full",
+              "note": "Two bit queries enclose one phase operation on the answer register. The output factors with that register at zero."
+            }
+          }
+        },
+        "c009": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.denominator_bound": {
+              "coverage": "full",
+              "note": "The length condition in Theorem 1 controls the entire denominator in equation (23)."
+            }
+          }
+        },
+        "c010": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_success": {
+              "coverage": "full",
+              "note": "Input and output thresholds are projection lengths. The probability parameter passed to the two-level API is the squared input length."
+            }
+          }
+        },
+        "c011": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.figure_two_rounds": {
+              "coverage": "full",
+              "note": "Exact real logarithm bounds give the ceiling 12. This does not certify plotted numerical samples."
+            }
+          }
+        },
+        "c012": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumAlgorithms.Papers.QuasiCheb24.query_budget": {
+              "coverage": "full",
+              "note": "Rounding the sufficient number of phase pairs adds less than two bit queries."
+            }
+          }
+        },
+        "c013": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

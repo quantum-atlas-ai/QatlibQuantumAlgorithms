@@ -1,0 +1,537 @@
+{
+  "id": "QuasiCheb24",
+  "cite_key": "QuasiCheb24",
+  "title": "Revisiting fixed-point quantum search: proof of the quasi-Chebyshev lemma",
+  "authors": [
+    "Guanzhong Li",
+    "Shiguang Feng",
+    "Lvzhou Li"
+  ],
+  "year": "2025",
+  "doi": "10.1007/s11704-025-50626-3",
+  "arxiv_id": "2403.02057",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2403.02057v3",
+    "version": "v3",
+    "sha256": "4d1a6e43150e227f826de4aad20644e5ca179d0dac21084b0c9b21e1dacac3a7"
+  },
+  "summary": "The odd-length quasi-Chebyshev recurrence yields a complex polynomial identity. The fixed-point word transports it to arbitrary marked projectors. A bit-query circuit restores the answer register and achieves the sufficient-length guarantee. The independent tiling lemmas and query optimality remain open.",
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2, p. 2, equation (1) and the following paragraph",
+      "statement": "The marked phase on a finite address set is obtained by two calls to the Boolean XOR oracle with an initially clean answer bit.",
+      "aspects": [
+        "circuit",
+        "resource"
+      ],
+      "kind": "circuit"
+    },
+    {
+      "id": "c002",
+      "locator": "§2, pp. 2–3, equations (1) and (2)",
+      "statement": "An ordered word alternates a phase on the marked subspace with a phase on the initial source and preserves normalization.",
+      "aspects": [
+        "math",
+        "circuit"
+      ],
+      "kind": "algorithm"
+    },
+    {
+      "id": "c003",
+      "locator": "§3.1, p. 3, equations (3)–(5)",
+      "statement": "The first entries are 1 and x, and the multiplier at index n is the negative imaginary exponential of twice the arctangent at the specified odd-length tangent schedule.",
+      "aspects": [
+        "math"
+      ],
+      "kind": "lemma"
+    },
+    {
+      "id": "c004",
+      "locator": "§3.1, p. 3, Lemma 1 and equation (6)",
+      "statement": "For every odd L = 2l+1 and every 0 < γ ≤ 1, the final polynomial is T_L(x/γ) divided by T_L(1/γ), including γ = 1.",
+      "aspects": [
+        "math"
+      ],
+      "kind": "lemma"
+    },
+    {
+      "id": "c005",
+      "locator": "§4.1, p. 5, Lemma 3 and equations (30)–(32)",
+      "statement": "The recursively generated polynomial agrees with the scaled Chebyshev polynomial, has degree L and is odd.",
+      "aspects": [
+        "math"
+      ],
+      "kind": "lemma"
+    },
+    {
+      "id": "c006",
+      "locator": "§3.2, pp. 3–4, Lemma 2",
+      "statement": "For every phase schedule with φ₂ₖ₋₁ = π − αₖ and φ₂ₖ = βₖ + π, the final projection length onto the unmarked subspace equals the absolute value of the corresponding recurrence at the initial failure amplitude.",
+      "aspects": [
+        "math"
+      ],
+      "kind": "lemma"
+    },
+    {
+      "id": "c007",
+      "locator": "§3.3, p. 4, equations (20)–(22)",
+      "statement": "The arccotangent oracle and source phases give the required alternating sequence, with γ = √(1 − w²).",
+      "aspects": [
+        "math"
+      ],
+      "kind": "lemma"
+    },
+    {
+      "id": "c008",
+      "locator": "§3.3, p. 4, equation (23)",
+      "statement": "Writing λ for the initial marked projection length, the output length is the square root of one minus the squared Chebyshev quotient at initial mass λ².",
+      "aspects": [
+        "math"
+      ],
+      "kind": "theorem"
+    },
+    {
+      "id": "c009",
+      "locator": "§3.3, p. 4, after equation (23)",
+      "statement": "For 0 < w,δ < 1 and l ≥ log(2/δ)/(2w), the Chebyshev denominator is at least 1/δ and the quotient has magnitude at most δ when the input marked mass is at least w².",
+      "aspects": [
+        "math",
+        "resource"
+      ],
+      "kind": "bound"
+    },
+    {
+      "id": "c010",
+      "locator": "§2, pp. 2–3, Theorem 1",
+      "statement": "For every 0 < w,δ < 1, every integer l ≥ log(2/δ)/(2w) and every initial marked projection length at least w, the executed phase word gives output marked length at least √(1 − δ²).",
+      "aspects": [
+        "math",
+        "circuit",
+        "resource"
+      ],
+      "kind": "theorem"
+    },
+    {
+      "id": "c011",
+      "locator": "§2 and Figure 2, p. 3",
+      "statement": "The rounded sufficient length at w = 0.08 and δ = 0.3 is 12 phase pairs.",
+      "aspects": [
+        "resource"
+      ],
+      "kind": "bound"
+    },
+    {
+      "id": "c012",
+      "locator": "§2, equation (1), Theorem 1 and §5, pp. 8–9",
+      "statement": "Rounding the sufficient iteration count up gives a circuit with a query cost bounded by a constant times log(2/δ)/w. With uniform input the sufficient marked fraction is w².",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ],
+      "kind": "bound"
+    },
+    {
+      "id": "c013",
+      "locator": "Abstract and §1, pp. 1–2, discussion of Ref. [13]",
+      "statement": "The fixed-point construction has optimal query scaling relative to other admissible search procedures.",
+      "aspects": [
+        "asymptotic",
+        "resource"
+      ],
+      "kind": "bound"
+    },
+    {
+      "id": "c014",
+      "locator": "§4.1, p. 5, equations (40)–(42) and Lemma 4",
+      "statement": "The finite tangent-product denominator is γ^L T_L(1/γ) and the corresponding unnormalized numerator equals γ^L T_L(x/γ).",
+      "aspects": [
+        "math"
+      ],
+      "kind": "lemma"
+    },
+    {
+      "id": "c015",
+      "locator": "§4.2.1, p. 6, Lemmas 5–6",
+      "statement": "The numerator has weighted cyclic and boundary-modified tiling interpretations with the respective stated normalizations.",
+      "aspects": [
+        "math"
+      ],
+      "kind": "lemma"
+    },
+    {
+      "id": "c016",
+      "locator": "§4.2.2, p. 6, Lemma 7",
+      "statement": "Replacing domino weights by −γ² gives the tiling interpretation for twice the scaled Chebyshev polynomial.",
+      "aspects": [
+        "math"
+      ],
+      "kind": "lemma"
+    },
+    {
+      "id": "c017",
+      "locator": "§4.2, p. 7, Lemma 8",
+      "statement": "At each fixed domino count the two specified classes of cyclic tiling weights have equal totals.",
+      "aspects": [
+        "math"
+      ],
+      "kind": "lemma"
+    },
+    {
+      "id": "c018",
+      "locator": "§4.2, pp. 7–8, Lemma 9 and equation (53)",
+      "statement": "For a nonempty subset of positions on an odd L-cycle with L ≥ 3, the sum over shifts of the product of imaginary tangent factors equals L for even subset size and zero for odd size.",
+      "aspects": [
+        "math"
+      ],
+      "kind": "lemma"
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.phaseCircuit_run",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two bit queries enclose one phase operation on the answer register. The output factors with that register at zero."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_normalized",
+      "claims": [
+        "c002"
+      ],
+      "note": "The actual marked word remains normalized after every prefix."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.run_normalized",
+      "claims": [
+        "c002"
+      ],
+      "note": "The actual state after any number of phase pairs remains a unit vector."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit_run",
+      "claims": [
+        "c002"
+      ],
+      "note": "Every executed prefix agrees with the marked word and has a clean answer register."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit_unitary",
+      "claims": [
+        "c002"
+      ],
+      "note": "Both the supplied XOR oracle and every explicit gate in the program are unitary."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.sequence_eq",
+      "claims": [
+        "c003"
+      ],
+      "note": "The two recurrences agree at every index and for every real argument."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.phase_weight",
+      "claims": [
+        "c003"
+      ],
+      "note": "The arctangent phase at n gives exactly Qatlib's weight at n+1."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.recPoly_eval",
+      "claims": [
+        "c003"
+      ],
+      "note": "Evaluating the recursive polynomial at a real point produces the sequence of Lemma 1."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.quasi_chebyshev",
+      "claims": [
+        "c004"
+      ],
+      "note": "The real identity covers γ = 1 separately. For 0 < γ < 1 the proof uses FixedPtSearch14.ylcRecA_chebyshev_of_width after aligning phases."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.sequence_zero_width",
+      "claims": [
+        "c004"
+      ],
+      "note": "At γ = 1 all angles vanish. The recurrence is then the usual Chebyshev recurrence."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.polynomial_identity",
+      "claims": [
+        "c005"
+      ],
+      "note": "The real-line equality determines the complex polynomial. The denominator is shown positive for the degree theorem."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.polynomial_degree",
+      "claims": [
+        "c005"
+      ],
+      "note": "The denominator and scale do not vanish, so the terminal degree is exactly 2l+1."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.polynomial_odd",
+      "claims": [
+        "c005"
+      ],
+      "note": "The polynomial is odd on the full complex plane."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_failure",
+      "claims": [
+        "c006"
+      ],
+      "note": "The finite-dimensional transport uses shared response polynomials. No nonzero assumption on either initial projection is needed."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.failure_eq_sequence",
+      "claims": [
+        "c006"
+      ],
+      "note": "Lemma 2 for an arbitrary finite phase list, including saturated input states."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_mass_eq_plane",
+      "claims": [
+        "c006"
+      ],
+      "note": "No division by the initial marked or unmarked amplitude is needed in this reduction."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.search_paired",
+      "claims": [
+        "c007"
+      ],
+      "note": "Equation (21) in one-based order for both kinds of phase update."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.success_formula",
+      "claims": [
+        "c008"
+      ],
+      "note": "Equation (23) in the paper's amplitude convention λ = √p."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.failure_formula",
+      "claims": [
+        "c008"
+      ],
+      "note": "The magnitude of the failure amplitude at the specified phase schedule."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.success_mass",
+      "claims": [
+        "c008"
+      ],
+      "note": "Equation (23) in squared form, for every initial mass including zero and one."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_response",
+      "claims": [
+        "c008"
+      ],
+      "note": "Equation (23) as the probability of the marked projective measurement outcome."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.denominator_bound",
+      "claims": [
+        "c009"
+      ],
+      "note": "The length condition in Theorem 1 controls the entire denominator in equation (23)."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.quotient_bound",
+      "claims": [
+        "c009"
+      ],
+      "note": "At any mass above w², the absolute Chebyshev quotient is bounded by δ."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_success",
+      "claims": [
+        "c010"
+      ],
+      "note": "Input and output thresholds are projection lengths. The probability parameter passed to the two-level API is the squared input length."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.fixed_point_success",
+      "claims": [
+        "c010"
+      ],
+      "note": "Theorem 1 on the target plane, with the exact stated lower bound on the iteration count."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit_success",
+      "claims": [
+        "c010"
+      ],
+      "note": "The Oracle API executes independent gates with BitOracleOn, then measures the address register of the resulting state."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.figure_two_rounds",
+      "claims": [
+        "c011"
+      ],
+      "note": "Exact real logarithm bounds give the ceiling 12. This does not certify plotted numerical samples."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.uniform_query_bound",
+      "claims": [
+        "c012"
+      ],
+      "note": "The finite bound holds for all 0 < w,δ < 1. It is an upper bound only."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.query_budget",
+      "claims": [
+        "c012"
+      ],
+      "note": "Rounding the sufficient number of phase pairs adds less than two bit queries."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.uniform_search",
+      "claims": [
+        "c012"
+      ],
+      "note": "The full rounded program for a uniform register with a known lower bound on its marked fraction."
+    },
+    {
+      "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit_count",
+      "claims": [
+        "c012"
+      ],
+      "note": "The program is counted by Qatlib QueryCount and GateCount. The source rotation is a single matrix instruction."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Prove the odd polynomial identity, phase transport and fixed-point success theorem.",
+      "boundary": "The terminal complex polynomial, exact degree, oddness and arbitrary-projector search are verified. The argument consumes an existing algebraic recurrence identity. The separate numerator, tangent products, tilings and cyclic sums in §4 are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_failure",
+          "coverage": "full",
+          "note": "The finite-dimensional transport uses shared response polynomials. No nonzero assumption on either initial projection is needed."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_normalized",
+          "coverage": "full",
+          "note": "The actual marked word remains normalized after every prefix."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_success",
+          "coverage": "full",
+          "note": "Input and output thresholds are projection lengths. The probability parameter passed to the two-level API is the squared input length."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.polynomial_identity",
+          "coverage": "full",
+          "note": "The real-line equality determines the complex polynomial. The denominator is shown positive for the degree theorem."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.quasi_chebyshev",
+          "coverage": "full",
+          "note": "The real identity covers γ = 1 separately. For 0 < γ < 1 the proof uses FixedPtSearch14.ylcRecA_chebyshev_of_width after aligning phases."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.quotient_bound",
+          "coverage": "full",
+          "note": "At any mass above w², the absolute Chebyshev quotient is bounded by δ."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.search_paired",
+          "coverage": "full",
+          "note": "Equation (21) in one-based order for both kinds of phase update."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.sequence_eq",
+          "coverage": "full",
+          "note": "The two recurrences agree at every index and for every real argument."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.success_formula",
+          "coverage": "full",
+          "note": "Equation (23) in the paper's amplitude convention λ = √p."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "B",
+      "target": "The query upper rate and the optimality attributed to the earlier fixed-point search.",
+      "boundary": "A uniform finite inequality gives a constant 1 + 2/log(2) for the upper bound. No lower bound for competing algorithms is established.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.uniform_query_bound",
+          "coverage": "full",
+          "note": "The finite bound holds for all 0 < w,δ < 1. It is an upper bound only."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "A",
+      "target": "Realize the phase word using a bit oracle, an answer register and explicit rotations.",
+      "boundary": "The Qatlib circuit runs the actual XOR oracle twice per phase pair and restores the bit after each pair. The source rotation is a matrix gate. No hardware decomposition, finite precision or noise is included.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.phaseCircuit_run",
+          "coverage": "full",
+          "note": "Two bit queries enclose one phase operation on the answer register. The output factors with that register at zero."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit_run",
+          "coverage": "full",
+          "note": "Every executed prefix agrees with the marked word and has a clean answer register."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.searchCircuit_success",
+          "coverage": "full",
+          "note": "The Oracle API executes independent gates with BitOracleOn, then measures the address register of the resulting state."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "B",
+      "target": "Count bit queries and control the sufficient phase-pair budget, including its rounded example.",
+      "boundary": "QueryCount and GateCount are exact in the explicit matrix-gate model. The integer ceiling and the sufficient output amplitude are checked. No optimality or elementary-gate cost is established.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.denominator_bound",
+          "coverage": "full",
+          "note": "The length condition in Theorem 1 controls the entire denominator in equation (23)."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.figure_two_rounds",
+          "coverage": "full",
+          "note": "Exact real logarithm bounds give the ceiling 12. This does not certify plotted numerical samples."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.marked_success",
+          "coverage": "full",
+          "note": "Input and output thresholds are projection lengths. The probability parameter passed to the two-level API is the squared input length."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.phaseCircuit_run",
+          "coverage": "full",
+          "note": "Two bit queries enclose one phase operation on the answer register. The output factors with that register at zero."
+        },
+        {
+          "fqn": "QatlibQuantumAlgorithms.Papers.QuasiCheb24.query_budget",
+          "coverage": "full",
+          "note": "Rounding the sufficient number of phase pairs adds less than two bit queries."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "69b495fd5ed2a37735378b0bc665b963a895b781"
+  }
+}

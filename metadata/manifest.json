@@ -2,10 +2,14 @@
   "schema_version": 4,
   "libraries": [
     {
-      "repository": "Agony5757/QatlibQuantumAlgorithms",
+      "repository": "quantum-atlas-ai/QatlibQuantumAlgorithms",
       "namespace": "QatlibQuantumAlgorithms",
-      "commit": "2c5671ca894d8f54e40796f0ec01075b12a7103f",
+      "commit": "69b495fd5ed2a37735378b0bc665b963a895b781",
       "lean_toolchain": "leanprover/lean4:v4.35.0"
     }
-  ]
+  ],
+  "coverage_review_bases": [
+    "efa3f20fb2aa51bf8dd52e8cd9907ad1ec68cce1"
+  ],
+  "transition_sha256": "4d27e48dd2d697b3797b19182484da24acad8e3a7f2c4b189fe765af23e5362d"
 }
